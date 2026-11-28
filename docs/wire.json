@@ -1,8 +1,28 @@
 {
 "name": "Tracewire",
-"updated": "2026-11-28T12:14:14+00:00",
+"updated": "2026-11-28T20:16:30+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "a50bf0a6ff6d",
+"t": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+"u": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+"o": "The Verge",
+"lane": "news",
+"at": "2026-11-28T16:11:34+00:00",
+"seen": "2026-11-28T20:16:30+00:00",
+"status": "unverified headline"
+},
+{
+"id": "4313ae38c2bc",
+"t": "AI data center boom strains construction labor across the U.S.",
+"u": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-11-28T14:00:01+00:00",
+"seen": "2026-11-28T20:16:30+00:00",
+"status": "unverified headline"
+},
 {
 "id": "83723fd30aef",
 "t": "OpenAI counter-sues Apple over alleged theft of trade secrets",
@@ -2127,28 +2147,6 @@
 "lane": "search",
 "at": "2026-11-25T11:06:00+00:00",
 "seen": "2026-11-25T20:06:58+00:00",
-"status": "unverified headline"
-},
-{
-"id": "2a8049379409",
-"t": "Developer of proposed data center in Windsor Twp. outlines project incentives - Lansing State Journal",
-"u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSzc4a3E1TS1ZR0ppanZXN3BjOVE0aFBCUzR4XzVGZmlTR3N0dEFkckt0ejVaRXZIQlEyUDVqNTFkMkVLOGlpaTY2cFY2cVEyZE9xZmpfelJKTjZlSVRQMDhOOTg3WHBVZ2M4ZUFHRGNHM1lnMkpwUmpjRkhkOE5LUkloVnVBMGYzOTdWelNuWlhsM3JWT1RWZENyRFRTdVVoNzdielIyRzdYTzdTSkxFS3g4Z1NVUkFfaDdsMURSUlBJTktUZlY4M0VEQm90VWZvNm5abXc2U2podE1LZzVycg?oc=5",
-"o": "Lansing State Journal",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-11-25T11:02:00+00:00",
-"seen": "2026-11-25T20:06:58+00:00",
-"status": "unverified headline"
-},
-{
-"id": "367f9da2730f",
-"t": "Decart to Amazon: 3 Founders In, $7.5B Still Unconfirmed - shattered.io",
-"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYS1VRkNZZHpGS1lDTWZ0ajhhN0J4enhENUt5YWR4dmJrUE4ycmJybHVVdjRaeGRYMUE0NFA5N2hwT0dnRndZUldDdEVoZGVYRC1idU9rakk3SHV3TlVDVFQyNTUtVXY4d0tvRGVGY1VrTVFFcXJzNFAwMlIxQktoSXllS1Z0aG5KdENjQWloaExpMmpYbnVLTVBPTGZYdmM?oc=5",
-"o": "shattered.io",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-11-25T11:01:28+00:00",
-"seen": "2026-11-26T02:49:05+00:00",
 "status": "unverified headline"
 }
 ]
