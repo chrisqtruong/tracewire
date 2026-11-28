@@ -1,8 +1,38 @@
 {
 "name": "Tracewire",
-"updated": "2026-11-28T03:30:13+00:00",
+"updated": "2026-11-28T12:14:14+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "83723fd30aef",
+"t": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+"u": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+"o": "BBC",
+"lane": "news",
+"at": "2026-11-28T11:35:34+00:00",
+"seen": "2026-11-28T12:14:14+00:00",
+"status": "unverified headline"
+},
+{
+"id": "0dc233c94fe7",
+"t": "Woman ‘traumatised’ by Sainsbury’s shoplifting ban after staff facial recognition error",
+"u": "https://www.theguardian.com/technology/2026/nov/28/woman-traumatised-sainsburys-shoplifting-ban-after-staff-facial-recognition-error",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-11-28T10:00:36+00:00",
+"seen": "2026-11-28T12:14:14+00:00",
+"status": "unverified headline"
+},
+{
+"id": "fdacaf920933",
+"t": "Spain's NxN acquires hosting and services firm Occentus Networks",
+"u": "https://www.datacenterdynamics.com/en/news/spains-nxn-acquires-hosting-and-services-firm-occentus-networks/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-11-28T08:00:29+00:00",
+"seen": "2026-11-28T12:14:14+00:00",
+"status": "unverified headline"
+},
 {
 "id": "4471100a20f1",
 "t": "Gomez on Ruling Halting FCC Campaign Against ABC",
@@ -2119,38 +2149,6 @@
 "lane": "search",
 "at": "2026-11-25T11:01:28+00:00",
 "seen": "2026-11-26T02:49:05+00:00",
-"status": "unverified headline"
-},
-{
-"id": "dd390125b4c4",
-"t": "Our ‘Paris manifesto’ proposes how to deal with extreme wealth in the AI age | Open letter",
-"u": "https://www.theguardian.com/commentisfree/2026/nov/25/paris-manifesto-open-letter-ai-oligarchy",
-"o": "The Guardian",
-"lane": "news",
-"at": "2026-11-25T11:00:47+00:00",
-"seen": "2026-11-25T20:06:58+00:00",
-"status": "unverified headline"
-},
-{
-"id": "8a5fbe7ca166",
-"t": "How one developer plans to build a big data center in L.A. County where NIMBYs won't notice - Los Angeles Times",
-"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSG5ER0o1cjVTNG01Wm93NEFXOERqcXBpSzloZDdTSXhtcUJHTElTQ1ZqbkFjaXBhR05Wa3lCYk03bU1JX2gzWmMxekZqVGFJZU16RTg2RVFZdk1rZFN5U0xPcDZPZXBYS195YmdkbXJESXdKOGtoUWt0UURFaDJXOURTRk5wdjV5Q2JVU3BkQWZKaFhHWUt6aHBBRmltUlRVUGt5M2phdG0wM2wwcXl6blFtUUd3cXZzRm9DNVRWZkthY0l5dFhKSTdnb3plVllYZkE?oc=5",
-"o": "Los Angeles Times",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-11-25T11:00:00+00:00",
-"seen": "2026-11-25T20:06:58+00:00",
-"status": "unverified headline"
-},
-{
-"id": "31fd28b67568",
-"t": "Top 7 Firms Lobbying for Azerbaijan in the US 2027 - Everything-PR",
-"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05ZGlzOFBJUXIzNEwwTVkzTEpNa1o0c0xtTm01T1RjREx3VlE0TElZZ19rVzZpNGNlajdod1dweVpYTlZOQnVVQXRJVHFvT1JUc0lLcElyRzRwNEdmRjM2d0lMUUNoZlNMZ0E?oc=5",
-"o": "Everything-PR",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-11-25T11:00:00+00:00",
-"seen": "2026-11-25T20:06:58+00:00",
 "status": "unverified headline"
 }
 ]
