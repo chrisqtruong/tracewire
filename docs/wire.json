@@ -1,8 +1,480 @@
 {
 "name": "Tracewire",
-"updated": "2026-11-29T17:45:42+00:00",
+"updated": "2026-11-29T23:21:47+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "4471100a20f1",
+"t": "Gomez on Ruling Halting FCC Campaign Against ABC",
+"u": "https://www.fcc.gov/edoc/427573",
+"o": "FCC",
+"lane": "agency",
+"at": "2026-11-29T23:21:47+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "5f522339d8d7",
+"t": "How Corporations Sell the Fantasy of War - Home ❧ Current Affairs",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeThQNHpVTW1qQlcxdW9fYWo0V2dmLVlnbDh1SGZjQ01HYUduQll0SlVnTDZ1bEFQTzJaWW9aV3MwTWNqeXFYVU1heXRJRk9MOFBpc3hkV3hydHU2ZnNCVkFHZXRxWkp2dmxzU0JsdWJVS1RuS2FxWG5SdkhtM1hpUC1HYTVsMHNwdHJrQzN3WQ?oc=5",
+"o": "Home ❧ Current Affairs",
+"via": "Google News: contracts",
+"lane": "search",
+"at": "2026-11-29T23:10:37+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "4317ab89d352",
+"t": "Archbald Data Center Developer Appeals Zoning Denial - Hoodline",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcUVIZUdSQmdHSmVWZXNHRm1fZTJGcmdzSkpxYy1pTy14b0drRzFZa0hleDZScUNHUlFhbVh4bHMzRUEyRGQtbGhCcTZLS0QybmxoeUdyNmhsZUJubXNvaGxpSDVtTzdrWkI5eXdveGl1Z21ieXdLZTNsUjl2YnpIS3QwcGJUSW1oQm81c3BJR1V0ZWsyWGcwOXZEU0dpUFcwbS1PU0FmV1NrX0pQVlhZbk96MjM2dHZVSHl0WHNpeHJLMTU5?oc=5",
+"o": "Hoodline",
+"via": "Google News: dc-zoning",
+"lane": "search",
+"at": "2026-11-29T23:02:40+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "620ce9bf8af6",
+"t": "Jensen Huang’s Nvidia comeback tour takes him to a hostile Congress - The Straits Times",
+"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObW5iTW0wTDNiYnZwbXpUeHNSX29GbnNnVzhFbnFNX2N3U3pPVFNYaEc1RWd4WXh5Z21vRTRKbVBnUGFjdVZsRmtSREE4MXhhUER5SUFSWHFmNjBIb1BGUzY5SVJMc0tlcTFwUklPN3AxaWV4X29MUkFhZktWYXlaNnFuWXBWMXIwR3pZVklITUI5R05HUFN4Uml2WXpWMnVRUDF5WmE1cFRUV1pzblRybGNzUWVNZw?oc=5",
+"o": "The Straits Times",
+"via": "Google News: money",
+"lane": "search",
+"at": "2026-11-29T22:59:00+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "a9c374217b43",
+"t": "Springfield Council Adopts Data Center Ordinance - Wisevoter",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOVdmdVVRZVFKOTN3LWNueDlBVE1OQWxIQ2NfQ1hHQjZObEktQm1CcDZpYWVVZkdrZUR5aUJCME1rNTExRWNmWXN4Y2FicWJLZVdfTjQwNndEbHlydDdFVlVLWklMNmctbEN6MDdXbUUwU09ZaldjMjUxWFZvQkJGYklSRjg2aGRGb0Fpam5ZUnZYVGdRNHJpVmdsS0VTT3VfUFlXMUtJS1o?oc=5",
+"o": "Wisevoter",
+"via": "Google News: dc-zoning",
+"lane": "search",
+"at": "2026-11-29T22:44:04+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "e6be986c433e",
+"t": "WiseTech Global shares rise 15.1% on $11.8B AI savings projection - grafa.com",
+"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWF9pcmdIeGE5WDNoWHo1ZnUwVks5b1R1T01oT0NhR2RTSW1TTWtLOXlfdlItd1hkNDFhZlJSdGRoQTc3c29nTlBfa1BXVlJIZWdFdU9XbnloblpTMU13S0w5bU9saGw0bUVNMGxIZnRrR3FfcHI1Wl9PT0ZXVV9Nd3V5cFU2eTJMbUJYYnhjRDNtYXJDTDVwZUVWWG1CbzNV?oc=5",
+"o": "grafa.com",
+"via": "Google News: ai-deals",
+"lane": "search",
+"at": "2026-11-29T22:20:02+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "0ee0cacb2daa",
+"t": "VIEWPOINT | Sioux Falls' moratorium needed for proper data center regulation - The Dakota Scout",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVlJuM1BYaEFSX2prN0xoTjVvYWlIcXRlRUE3UzRyTlUtRkVId3h0WjRfSlhoTy1YdTdZZ09HcjlINGJPcFVMSlVSLWtjVF81dmtJdTRiTHJyWEozM1luRzF3Z2J6SXpxdGdSSWc5S2UzTHlmTWlZV1E1U3JnanNDSzg4OE9XV1pPRE1EMlV0NWtSaUx5THVCWjB5dVdLcGloWGY0QmJjZFhzdw?oc=5",
+"o": "The Dakota Scout",
+"via": "Google News: dc-zoning",
+"lane": "search",
+"at": "2026-11-29T22:05:58+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "c502fb5a5578",
+"t": "ON Semiconductor to acquire Ferric for $600M, b... - Pluang",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRElla3NsTVdYUFNXUEVJT2gtRlg3MEdPUG83T01GOENRNmt0M3B1VHNwNWxKaXVsWktZeGFVTExER3gxMjhJcnZ1MWhHQmdOVmNCRnFGTllBd1BMSHA2TUtrY215aWR5Z1pLcEswbFZ0Q2k3LWs4eXBBQS1pcFliR25HLU1DNWJ2dGVnOWo2ZldnMm5tZjBPYW42NG0?oc=5",
+"o": "Pluang",
+"via": "Google News: ai-deals",
+"lane": "search",
+"at": "2026-11-29T22:05:25+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "d00561268406",
+"t": "MDOT contractors pursue Trump pardons after cheating taxpayers - Belleville News-Democrat",
+"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQZ0pReHFPd0ZuZmR3aGR5UWZ4MW5qbllQLXh4dTMwUEdFNzdYX0Z6STNVWWdzOWF0QWREN0Y5RjhkVjVjc2c2RmxrREdWNGJucmZPRmJBRmF2a3JtYlZ2NGkza0hKRWlxaFBvNEtxWFBXRUhYejU4?oc=5",
+"o": "Belleville News-Democrat",
+"via": "Google News: money",
+"lane": "search",
+"at": "2026-11-29T22:05:06+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "51f62bef553f",
+"t": "Kendrick Asks Augusta to Delay Data Center Vote - Wisevoter",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd0lWTm90dWxRR09panRXRHdaTDNuSVFNQndtalVoZUQycTVxYjRkN24xMlpIdmRsUXhOc0RUVXd2U0hncDZvVmFWM016QWJZdmtGOFEtZmpVRF9kMjZQY2xGN1N0TWtFMXZvTkZRNVJQc3F4Mm96S3VhX081UU15Y1dYN0FlVVdHOWpfUUhGQmJ6cHFKNllLZ0NHVXEyRjQ?oc=5",
+"o": "Wisevoter",
+"via": "Google News: dc-zoning",
+"lane": "search",
+"at": "2026-11-29T21:58:53+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "7636b9a0b645",
+"t": "Amazon buys AI optimization tech for $7.5B to boost its Trainium chip sales starting 2027 - Pluang",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOW5rUVh6Mk51UkdPSVV2TFVqcjNUSzFxQ2FkYnVjNXoxcGhRdDNnNG9NZ3ZJRmw2QXBwS2RHcFhGS3hMdjk1RzlJeWxYdTZqYVMwQ1k3cTlhUlcxaVNxVXExbk41U3BpMEUyMmk1ZUtzZDA3aEJXbGhuY0lLVFcxeDJiNG5uMHNzSmc?oc=5",
+"o": "Pluang",
+"via": "Google News: ai-deals",
+"lane": "search",
+"at": "2026-11-29T21:57:26+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "706643c898e9",
+"t": "Salesforce Q3FY26 Results: Revenue seen up 11.74% to $11.46 billion - scanx.trade",
+"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWlBZFRhS1VkLWEzeFVzNTlMUm80dmdaQmUyaXdFNVJwV0lYczdSNXFvSnNmZnp6dkhiempkS2NsRGFVX1BPRkFQOGtMSlg5RjIyZzVheFRHVTdfaVRvWjF4cTU2czFlbFUxaHZydmlGNnd3TnluemVKLWRFQjY5M0lsVEtXYlVOTHROcjZMdXJfZ282a2RsVVBjc2g5a3RfOTZiNWdCZTFpcGNoR1g0M0drSWlXeWpidWc?oc=5",
+"o": "scanx.trade",
+"via": "Google News: ai-deals",
+"lane": "search",
+"at": "2026-11-29T21:38:03+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "0e33a5a8b63e",
+"t": "PJM MRC/MC Briefs: Nov. 18, 2026 - RTO Insider",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wRTlMRFpZckhlYUQ5X3pQMmZoSHlEanBnU25qRFFEZTROLXZ4dlQ2QWxCVk94NmNmcVlEQzZxTnZiMGZyejlfbmR2VV9POG1nRFRpczJwb2s5cE94c0Fsd3JaY2k3UlB3THM0?oc=5",
+"o": "RTO Insider",
+"via": "Google News: dc-utility",
+"lane": "search",
+"at": "2026-11-29T21:19:52+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "d54c979d5f43",
+"t": "ERCOT’s 93% data-center response rate leaves water questions open - comal.news",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbVZYOTB5bzZaZWVJNHJCbXdva3Rlb0pXQXFvaFZzYVlmSWJjQVdWQlotTEp6VERQYkpoNTNuYjhVSUpQRkw3My1mSFRXa1dod2t5R1dtOENDSmljM1F4cGVESUZJMHJiSzBaa0FfR0JPMGhVdGQyOHZ0UHpsU3BoNTJR?oc=5",
+"o": "comal.news",
+"via": "Google News: dc-utility",
+"lane": "search",
+"at": "2026-11-29T21:01:46+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "5e7980068c71",
+"t": "Raytheon Taps Anduril For Nuclear Missile Work As AI-Era Startups Challenge Defense Primes - Benzinga",
+"u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY2JwMTNMOWtsVkZnMFI5R3ZMcnBCOC1QV1dTOW8zWEgtQV9ocDlfZ2gxRTBYWnRzUXpNeUVVNDVCMzU1cDlTVkdsRUlrVkpRZEZNU1JZSTlVdTZWRU9pSFdhdHhhcjQ4U1VnLTZaQjMtN2d1UXVwb2YzNEVONWluaTIzU0Ntck5MNmlITUZ0bXpLcmtEZFBKWktkQ01MSldaLW14NUh2czRmcGhLbjk2aUlpU3BJeDN4bHBURmRMWDZFMkxDMGs0eXhiVnZKZGVyQVFKUUtVVGdzMDFBNUE?oc=5",
+"o": "Benzinga",
+"via": "Google News: contracts",
+"lane": "search",
+"at": "2026-11-29T20:55:04+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "c54c56b243cb",
+"t": "DoD Contractor Aircrew Qualification OMB Review - CASRAI",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOFhpZWxwN1ZaYWlIYVlqbUp4Z1FtU0ljWk1aTVQxeDNadmFWQ1NOUnVIa21hdERLN2k5TkZYdXJ4aHltdldvMW9VVDMxUTl1ZG9vR2Z0Z0JlR3RFaFoxYmI2T211UDB3TFFHWkdvRFA0elNLNDMwdDFlNlRoM2F3eXp5ZnZJUUt3d0VNSmNVNE5TQnQ3OUNsRndPS2kza0tMbGE1VTcxS1M0N2VCdUxCdg?oc=5",
+"o": "CASRAI",
+"via": "Google News: contracts",
+"lane": "search",
+"at": "2026-11-29T20:43:23+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "2ab31428c595",
+"t": "Elon Musk Says Colossus 2 Gains Nearly 1 GW From TVA Grid - TOKENPOST",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vRnFoTmZ4WGk4a0JmUV9veGxmN3U4MXI2VGt6dUVaMnRCNUlXdl9xRTJvMVRqS1p6NDZuWTZMYTMxenVkMnV3dGpPc1Mza1FKLU1vRkwySEQtbUk?oc=5",
+"o": "TOKENPOST",
+"via": "Google News: dc-water",
+"lane": "search",
+"at": "2026-11-29T20:32:11+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "5b8478e54d37",
+"t": "Computer equipment tax break yields little return for Georgia, analysis for state finds - Rough Draft Atlanta",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQXdlbVZSejZDVnM1bHdhcHd0VVJTdDBSMDlqcnhFOTctLXFuMVlOeTY1d0ZsT3JtRVNKTmszTDl3Sk5ZLW9yRFRXb0xJNWFYWjd4aGFvNGIwM0huUXZ0bjZGaE5TemREY0NuWk5HTWdBSmJJR2Y0NVpfRUQ0Y1UzdWp3?oc=5",
+"o": "Rough Draft Atlanta",
+"via": "Google News: dc-incent",
+"lane": "search",
+"at": "2026-11-29T20:24:46+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "f971744a0a32",
+"t": "Reports say restricted Nvidia Blackwell systems reached a Shanghai data center; Nvidia reportedly paused AI server shipments to parts of Southeast Asia - Digg",
+"u": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9JWXJ0SF9SMWVrWk5WVm5VOHVwdjVBT0NtTFRldnVYZDFrdGs1dGpKcE5VdXFWZmpfTWJDRFByVjhKSFZ1?oc=5",
+"o": "Digg",
+"via": "Google News: antitrust",
+"lane": "search",
+"at": "2026-11-29T20:21:21+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "9a954838b57f",
+"t": "New Jersey Should Support Local News before Big Tech - TAPinto",
+"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSXhDb2YwQVNBWEJDZC1GVXhlVVlwMWtLYWtFUF9WeGVXY2JqeEVIdHZqVE9SZFJyZlhZalhJWHljalN4MTNIakhpY3RLTmJhOVRpMHJ3MktVYmZTUGZjaDVMNm9DcTJvUnRmMXl3U2xqejVkRVo3MnpmUWl1dk83dFVxN2pSeU44VUo0bFpXNi1Xbkx0azJVQzJJUk1iSXpqb2UwUlJrcnNZZlRyRktfWDFmVnZoLUpaYmV6aw?oc=5",
+"o": "TAPinto",
+"via": "Google News: privacy",
+"lane": "search",
+"at": "2026-11-29T20:15:32+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "7829ab932603",
+"t": "Defense Contract Wins Could Be A Game Changer For Lockheed Martin (LMT) - Simply Wall St",
+"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNHNOLXQ2dzlPTlMyaG5PenVHT1JCRHdEX1lqOVF3bGs1SUQ0OFdZNE5NTnN4Y0ZjSV92ZW9SbXh2Sk1YTHFuUkRJTXpqOFFvTGtXa3JqRkhmT0FBdU5nQlBGbGRVYUhwVmlWXzZOUjlvOEhtM1Vla1ljSXZNZFIxV3oxcm1ySldfaXk2ZUJmZXJ1LXdKcndxb0pBOUhwSlJFUEI3Z0xtejc4QzA2c09GZ0VvcEVOVUM2eUc3ajhnRXlWTFNOVkphQk1DQkh5V1pQTUHSAdcBQVVfeXFMTnBucGU2b2VxMFJsLTBJMHlTcWhzenBJd2tKWmoyc1VSUUVSVGROVElTcmc4Q0RNNllUYkpNMlFJbVZNSkFZY1VhTlNDT2FxUXRZS3hkc3kyMXpWaS1oUktTUXRCWmJVdXowd3JVaFg5RmlfZTNmNzRlUHFTdmRWbWt3eTQtZkJ1Ymp4a1JIUDVBdDUtMHBIWFUwb0NKblQtZWZzQ0MtSDFlUER5T1lIeE0xcmRaemhZeHp1bjJEMlc2VnRIdEg4OTVzSkpPbkpDN3N3bHdONkE?oc=5",
+"o": "Simply Wall St",
+"via": "Google News: contracts",
+"lane": "search",
+"at": "2026-11-29T20:07:45+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "ed3bce3d382d",
+"t": "Switch 2 Is Cheapest at $499.99: Console Tariff Prices - shattered.io",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMjBHSjlfTWlEbC16MzV0ZXE5a2hmTTJPRzhVVktOMjJoU3J4OGdoUFBaQ1BaQVJOcHMtUjJIMThwTTZrc2p0MjJSYzNTTFBkTW14dzZXcDFJVzQ2WjduLWU1SnlLZXJOSEQ0eEt4WWhiSHNZSEZ3RlJXM1dubjItZDZYdlNQN21zeFljLUtnTEJZQQ?oc=5",
+"o": "shattered.io",
+"via": "Google News: dc-utility",
+"lane": "search",
+"at": "2026-11-29T20:05:12+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "8556602cb3e3",
+"t": "‘In the Shadow of a Refinery’: Anti-Data Center Organizing in Contra Costa Leans on Legacy of Environmental Justice - KQED",
+"u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRWRGdXJEMzMyUlBydUtSY0E3Q1RQazJJTWU2bW5QcmdnTUYtM1VXdDVHM3lGX1RvZGF5eDFRV2hyUm9mODFQeWZrQjBVNU9sUEkzbkFUcEtGLWVjMXFtTTNhazZpa1hjbkVqWkI1VUJfdzlmOENLa1FQQkpFSDdNZ05PbmtfamJRUHR6cXVYYXZZTlB0UTJhbl9QbkhjX2hlSFRieERWUTlTTUpfd2JWUzNMZEc2LWUzaUd4N2JtcFVmZjJ5bmpfTGdHUzZNTUIzX0lRckZQWU56WmZ5Z2RzZg?oc=5",
+"o": "KQED",
+"via": "Google News: dc-zoning",
+"lane": "search",
+"at": "2026-11-29T20:00:00+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "3f52ab49ac9a",
+"t": "Trump Asks Congress to Codify Drug Pricing Deals - Wisevoter",
+"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYmoxdlBweGhFMzRsbG1LYmNDeGd5UFRkUEFJWEVyc3BsUm10STQ2enhkc2tCMXE0ZzNmdzhKTDZXRUNRR1FpU2NJdjZvbTVsV290WU1iWTlBY3BXMjl6ZWhYYmtMeERQdXFFYUh5cnlZLWJGQmlkbjFjQVZuRkZSSjFuajZOc2dPN3l4TzJNZy0?oc=5",
+"o": "Wisevoter",
+"via": "Google News: money",
+"lane": "search",
+"at": "2026-11-29T19:53:33+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "ec354c1b29aa",
+"t": "Ohio Bill Would Ease Plug-In Solar Rules - Wisevoter",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1hJRF9GVjJmemlMekczWHo0ZWpMVXBrVkxReGdoOEI1Z0lWX000ZDlMQ3hQSmlpTXQ1OHpDUkttQktCT3RpMEdSMGxOVGNpSFlvRjNLNVNHVGRmYjNMY1RYSnhBV1NzZGYtWjJYN0NrdWlneldZV0l1S1NTWEc4Y053?oc=5",
+"o": "Wisevoter",
+"via": "Google News: dc-incent",
+"lane": "search",
+"at": "2026-11-29T19:41:58+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "93fea04a10d3",
+"t": "Wallonia halts construction of Google data center in Belgium — Fortune - UA.NEWS",
+"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQVh5VTFLcjI5Ml9XNnNoc3RZVjFrM0F6dFNDVjBLYnVZQ2tZck8temtxOGtxLVJ6c3ZSUHRjSnc2SjNod3pQcHBJWS02V0RPb0laUjlvY0hsazM2eVNpaGs1QVhzUWlGR1FCOW9hbTRIOXdaQWZOS0dSdGNoWjdCUnlsYkpCSnZlV0hvSHZ4RHNrWG95Y3c0aWR3Vkw0bFhBN2hzRw?oc=5",
+"o": "UA.NEWS",
+"via": "Google News: dc-water",
+"lane": "search",
+"at": "2026-11-29T19:41:49+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "fa9c12aac813",
+"t": "Google Data Center Stoppages in Belgium, Virginia Highlight Local Permitting Risks - www.tokenpost.com",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Sd3ZJbU1mRlA3b2VGb1hHbXlTcjVESGVsMmU3Mm5BLWNxNWdhZjBhNTd4Qk1jNVNBVEdqeGxVRzMxc05lUHNsSFBGTTBSLWJXWnFhajRrcmtpMDQ?oc=5",
+"o": "www.tokenpost.com",
+"via": "Google News: dc-water",
+"lane": "search",
+"at": "2026-11-29T19:37:25+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "2797d3e60d18",
+"t": "Google halts data centers in Belgium, Virginia amid regulatory issues - Crypto Briefing",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQenhmaGtHR0NPRExYeHZwMXZsM1lmbnI0TEM3OFBRaDhMSElDUVAtRGRhNzdOMXFPV0tMaVZTVlpqcU5DLXhaenp0VGdENE5KeVZ2enpLNGZzWEc5ZnMxMHhVNVdBNFJMck9teE9OSGRRMG9lYVlNRnFnS24yUUN0bUlvcFBwa2lraTdHQ1hUTmhvWDBDY3c5RzJoWkg?oc=5",
+"o": "Crypto Briefing",
+"via": "Google News: dc-zoning",
+"lane": "search",
+"at": "2026-11-29T19:36:22+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "5fbf98f5f27a",
+"t": "Google pauses data center construction in Belgium and Virginia - Crypto Briefing",
+"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ieEVydy1KOXVRallGT0o5QkRWa2dOOW5UcnRabzB5cm5wdl9qclFpT0ZDMHJyNkI0UXQ5ekdYenNvUFc2ZXRxNXh5Wk4yd3M3UWtZZUJoMlo3bHg0SHc3RmxMZnVlQ1ZxSHhuQkdnREs4RllHSWM4QXFWUQ?oc=5",
+"o": "Crypto Briefing",
+"via": "Google News: dc-water",
+"lane": "search",
+"at": "2026-11-29T19:35:24+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "3a71aefb4135",
+"t": "A Federal Judge Decides Whether Minnesota Can Try an ICE Agent Who Pointed His Gun at Two Motorists - Howl.Link",
+"u": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE13YWtZVFNkQmdMOVItT3h4cU1BMk9ZT1lYTDN3ZE9YaUJDVTFCTlczZkhPVlhnWW52V2dz?oc=5",
+"o": "Howl.Link",
+"via": "Google News: contracts",
+"lane": "search",
+"at": "2026-11-29T19:28:14+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "4422d411a19d",
+"t": "ERCOT targets Dec. 10 report on data-center impacts Comal County raised - comal.news",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQTR6QUV6cWlIeXg2c2Z6MHhWR3U0MnA4U1JpWnloeEJVV3VlX2tGYnkwVl85NXNFWjV5SGtZQmdFdWI2TnRZMTEyV3hlQm1TLU43Wm5NZXFYVXdDZkhUbG4zNnNJNjVjcWc0NmpTSHZWcFBfY2FaWDZXalNXUU5ocGFKVEdKbzV2ZFE?oc=5",
+"o": "comal.news",
+"via": "Google News: dc-utility",
+"lane": "search",
+"at": "2026-11-29T19:26:19+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "61a492550482",
+"t": "Google paused data centers in Belgium and Virginia in the same week, exposing a transatlantic AI policy split - Fortune",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeUZMVzlhaURwZFZ2WjBtRUN2RVczMnF6RGdpcnhNRk1yY3NfOW9MeGEzN25mc2VTN1RXdERmNEQycmx1X1VsVDhCNzM5S3hTOEI0cTBJa0dVY20zd0hBbDRGS2IwWldmUk1TMkY4eDE3UVlzZFhWWVB2WnloaTdjcUw4cm50bkpwRkg4?oc=5",
+"o": "Fortune",
+"via": "Google News: dc-water",
+"lane": "search",
+"at": "2026-11-29T19:09:00+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "455bbb0295a6",
+"t": "GS Group Breaks Ground on 1.2 GW Donghae AI Data Center - shattered.io",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPallIbWV4Z2VReEVmdWJwN1pSM25FV2o5OU9BaFZIbkdCZlB2Mi00b3JjalYxZ1JPWk8tMU9XQnJkVTN4R0wxSGRUbjdvYTV4UFVOUWtiallqR1FxTGtfTFFSUVpUNGdrc0ZuR2gyekZRaTRkaVAzUEF6TnVUR3hoM3U0ZFJpYzJuR2c?oc=5",
+"o": "shattered.io",
+"via": "Google News: dc-incent",
+"lane": "search",
+"at": "2026-11-29T19:05:11+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "1d621e425b17",
+"t": "Wildcat Ridge Data Center developer appeals Archbald zoning denial - 90.5 WESA",
+"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTTh6eG1pU2V4ejcyUzI4U2hrRkg2ODd6OGo5YW9PWVcwUTQtaGV1MG9lWExwV3h1OUJEVHJLdXVtYXNrOTNpa3hYTmE4d1hjbDZycFZPQTR4Vk45V3QycGJDeEdZYi11TVhBYjRhWE9oY190M1VodkpCakN6Vkt0bklVWGptcDdQNUtyazRNcDB0UHpxMHg3WWJpUElndVBmbElaaXJENXFyLW1hbGJj?oc=5",
+"o": "90.5 WESA",
+"via": "Google News: dc-zoning",
+"lane": "search",
+"at": "2026-11-29T19:00:00+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "abfbc58936f1",
+"t": "Google Seeks More SpaceX AI Computing Capacity Beyond $30 Billion Deal, Musk Says - FinanceFeeds",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX3pLUEpncURHeXZJNWc1OHVMd19aTEs3dDNELWZGOHJZWWZQX1o4VTQtWWplczRYYnY1YzI4bldQemxYdVBuRWdydVROU25temNKQTdUbjFHWU0tV19hV3JsQ0phdTRCZnFralh5c3FST3hDVVUzbjhCT2puQVYzOUxnTWdmUW9xdmxrYjVtZDlReG96OWNWYjZ1enMxM3lLNWZPb1JQYXI?oc=5",
+"o": "FinanceFeeds",
+"via": "Google News: ai-deals",
+"lane": "search",
+"at": "2026-11-29T18:56:58+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "7630348c7ceb",
+"t": "Cheap Gas, Pricey Heat, and a Grid Fight That Landed at FERC. Here Is What Thanksgiving Week's Energy Policy Means for You - Energy News Beat",
+"u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOOGI0bXlvc1NDbnZ5blE2NkRBUUZwSEx2aEgxcHV0TE91OUFrZlZMQkttWlNOUTBrd0NrdmljRndQUUtIMGg2TDEtbFJvUmhNa054OG0wTlB5NS1TTlpRazhGbTJfQWZ4Qks2aGJlSjUtQ0doTlBzY0R3TzZZajZzdENEakRyZUlCWXhpVUQ2d0ZMdWJXZjd3N3dHcS1uaU9QTkJsTHowZXhaX1YyU1VwdUlwUnlmRWtuMHR6X1ZQM3d1Y0ItaGM2VGkwT0ZGQzBrbUVueUNhMlJ6VHdldUEtN0hGTDVLNkdOdC1zX3pqdVc?oc=5",
+"o": "Energy News Beat",
+"via": "Google News: dc-utility",
+"lane": "search",
+"at": "2026-11-29T18:54:27+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "bba84ea21781",
+"t": "HPE and Dell reshape their businesses around AI as memory shortages drive server growth - Tech Edition",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPXy1Pcmk0WmFoU0NPSDBMeUp4NzhUSUJRRUl2WDVESVdsU05wYVU0c01oRy1mWE9jYTJ6Q0xYaEIwT3RZREd4cDJmQm5iZExqaTYzMmVhbDNjZEhiX19FcW11NkhZOUpTVzlrMy0yWXF0eU5xdkxJZ1o4cFRyNk9sMFFUVUtjUEx0Z0pfRWJ0cVdYMm1iRWdnazcwY0NDelNpWHBQeGJvNFU2Y0ZIeHZEYQ?oc=5",
+"o": "Tech Edition",
+"via": "Google News: ai-deals",
+"lane": "search",
+"at": "2026-11-29T18:50:53+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "3fce0f637fca",
+"t": "PJM Stakeholders, Board Debate Resource Adequacy Priorities - RTO Insider",
+"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMzNMdjM0ZmkwYTRxNDE4T0s0dmt6WElkc3VpMmdSQ3BtTU1vSjVEVFc4VHE2QzlPWEtxWHIzdmJQeU1oMDVGcGJyZWgwSkt0RTJOdW1UcUtyVmFfcDNBc0NzZnVaMUhHOFRaczJ6bTJBZmpLT0tXMVdQMElWSlR6eXEzSUxFd3ZLLU9PZHBZTlY0a0NPTzh5Vg?oc=5",
+"o": "RTO Insider",
+"via": "Google News: dc-utility",
+"lane": "search",
+"at": "2026-11-29T18:15:25+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "bcd0b42a4cc6",
+"t": "Google Belgium Data Center Halt Follows Permit Order - NeoTeo",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbjc2R0h0REphVkwzQS0xbVJyVi14dERMYzBWVjVpbkVBS1d0RTlMbGIwdENzYmxscDZQelQwOEtYSEVUZURSLW5TVFl2d3NLN0YzekVsMG5vMWtVdl9kUFotRklxVm9mTDJnY1hlNUhvanI1QzRuYTFXX2FuNkZMcUo1Um5IMll3anVtQ0RENUNEbHhG?oc=5",
+"o": "NeoTeo",
+"via": "Google News: dc-water",
+"lane": "search",
+"at": "2026-11-29T18:09:55+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "d8fd07f005d5",
+"t": "ICE and the Police: Is There a Labor Law Solution? - OnLabor",
+"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkbExGN3ZPV2RjNFpJa1k2V2NmUkx2X2NRbjBjNklJdjdSaDJYZFJmX2huallLVHZCWEcwREx2Y0RfZXBpYjl4bUtMOGR1eS1IY0JjSU5aQVNRaHV4TUE0bW5kVC14WmM3b0dDd3hlTTI2RjVSeXBpVA?oc=5",
+"o": "OnLabor",
+"via": "Google News: contracts",
+"lane": "search",
+"at": "2026-11-29T18:07:40+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "a4632c78df09",
+"t": "AI layoffs are coming. New Jersey should protect workers now | Opinion - NJ.com",
+"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUWtoSzJTNTJCZWotakdlNl95TTVYNWpXLXIxTHc2NkJzaF9QN1pYSGNNaGNYU3ZoOFZVaF9ZUlB6anc0ZmE1dmNqU29JeWVmOXJIcExuNjI3bmVSU21lM3NyWkRlejM1dlZCWTNaZDBial9ZalRzNHdPODh5SlN5akxiSjFtcHBlWm9sX0huRzEwZDNjRS1UM0VWVWhJMW9FYW95RkZlWWlGMTg?oc=5",
+"o": "NJ.com",
+"via": "Google News: labor",
+"lane": "search",
+"at": "2026-11-29T18:00:00+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "2e95b64db5d5",
+"t": "Animal services, waterpark money, data center rules on busy Fort Smith Board agenda - Talk Business & Politics",
+"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdDZocXAwbWZDd1ZmaFJpSWZQM1EzOElhbkFFb2JEbm5ZYjY5U1pnNDBkcEcwNkllUHhNRmVoSWhMTUU4SnNDWkRNck9jV2syV2oyVnJheFUyZzFWVWp6cEpON1RYQUxjOTdwSVVEUVlnLUNqVFd1NXFTRGIxMFNWRWJ2dVNIRlJJclFWaktQQ2F0SUxqRVhWMTJiY29neElvSHBGa3dIdFlSQmZWSW1LT2pCLTVqUQ?oc=5",
+"o": "Talk Business & Politics",
+"via": "Google News: dc-water",
+"lane": "search",
+"at": "2026-11-29T17:52:08+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "ce09c9fdd27a",
+"t": "OpenAI Files Counterclaims Against Apple in a California Federal Court - BBN Times",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQlFSeno0N2J2c3BkUDlDLUY3a2lIbjVjSDF5T1U0OExtSnBOOVNpdXNocXhSSEJQUnd3cG1GbXNVa1pfc3NCbF9yUWx0UjJqUDhTcWk0eHBPZk56ZkJ4NUpzTF80U0N1ekVoY2VNM3dGOHZUeERHRU5fOEM1Y2kwOTY5Sl9XR1ZFelU4ZXBDd1huS0o0ZC0tMkRqN3FpSmJjR0tlbXlpTUM?oc=5",
+"o": "BBN Times",
+"via": "Google News: antitrust",
+"lane": "search",
+"at": "2026-11-29T17:27:20+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
 {
 "id": "f9221523ad9b",
 "t": "800-Megawatt Data Center Gas Plant Moving Forward in Central Ohio - Columbus Underground",
@@ -37,6 +509,17 @@
 "status": "unverified headline"
 },
 {
+"id": "e3aea8381130",
+"t": "IT layoffs put worker protections under the spotlight, say unions - TradingView",
+"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUVhVZHMwaFRCN2tpTnktWElINjRqUWNDU1g4WDRFZ0tWVzlJMTdLX04wdmhMRDFtNk4xZW5UVEFxaWNNQ0JRNW9FWWl3Ykd1aHZVeUp4UzZrcTR5Qi1SQlNRcDBRUkFzajNPVTJOVXhwYWw0U1BwZE5jUnYtS0otX1N3a0FuRnpHckVrdEt3ZVowQjZwV2JXTkhtbG1wSUZnWEVudXpXdjIxUVhDTXZVRkQ5b0hST2I5RDR3YTBR?oc=5",
+"o": "TradingView",
+"via": "Google News: labor",
+"lane": "search",
+"at": "2026-11-29T17:00:57+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
 "id": "0829e0cf69e3",
 "t": "Pentagon's $413.8M Carahsoft Salesforce Contract Explained - Hoodline",
 "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd0JNZGF6RGFCdmZLRkV3ajdaLXF4SG9jbWwyX29ONFBybmFnU1cxWjBIaXRZSUZSVk8zR25sSXpiUGlQbDV5Z2FkUkVqaU1jOWJ1RmFpMG9iQXRIX21vUUoyRDJNWDdhZFdLWUhKazZFN3NfSUlJcWh1cHZyc252NU15SFl6aUV1MWMyRVB4SjAxUVBGSUVKUQ?oc=5",
@@ -59,6 +542,17 @@
 "status": "unverified headline"
 },
 {
+"id": "67e51c6a3538",
+"t": "Inside the federal push for a $6 billion data center - VernonReporter",
+"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUEdETU5QdzRTZHR0M1JROHNpemtBLUthZVE5V3luZDRnM2w1ZTBlWWNPUkdEYlI0alhEM1hGb0xteDJYVHRaWnRzNm1QUHRGVEQzWnkzMXR4VERleUlTNHZsSzlodGI3QndTX2x6RHRfOGRmeHJndjltbHV4UU1lazROeHRhdw?oc=5",
+"o": "VernonReporter",
+"via": "Google News: dc-water",
+"lane": "search",
+"at": "2026-11-29T16:39:59+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
 "id": "3cc19bf1307b",
 "t": "CrowdStrike Is Buying Zscaler for $43.9 Billion. Don’t Get Too Comfortable Yet. - Barchart.com",
 "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQURxbVI0M1J3cTRJM3gxTG5uU0s3YkxMMzVuR1hmRjc3QWRxWHpQVDcyelFlNEZlQ3Q3ZUVldjRZeTdaV3hhNWw2d2k4VGdkajFYMjE5aXZJLUNyTEVEVDJGT0RLSjVGVnRBOTlNMklwTGNmTVhLeVVzeUVKaThvazlYUlVLS2RGdkhreFJtWU9ueTFXZ1dzMy1kNmRDaVpNUDI2blQxQjJYbF9JWWQ2RVlaZTJINzRoWVhN?oc=5",
@@ -67,6 +561,17 @@
 "lane": "search",
 "at": "2026-11-29T16:30:03+00:00",
 "seen": "2026-11-29T17:45:42+00:00",
+"status": "unverified headline"
+},
+{
+"id": "edb38eb86cd7",
+"t": "Data Centers Draw Abilene Builders' Skilled Workers - Wisevoter",
+"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX09BcUM5LUZvaFVkQm9lMXJYaEtFUk90X19TWkVFRVVqRHAtX3FhTm5UT0xsdlN5Z2xRby1INV9xcFJucnl1aEFkSGhGelhnOHg1Uk5SRlgzN3lCVnU5ZUJNUFluTGhYUUtuSkwxS2c3dk5FbWJIRVBwM0ZYSHB0OXJTd0ViNWwwcDFFREhkQkdMVEo0M2JVWnEyMjdERTFDczlMRUxzWW9lMHM?oc=5",
+"o": "Wisevoter",
+"via": "Google News: dc-zoning",
+"lane": "search",
+"at": "2026-11-29T16:28:30+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
 "status": "unverified headline"
 },
 {
@@ -158,6 +663,17 @@
 "status": "unverified headline"
 },
 {
+"id": "63a0d1bf4036",
+"t": "Here Are The Governors Who Want To Put The Freeze On New Data Centers - The Daily Caller",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQlBvMFBqVVRWb1RaelNJUlh4U210enlSdEV0RHVweEYwSmh5WmFFUWtabkgySGFKQW5JeTJCNDM3SXZGWGJZUlB4UlI3RGo2TnJUZWg3WmhzeF9hcDFQS3FsZUMtcHE4RllDR0FDb1YtbXdScTFVV3VHSHRHelRYWVljY1hZakdDd2gxMVJWZlNmSC1Oc1hoUUU5d3RHOTFPdnZUVG1manRSdw?oc=5",
+"o": "The Daily Caller",
+"via": "Google News: dc-zoning",
+"lane": "search",
+"at": "2026-11-29T15:00:00+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
 "id": "c8fa6556203d",
 "t": "US Firms’ 2027 Resolutions Probably Won’t Include Cutting Back on M&A - The Daily Upside",
 "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYVVlVzVXOHJ1UGJYUlNyTm9qT3dWR1VhRndyNkNrbUhQMVk5YWl1MFkyYW1oYVNoVWNaVnNlTkxkYWxsOXRTX3dIVk1pRDhRcVZMUGhuR0lDVkJkd1dEcWJpNDZDenFaTEFFOGxPU0JrenpyX1VVOGhHdmVmTEhJUGJncDdQY2I1aEh5Skh0T0xNZmZDSmxaWjR2U2E5WmlUbDhBZUlSYWpYVHp0SVE?oc=5",
@@ -177,6 +693,17 @@
 "lane": "search",
 "at": "2026-11-29T14:48:54+00:00",
 "seen": "2026-11-29T17:45:42+00:00",
+"status": "unverified headline"
+},
+{
+"id": "8fe8f49f5546",
+"t": "The FTC Wants To Know if Companies Are Charging You More Because of What They Know About You - www.techtimes.co.uk",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY1RLNXVFTFlUczJQN0RFR3lpUGpWNUFjdUtqdFFmbTE2VUhHRmR6WWZuUWNnTWxJenVsbFZUeUt4d053TFhUWlctLTlJenZzbDU5b1dPRU1qSWhyNHVwak41RlFwYjRvdTRqQnZjYXBIZ2JLUXVIUGhGcEpJYzYyT29nek1BVm5OLXc?oc=5",
+"o": "www.techtimes.co.uk",
+"via": "Google News: privacy",
+"lane": "search",
+"at": "2026-11-29T14:46:41+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
 "status": "unverified headline"
 },
 {
@@ -235,6 +762,17 @@
 "status": "unverified headline"
 },
 {
+"id": "0c8828a83794",
+"t": "Congress Asks 12 Tech Companies Whether Secret Contracts Are Hiding How DHS Uses Surveillance Tools - www.techtimes.co.uk",
+"u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSE5uVTZVN2hJa3R3TjVSOWlvM0NjVktTUjlqVFhDQnVSNC1iU1VqeDNsR0hTZFRRZFN6OFJmUjNnTVM4bmhzV1ZXbE9xWC1uUzFXeGdQS3RDay1VTzZ3NlFIUHF2WFlHNnBheHVqX1RWY2RsR2N3dm5nZ3RHM0FIejNqU05LMXViTUZ4RXNDYS1pTnQtRk9xaE1GbVBBWktrbnBhNDBWQXI0SURleWt0SktuT3lGUUtOcjB0cmhvd0xxanJ4b0RKMzl3X0JXLTZI?oc=5",
+"o": "www.techtimes.co.uk",
+"via": "Google News: contracts",
+"lane": "search",
+"at": "2026-11-29T13:32:53+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
 "id": "7caff22d218e",
 "t": "DeSoto County Week Ahead: Data Center Hearing, Board Votes - DeSoto County News",
 "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMnA0YWhvZy1meXJJUTRBemdvZEpmYmFDc0k0RTlwbHh6OUFhNkpGTmgzZGxqRDBxS3c1ZW9SbVQwWG01eXdfd0ozdjVjYzBFdU54RDNQZkxpemxuT2dhNC0wY0tjZE9OdGRRUGpfby1QOW9vQ0hZSkxKcFlUWHNaM3B2SVJITE0?oc=5",
@@ -243,6 +781,17 @@
 "lane": "search",
 "at": "2026-11-29T13:26:04+00:00",
 "seen": "2026-11-29T17:45:42+00:00",
+"status": "unverified headline"
+},
+{
+"id": "0dd910ac4413",
+"t": "Data centers don’t have to be a burden on local communities – and can even support them by generating power and repurposing waste heat — Gregor Henze and Sean Shaheen (TheConversation.com) - coyotegulch.blog",
+"u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRVlTbGVxRFRjSUZ2VVR3ZFVsaTBaNElGYnd0MGJIelZiQi1ROC1WbzFiNng3R3F1bVl3STF6Wnp4dThYcm5RdXRmSS1IUFNKODlYQXZLcEM2c0dwWWxXR3FOZEo4UWZya09MVHFXcWZfQnFzeVFGSzB3ak8ySWY3OUpSdGxmR3dkM3hwZVhUdldXUjc4TXE2cGU0eVFYbEtfOVhNNnl6LWZIMlJkcVZESmhlTHNsZmNINmlWNXZWWnhxdXZSM09pRW5nS3lCTEt1SHBtRDNqTVJjUkpCWWZRaVBONFBLaWFXeldlQ0NkbC1uWk5FajM1TklBMVU?oc=5",
+"o": "coyotegulch.blog",
+"via": "Google News: dc-water",
+"lane": "search",
+"at": "2026-11-29T13:22:37+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
 "status": "unverified headline"
 },
 {
@@ -287,6 +836,28 @@
 "lane": "search",
 "at": "2026-11-29T13:00:00+00:00",
 "seen": "2026-11-29T17:45:42+00:00",
+"status": "unverified headline"
+},
+{
+"id": "8eb49919a1f9",
+"t": "Digital Markets Act Enforcement Google Fine: A Founder's Plan for Platform Risk - Global Advisory Experts",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQTRGaFV5Mm5QbmR1R1hhZGREVzVsNXhNb1dpRVlENW5qb0pwVjZNRjVsX1ZBOFRnMTIyc1gxRFh2OVlUaWppcnM5MV9tU0Z5OEZJRXN0Vk5qLW1GVS1NMms4WDQ1UXdkeTFoWUtjX0cwcEx3YWlUcTMxc3h5amd5Z3hrVWZKVlNERDBkUEJwTTVFTWhGbU5wbmlFMW4?oc=5",
+"o": "Global Advisory Experts",
+"via": "Google News: antitrust",
+"lane": "search",
+"at": "2026-11-29T12:49:27+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "07292a5ef45f",
+"t": "Belgian AI Data Center Halted By Google: What We Know - NewsBreak: Local News & Alerts",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRFVncWxYbFRvYXI1V2ZuUk03ZVVfMnVWRlkydWUtVmN5RV9laG1zYnJtd1ZobmxHR1I1U05OdEJsalBrRUhvd1JnbHV2bXlGUmUwZDlaSDd3b2xjNm1XWG52ZEFjLV9WVmg2dVQyOTlRc0lWVDByQXhldG1pV0FKUkQ4dEw0eHQzd3FVb0EyREl6dzZ1Y21IeTd2QzZTZkFwWmhTLXFMQ2VZZnhidlVZc1U2bHhLNHM5?oc=5",
+"o": "NewsBreak: Local News & Alerts",
+"via": "Google News: dc-water",
+"lane": "search",
+"at": "2026-11-29T12:48:13+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
 "status": "unverified headline"
 },
 {
@@ -431,6 +1002,17 @@
 "status": "unverified headline"
 },
 {
+"id": "fd94469d5de9",
+"t": "Eastland Mall Draws Black Friday Shoppers in Bloomington - Wisevoter",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdHJXSF9JWERfZ2RtamcxWXQwcUZCUnduNlVSMHR2aUtGd3pXeDM5dDkyanlFak9qTXpaUzRGZXV3U0dKa1RsQ3RMOTVmbVBBdjRrc0NKNFZTOFpBNjdzNEtqanBkZXlRcnN5NTFrZzdtVF83LVNVQnJfZnE4SUwxdmNSMGpzcGhXOWpMTC1Ycll6WkEyZG52LS1LTQ?oc=5",
+"o": "Wisevoter",
+"via": "Google News: dc-zoning",
+"lane": "search",
+"at": "2026-11-29T10:48:30+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
 "id": "f559b7024515",
 "t": "‘Godmother of AI’ Fei-Fei Li once said weaponizing AI went against her principles. Now she says war will use it - Yahoo Finance",
 "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUEIyalpHOFFlRW95YlBDNWZuOS1WRGF6TllJTkZiaU1jR21GeFdSMHM0dko1REFqVEJXZXFkQmlfdWp5SVI0YjlmaFA3Z1BhXzBzemNCa2tQRHNDZmpGOTRzNVhpT2NjQVVsZnM0YUhrQUZSd045MFVEYzBwQUVxQ21kRnQxNlJpXzVmRkVxQ0k?oc=5",
@@ -442,6 +1024,17 @@
 "status": "unverified headline"
 },
 {
+"id": "9760365d0f5c",
+"t": "U.S. Senator Cory Booker Demands Answers From NVIDIA on Trump’s Intervention in CEO Jensen Huang’s Reinstatement and Presses NVIDIA to Identify the Federal Officials Involved in Discussions About Huang’s Reinstatement - Sierra Sun Times",
+"u": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPMU1NS1lqZUVyQ2pFSExxQWFmX1VVWDhtMDNjaHV0bGExb2ZzRTU2Qmtqbk92Sy1VUzhxbmNfaW1UVWFGUUxaYm1McmlzMmlaM2M0YjBHY1A4b2w1Y1M0RmI3bWI3SGxyOThoWGhQTmJHUDlsbElYTS1JZlowc0o3bHNHNGFybzJ6WXJkQ0ViWXkxV2lYU2NqTDE2XzdtTFZNbGV5ZW4yS1czaGpkamQ5a3JEUFZoR2tEN2ZtRlNlM1pzbDYwUmlCbWlpNFpIQWRfOEo4eHUtd0xvOF9WOFV5VTBXeU5lVXFIb2hlOV9ZX2pBVDI1d19UM3kyWU1mWlhhaDMzM0JMNlk2WVVabmlSSFhvSnZOTU1fMXVVTjRsU3FEZ09aS25wcVBzbUdfUFVkWUJNbXp3ek92eEpWeVI0YWd6azhreXNqVWd0VUozczhISmlmTmF2bUlFckpoRFVHSGhYQ3UySVEtQVJSWk9kQTZhY3RkVUdlbG91Y1BjUFV5WjNDbC1KSEZrX0FqYmlrNlloREgwWFJicVE?oc=5",
+"o": "Sierra Sun Times",
+"via": "Google News: antitrust",
+"lane": "search",
+"at": "2026-11-29T10:27:06+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
 "id": "1fa45116276c",
 "t": "Data center moratorium ends; Poison Control Center report; Stolen mail case - 97.5 Glory FM",
 "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc0RyVzhiYlM4U2ZhMkxoQ2laYjJHcWVqVFJOd2YxT2hRZFhNdl9jQmxTNFRPdVRBODlKM3VCXzFoMThyMVdSRU1uRUc4NW9jRU8xaTVFTWhqTkhqZDVzSXV2cTRXc3lDMDVEaVNleGFmdjJKazZ3RkFCVDlFLUVXTVQzTlNKUF9mbFZDRU92a3I3bWEwRFJTa3Qweno?oc=5",
@@ -450,6 +1043,17 @@
 "lane": "search",
 "at": "2026-11-29T10:08:57+00:00",
 "seen": "2026-11-29T17:45:42+00:00",
+"status": "unverified headline"
+},
+{
+"id": "70a048fbe781",
+"t": "Opinion: Cherokee County shows why data centers should build trust first - The Asheville Citizen Times",
+"u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQblpab1Z0d21oMUVUVk5Oc3ZmWWFtTW0yT2VNVzNRSnVKdHV2ajJWdHhzd3BQNFp6LUdSOS1jMUQ3enI3eEw2OG1IVGk3UHQwVWUtUWVRbVU3OVpnRHFXOGQxTFBkYl9KOEM4WmpKSjA4VXFlYjE1NWhNN2pUZWpWT0tvN21DMXYtaWM4QUwtR0J2NVRnTGExRDZWYlZxZGZuYUxqMGpmdDcxU253RU5hQVdzajMzckZMdEJhSVQxZVY5eGstMXdWVFAyUVhnZndMRnpBVlVR?oc=5",
+"o": "The Asheville Citizen Times",
+"via": "Google News: dc-water",
+"lane": "search",
+"at": "2026-11-29T10:03:00+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
 "status": "unverified headline"
 },
 {
@@ -529,6 +1133,17 @@
 "status": "unverified headline"
 },
 {
+"id": "4616493d3d11",
+"t": "Google halts Belgian data center construction over missing planning permission - Türkiye Today",
+"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVThReTlMaGRXdTNiWk16T1V6VEhFUmRVU0pVRHBpYjN0OGRtUVAyM2xVdjBPbnFVNFg4bS1Db3ZEaWF0TkNSZmxWMVYySDBWS0pTMktacXN0Q0R6SzMtZG9ycjhlb210OHVHVGNHZ0Q4UTBFZGdSd3Q4S092T1UzVWxBYmNQUTJuX1F3V2VRV2dNdkZTMUxhSlBVams0enlyMEw3QnQ1MGJzQXNndTlTYVZIRVl2aGVBYnJkb29EWGZjZw?oc=5",
+"o": "Türkiye Today",
+"via": "Google News: dc-water",
+"lane": "search",
+"at": "2026-11-29T08:29:19+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
 "id": "1608727536a7",
 "t": "Danny Trejo Says The Daily Wire Threatened to Sue If He Quit Pro-ICE Film Pawn Shop - SSBCrack",
 "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaUs3MW9CNE10Wmk0ZW9YZDVSR19yYkhRUHkzTnhZLXNyRktDcDk1dklMWTNHVlNmblJYYzk3YVhRQlhIMnJnV1JyY2lVOXNRVHJiRG41RzYta2J5SDhZM1FJbG5iNDhieWVYS3ZUUW5fTmZfRGQzRFJma0NZRlpCTzFwN3dhQ1k0ZTJEQVNCN1c2T19RYzJTX2RvMzNuOHBXUktYZWd2ZlRndVY4eDE4?oc=5",
@@ -584,6 +1199,17 @@
 "status": "unverified headline"
 },
 {
+"id": "7a9f772b7202",
+"t": "Magnite's 2027 Outlook: Connected TV Platform Solidifies Leadership in Streaming Ads - The Globe and Mail",
+"u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdE5JLWM1eHVxQlUwSml2a1dsR190SUtKYS00RmpPd2NzZmRubDhZU1FBNHBFTkpPQ1dTOFo5S1dlbndmbWYybzllTzA4cm43UndTcUpWSWFlSlFjLWpLWXZISDFiSm5IRlpFQjVVaTI2T05kZ2RUWmFrbElCU3RfS3ZzR081LVRRNE5RM3pldnh0Z1UtWFlMSnAyb1IzSnhoVE1md0ZpUjFlcllONkp6eTllVmlSZkRYTWpnVEdOOGpVUEtMNlQ4YmFMclBnTC1PZXBZVW11OG5lQXpQSWt2aXhIdFJmek9IZWZ3TkFVTmNja1dSWFE0X191ajBfZw?oc=5",
+"o": "The Globe and Mail",
+"via": "Google News: antitrust",
+"lane": "search",
+"at": "2026-11-29T07:23:49+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
 "id": "0f61b16c30f7",
 "t": "Tech This Week: Jensen Huang returns to Nvidia, CrowdStrike’s $44 bn mega-deal, Apple’s AI crackdown - The Financial Express",
 "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQT19JQXk0Q0tvQU1UWk9Ga0tzcmpoRkotSG5kZF9NbW1rRkdZaGx4SkFyTXJ5MUxJN2dkeFpJdjZmR1ExZEx3QzM3Q1lLTWlkbUJJUEU4NEtwMXFrUVdhT3lKMm0temxzSDMxS0tLdTdiWldtT0xqcGFtMVJPYldWVi1iRHhKOURyZnZyaE5ZQnVkeXE0NVFoU2RZYksxd25qNTN5MGRYV1FzYS1FcUZiMklwNW4tV3ZvUmloY1M1QjF1MkJkck52QmdxNnZTWHZTSGtRb1RNTHVLenBEQTJxalVIOUpfMVnSAe4BQVVfeXFMT2s4WmNTYW9Tc3dXX3pUd09hRk9VbVdocDczSENMLUlVUVE3NmZac3RWUTZONlNCVVF5ckotcjRoSTVORk96MktONnl0R2Fib3J2Z0NuWVhxQVphdGdSSW51SmZJdkd6b0ZzaTJicW5aSlJRcFRlM3c1WlNNSTFZNFhESFdMWDhtbjRkRnJmTFAzWmVYUHVhTUg1UExGTTN6NldxNjdXYlNHWTZCdWJCVG12YWhISDRJaF9BTkZQQk9TNUtvZGRnQ01mcjNONEU3QU1aSFhLeVFnYmRuNE9RRjhmOXRhdy1aRWFkMDVMdw?oc=5",
@@ -625,6 +1251,17 @@
 "lane": "search",
 "at": "2026-11-29T06:16:30+00:00",
 "seen": "2026-11-29T09:07:10+00:00",
+"status": "unverified headline"
+},
+{
+"id": "d9029afd991f",
+"t": "Theresa Rodriguez-Moodie | Paying attention to the real cost of AI infrastructure - Jamaica Gleaner",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQjJpM1BOM3dIU2o0SjRrM0pycFlmS2RraVlEUl92WHlLOUtXTDU3Vk5CZVRnalo1dUE5QXpQdWtNeGJGTE1penlQYVQ0RmY0a0UwUkxOSzBCUjlfZV9FOXRsNnRqcWpBb2VDbGJfRERteWw3N1dOQ3NHMzNJdkJ5WjBaZldzcXZ4VVZLYzJ2bTZ1NnhIVmllYnRfRTVwS3VvbmhOLVYxaHBwSUtLd0Y3TlBiR0ZzRTlXQm9n?oc=5",
+"o": "Jamaica Gleaner",
+"via": "Google News: dc-water",
+"lane": "search",
+"at": "2026-11-29T06:06:23+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
 "status": "unverified headline"
 },
 {
@@ -771,6 +1408,17 @@
 "status": "unverified headline"
 },
 {
+"id": "e9163d208daa",
+"t": "10,000 jobs at risk as SAP restructures business around AI - The Indian Express",
+"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMDFXZ29VRmw1bWxlcFUxdFNZWi04WGl0bjdVSVVUZXp5ME1rektxMDUzdE5TemJoWVJYZWZrQ0pER09BSUxCQlZCVlpTckpEUmhSRlNjNWlFaTF3VlVfLWdjRVBMYlUzanFtYnhsbHJwTXJndFQ3SmUwMEdjZnl0QWg4dDRxbFEzRmQtMkRPbXduU2VNUzBDNzJZMHVRX2h4TTd6cGlnNEJoNHZfU1dFRUd30gG4AUFVX3lxTFB0ZXFMMGhXcS1obEpMcWMtUUx2OWNiTkZ0UjNIUkxRT0dNY2drZ0JDeEJWRmtLZkk2U3RkRTdrZFFlR1NsN2lCcFBVRTJqNjNqcTFLSkloOW1SczNWWnNaVUpYWXZUeWhYSHBNeDZCRjVpYXdSNHV5ZS1fZlBSWHlyMlZ0WDhnOVhaVUFObmkzcjFGUmxLQTJlM3ExX0d2M0czTnJULW1abDRxVWRUYkJOR1dpVzItOU0?oc=5",
+"o": "The Indian Express",
+"via": "Google News: labor",
+"lane": "search",
+"at": "2026-11-29T02:37:00+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
 "id": "6fae44448ff8",
 "t": "SAP plans 10,000 job cuts amid AI business model shift - TechGig",
 "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZFU5aC01bXhjVFh2aHZpdXQ5QUNSOHcwRU8yTDNfdF9aYWhfRl9OaENNN3gwTWt4TjJKTnloM1BNdVBUYWZKSU5yRDI0ZWpXOEZ0RlZtTzhhdlVudFprV3NSWE5Kb1N1Yk5yYzlmTTc0cVVEMkppTnZCRG1oZWNtOU13QjY2cHVXck1zMmc3RFFld1VwUHpwR2hkUUdHR3E3aUFB?oc=5",
@@ -870,6 +1518,17 @@
 "status": "unverified headline"
 },
 {
+"id": "f4951c84f82d",
+"t": "Residents oppose data center water agreement at packed Crystal Clear meeting - sanmarcosrecord.com",
+"u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPRmRRNDB6Q1lUSzY5aFFOYkIxMFBZaVIxeE5XOXVVa3V1bFZReEhkN1puMURqVDExLXpkMXlaOS0xLWh3d2poNC01aVg0QU8tUDRrNEcycVJ1X2F2OGtyLURIa09oUW9TcUFPMkZTcWdrRTdfbXdoOUZyT19VVTNRWWExQ0xqaDZnMVpUQ3RiV0h2ZUtFV0dJc0lNY0VLVXI2cWZJcnFfZ3VBSjVCYk1PVjY5Q0RXdWVxVFVxV1hQRjQ3X3VLWl90SUNIM3lva1ZpNkZaNDBVWFR1U3MtQ2pNcHVoSjlSMTN5b0FLczh3TEpwZlFLZ3c?oc=5",
+"o": "sanmarcosrecord.com",
+"via": "Google News: dc-water",
+"lane": "search",
+"at": "2026-11-29T00:35:13+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
 "id": "deaeb215b01a",
 "t": "China's Rockchip posts six straight limit-ups after holiday, edge-AI leader's market cap nears 90 billion yuan - BigGo Finance",
 "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YbHRLYlBWSEtLWDN0SGQ0cF9oa2pHT3ZtcnI1Q09Mc3pMRHUxQmhSSWl2Qlc4Y0VjYnRWTnczNFoyek9WaWNFTkdUOEd3WWNRc2dOQlJsZjFnV0M1VXRRQWJpTlU3Q2RhZ1VkM0dsZE1sMC1mbEE?oc=5",
@@ -944,6 +1603,17 @@
 "lane": "search",
 "at": "2026-11-28T22:03:09+00:00",
 "seen": "2026-11-29T01:24:24+00:00",
+"status": "unverified headline"
+},
+{
+"id": "cc9d6dccccb7",
+"t": "Hertz’s 100,000-Tesla Bet Already Cost It $245 Million. Now an Antitrust Suit Says Tesla Sold It Those Model 3s Below Cost - Yahoo Finance",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQTlrcGxBb1M1N28zS2ZtMmxtWlcxcC1NUkNxc1VwSUhEcDh0Y2JOWlNlZDVsTF9KbXFYQkhsalRsUW4yV3U1c2JjenFwQnRBcWpBY0tEM05kMjZrZ0NqTmZGQThpZ2FOdm5xNElDNFp6Q2ZiS2xNb2ttYmVhOXBsY1BOZUE0TG5qdUhNOGtzMlBWZw?oc=5",
+"o": "Yahoo Finance",
+"via": "Google News: antitrust",
+"lane": "search",
+"at": "2026-11-28T22:00:00+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
 "status": "unverified headline"
 },
 {
@@ -1032,6 +1702,17 @@
 "lane": "search",
 "at": "2026-11-28T21:10:15+00:00",
 "seen": "2026-11-29T01:24:24+00:00",
+"status": "unverified headline"
+},
+{
+"id": "aad4aaebeb1c",
+"t": "Why Gov. Landry now calls data centers ‘digital factories’ - KALB | News Channel 5",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd3JDS0MyMGVaQXJhNzFJMU5RcGxwdVR0X003Q1ZUaTN4cVBodUp6UER6VjlYNXp5M3BoOFZPMmJjbzhEZjVobFkxNTFCNUVfTTJKU0pHNkdoeWVUVHRDc3FBZUFJbGwtdmRsYXJSQmRSUEVETGRGTlFyckptcTVaSU92X3FMSnQyTUpuaUZuZklIQQ?oc=5",
+"o": "KALB | News Channel 5",
+"via": "Google News: dc-zoning",
+"lane": "search",
+"at": "2026-11-28T21:10:00+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
 "status": "unverified headline"
 },
 {
@@ -1277,6 +1958,28 @@
 "status": "unverified headline"
 },
 {
+"id": "b23533511bc1",
+"t": "Reader Opinion: Vote no on permitting bill - Brainerd Dispatch",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYkwwd2pvQ3hySXBDVjdRclp2bUQzUlp3SXZNOWtEWnU1NEdPR3dDcmFKSTNadE5KYVlUTjFaWS04b0M5ekM3dUxiZmxLSjVHNy12OFp2LXlOT3dWYzBDWTV1UlpNYy1oVDJ1MWMwRVMtQk9NcUdBWkl3Sm1mc0VMOXYzV3FnVVE1aVJiUzZESVY2d1lz?oc=5",
+"o": "Brainerd Dispatch",
+"via": "Google News: dc-water",
+"lane": "search",
+"at": "2026-11-28T18:05:12+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "22c67b646e6a",
+"t": "Do Data Centers Guzzle As Much Water As People Fear? Cheyenne's Numbers Say No - HotAir",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY296TUI2NEZSWmFXeFlmVTRfVnNCOHhTbDlXeHNwNXJOUE5aaW5fVERwLVotNXVkdncxOVZsdHNidGNvcTNwV3JNSmx6c1o2R0hwZnFKTjNKQUxBYmxGS0szUWJCaXRUeUJRYU1adG1KU3hKT2RST0tEVjhEUFhiT1B0Ujd6TEVWdVJZaXFPWDV2UkhqRGtEVUJLTEtmTXdqRE16LUtkZEFwWGF4amV1OEgybk9FYW14TWc1YXNza1A1SE0?oc=5",
+"o": "HotAir",
+"via": "Google News: dc-water",
+"lane": "search",
+"at": "2026-11-28T18:00:00+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
 "id": "2d9e55828039",
 "t": "Public hearing planned for proposed Coal City data center - Shaw Local",
 "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSEZxRnRqcGQ5cDJBbzNRd0daT3BjSjFMYlhpZFZLcEwzLWt0dXJUY1prZ0hyVHFTTG41eUctZzc0WmpSU25IRUhsN3FGQmFicmJPbEtDSkFFdTJKTlo2dVB2U3NQeGpFM0djQmw5M2xSUHB1ZklOV1VqSFlhb0NxSkxUM1R3TXBZOHlfbDlSTlF1TzRiaDhKZG9tR09saDNUa2M1NkF5MjA5UkgtNy1FU1Q0QURQTUtneGZuZU01WWI5RUdi?oc=5",
@@ -1285,6 +1988,27 @@
 "lane": "search",
 "at": "2026-11-28T18:00:00+00:00",
 "seen": "2026-11-29T01:24:24+00:00",
+"status": "unverified headline"
+},
+{
+"id": "738f8b9d1074",
+"t": "Mayes says SpaceX data center could put Arizona's energy supply at risk - Arizona Daily Star",
+"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOThReHRjcHhEeElDV3NkOU1JeVdYYW1IV240eldqVHpLVjZWblBNSXlvX2EyTm1MaTkyWDBLLUgtNlZRSUdqVXJBdmtleVBzXzZpR1BZdjNjTGd0SEtZUEZWWFlPM0d6NTQ5SHdDXzZyeTI5aV84RDM2Q1RnNkdJcHN6YW13aWhsdDFTbHVEbGxoSkt5WVM4TUVxbTBoTWlv?oc=5",
+"o": "Arizona Daily Star",
+"via": "Google News: dc-water",
+"lane": "search",
+"at": "2026-11-28T17:13:20+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
+"status": "unverified headline"
+},
+{
+"id": "dd9cc9909f74",
+"t": "Google told to cease building Belgian datacentre over lack of planning permit",
+"u": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-11-28T17:09:41+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
 "status": "unverified headline"
 },
 {
@@ -1318,6 +2042,17 @@
 "lane": "search",
 "at": "2026-11-28T16:51:24+00:00",
 "seen": "2026-11-29T01:24:24+00:00",
+"status": "unverified headline"
+},
+{
+"id": "8a27dc05d6d9",
+"t": "Siemens Energy CEO Sees Data Center Boom Lasting on Power Needs - EnergyNow.com",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNG9NWHo3c3FtVHkzbmxwZVEwcnJpeElka3czUTlpbjJkZFBiYXZGN3dlYjhKZ1pPOE1rVlotMVFoaFNKVEljSldhek5sX09KU3lQRDFCNGdDU2taVVR2RTY5RjBvWldXQ045WTY5YlZxOENLejdibnJpUkg4eFhhcVNjX3A5TTd4c2N2M0VyaUJMX2trN2ZRdzBn?oc=5",
+"o": "EnergyNow.com",
+"via": "Google News: dc-water",
+"lane": "search",
+"at": "2026-11-28T16:48:39+00:00",
+"seen": "2026-11-29T23:21:47+00:00",
 "status": "unverified headline"
 },
 {
@@ -1459,739 +2194,6 @@
 "via": "Google News: ai-deals",
 "lane": "search",
 "at": "2026-11-28T15:51:53+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "4e7de95601b6",
-"t": "Queensland Says Tungsten Mine Is Expanding to Supply US Military as Pentagon Tightens Rules on Chinese Tungsten - South Asian Herald",
-"u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQX0FTVzNiSXpXRXJHcGNpYUFRM2pNVXBjNkJ5dnNzRDBaUEY3UlVyQ3hPVk1TaEo4WGVKVUl4WjliZ1JZSkNNTElKWUlwTzhNb0p6NFlVOC1JUjdjaXRNQzBxemswcG5MVXdrRHNmYV9jMmpwX00zcEhXclc4SnV1NVRqMlJLdjVBZEJDMTBPbHdscVFna2J2ei1teUdWQmdjUTBzVVRabGVoenVjZWk1VE05R1Q3M0lFMHFJOEg5OTF3MV9qYlBpU2xDZnR1MFFhaUpheElWSGM?oc=5",
-"o": "South Asian Herald",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-11-28T15:44:36+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "bcd1950e2fbe",
-"t": "Making Google just another bidder could take Prebid into 2028, Weide says - PPC Land",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbDJoMFRLSndXMHc1VEpTNHZoTGprX1ZjeW9lbjZvU2xJT2s1M1o3dzVkV0VlOXN1Z1Nad3dMcHFsZDlhMkhFUW1oS1lFLXFtcEtQSVJGY3lwQjhBWDM5dkxQZE9JTW5yMG5odGFvUnFrWkRSTG1ETHZCX05KNDlSZjZIVkg2RGlLenRPRW8xQjlHNmQ4?oc=5",
-"o": "PPC Land",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-11-28T15:40:45+00:00",
-"seen": "2026-11-29T17:45:42+00:00",
-"status": "unverified headline"
-},
-{
-"id": "7987b860a097",
-"t": "SAP weighs 10,000 job cuts again in brutal 2026 AI tech layoff cycle - Yahoo Finance",
-"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc2tqMTdzVmEyUkxwd0xWcTk3UzhTOWkzakxwLVpsUGR0a1NHMXdic3FnaGlWX2VwNXJFamt0aFp4MzRzenhxaWpZc1NDNXAwS2duMDZ2N0hDQTZscmtDSTBGSkRfbk1Wb1c1UWdNTEw5U1ZIR3l0VHZ2Z2R4UU1SZFVyaDVaMGJQbVFrMS1B?oc=5",
-"o": "Yahoo Finance",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-11-28T15:37:00+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "c2003a845a0b",
-"t": "Hyperliquid Broadens Markets as Founder Rejects the Exchange Label - www.tokenpost.com",
-"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81d0xLT3laQjR6RVk3b2pPdnJLSXVnQU5meXJzbmJHVk41S2hES0I0WDVTXzdFaVlVVzVHQ2V2bzVudzhlVkFfUWplX0t2OXJkZTlqNzJ3?oc=5",
-"o": "www.tokenpost.com",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-11-28T15:30:25+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "869d759fb47a",
-"t": "SpaceX: Huge data center no threat to Arizona power, water supplies - Arizona Daily Star",
-"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOVJjaGRka2NPdFlmQWNMM0JuQ1pqbUsyZUJjQUppbVVYQnNyUmVFaVpETmtlMDNTOHQ4eUdjZUIycmhBeHYxTE9PSi0zWHl5SDFkUHhqZWV4R2tTN1JKdTZpVHMxbjgyVkR5S2hKX1NzTTVZZlpyYll0d1hGbHFtNWtxdGZzcENLRl9PNW9VT3o4Zw?oc=5",
-"o": "Arizona Daily Star",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-11-28T15:18:17+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "d07514bd8c91",
-"t": "Several Indiana cities sour on local tax breaks for data centers - The Republic News",
-"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOXBiRm1ORzZZZXNxUGpvYUsxZ2NUSENiQnZENGw2MXFHdmk0X19mRS1qcjV4bW1uaWRDSkhhY0VocjRTcWpKNTZtSFBRaS1nQXJNOFRQMTk5ZnBmRUpCYmIxRTl5UWtpcGVzRDhLOXBMY014WGlzWWpDYkFzdERiSnhCNFNZeUNVQTZFbmI1TWREbWd4U1VsRkppclVmUlRmQ2NwclNkNA?oc=5",
-"o": "The Republic News",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-11-28T15:05:00+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "d9ba8ac9377b",
-"t": "Thomas County Schools Join Georgia PEACH Tax Credit - Wisevoter",
-"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNnZkcjdFUFJ1YzNiUHhaVUExTDFCX2lpR0Z1bXc1c3FBczJKLWpyOVNnaGRiZ0trU0I2ZFY2NE51QXFEM05tSnBLdUkyb1kzUE96bDdnVDR3eEVnNzFIWUg3b2tOeHZQZ1Etc2NlY1pHdVEycW5BUTBJU25GX1FxaUV1eDBJdHFzVjdIZE41VjAwS1JrTWc?oc=5",
-"o": "Wisevoter",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-11-28T14:53:20+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "2bbf7468aa98",
-"t": "AI shake-up threatens 10,000 jobs at German giant - media - Big News Network.com",
-"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRWlPaUtfU3oxWWVJMFluWkw3alA0RVVTLWV2b2xDQmVnV2hEd055U0VGMjBhai1XWDFUdFNGcFRPb3Vsd1h4SzZNX2Y5TGZMOU53WVFUY19TYTBsOHB6TmpkQXVBS2dTSGx1Q0I2WkRLbEdlZE80NnlhUy1OSUdGeEVpRjUyRHZ3SzkwX1BrMmdtRVJ5MHhhQzE4SWI0clFLMnc?oc=5",
-"o": "Big News Network.com",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-11-28T14:45:00+00:00",
-"seen": "2026-11-29T17:45:42+00:00",
-"status": "unverified headline"
-},
-{
-"id": "b03768fa94a3",
-"t": "How Musk Funds the Impossible - Sebastian Barros Newsletter",
-"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvcGR5Y2JPbWs2TWFpTHJjYmZfdFQ1a1VsV0dQNnItYkFDVmVwLWVMWXhDc3J1cTJueG9JMnQzU1dvUXRldW9CTWJyUHRPNnZxVldiOXUxbW1mbl9VUVpOZ2pBT2ctaUFEdll2TlowaEY3bVoxckUw?oc=5",
-"o": "Sebastian Barros Newsletter",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-11-28T14:28:48+00:00",
-"seen": "2026-11-29T17:45:42+00:00",
-"status": "unverified headline"
-},
-{
-"id": "8fe16c0ce5a4",
-"t": "Swiggy Instamart is reportedly cutting 340 jobs after a ₹895 crore loss - Startup Fortune",
-"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMGZyNnhNdC1Vb1JGaGc2S1FpU1RzdDRIOEM5dXZfQW5mZ1FnTkowRFNqUEFyYllYU0U0X1JWWjZtRk9rTU9VeGNmZUROWktjV2JwNlM2MFhmREtsT2lZV3JCVE1yM3dncGF6MjZMM0tRLW43NG83MDNfZDg3MjVQY0ZzZ2s2QUNrbTJaLU5zdjQ5Y3FOSHlHVXpYcG4wa0U?oc=5",
-"o": "Startup Fortune",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-11-28T14:14:48+00:00",
-"seen": "2026-11-29T17:45:42+00:00",
-"status": "unverified headline"
-},
-{
-"id": "4313ae38c2bc",
-"t": "AI data center boom strains construction labor across the U.S.",
-"u": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-"o": "CNBC",
-"lane": "news",
-"at": "2026-11-28T14:00:01+00:00",
-"seen": "2026-11-28T20:16:30+00:00",
-"status": "unverified headline"
-},
-{
-"id": "8b250acebb8d",
-"t": "Union Weighs 300-Megawatt Data Center Proposal - Wisevoter",
-"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0I3X2Q4RE1GYzhlV3NwUUxpSFdmbUVBUEdHYkRmQ2FCWm1HOXRER1VRQnZ1T25MWXNIcjBLSE1leEFaOVdWa0gzZmxHcGtpWXE0Q1NsQ2FZTW41MU9YTG1ySXNZWXNQNXR3eEJYZ2d4b2lzaVpmUV9Na0ZRY1d1SlNmZkxoTDFsTW9RdmVpaW5DZzJOU2c?oc=5",
-"o": "Wisevoter",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-11-28T13:44:14+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "0277da42d474",
-"t": "Defense Stocks 2027: NDAA, Budget Fight and Midterm Risk - Intellectia AI",
-"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPREpyOTN3U3Y2U09IYkl2T2p6RzRaZWdRaWpOakYtR1pDM0tQZUlfX1g3emFJY3ZVeFJzaHlaYzQ5SjduNkpZN0Eyc1RLLW1hRUU1VmtaMmhabW5yamF6YU9wSlBpdm5XN1I0NVRfMVlabjdLYUdfVXFuTDlPRHkycnhuazBzTFVLR3RQcVFsdGNWOWw5VFE?oc=5",
-"o": "Intellectia AI",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-11-28T13:43:02+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "f2d7ac0a23eb",
-"t": "Walls Rezoning Vote Pushed to 2027 Amid Data Center Fears - DeSoto County News",
-"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFozSzI4LWlCX2UybnVoSWFmOHVlcVdraEhwR3hlVXlob25Gem55Z3ItUUxUUEw1Z3BNbjNYN2xHYV9abDJEa29ZQ3lqa0RpZGIxd25tcWt5eWtUbUdUSFBwbXA1N01vcjMwbzh0QnZ3X2F3OVdoenUzRFkyeHZhbHRmOFRrXzVn?oc=5",
-"o": "DeSoto County News",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-11-28T13:25:15+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "9909581f0dbe",
-"t": "SAP job cuts: Germany’s software giant readies AI layoffs, 10,000 roles in play - Il Politico Web",
-"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hNnFHeVRqU1R5MzdFQ3VUeGlRbHpDVUoyNS1xcU5fd0VHOXVaTTNDZzYyQUdSbzVvd0VmYWUtS1pldThPQkZwS2lVUi1XM1BON216OVM3RFJtLVJpRzJCZE1OcGhnRGtTaE9SWUtFTQ?oc=5",
-"o": "Il Politico Web",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-11-28T13:15:03+00:00",
-"seen": "2026-11-29T09:07:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "57f527d10248",
-"t": "Feds approve SpaceX’s plan to deploy 1M AI data satellites - San Antonio Express-News",
-"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSkFIb0hvOVhWX3hFSUJpdUMwNkFjR2pvTFFWeWRibVo0SEVHNkMyN1Ffdk5jLVlGbE5LdmhqenVUTjlycHExUlBBRUpMWjFXQ2xkaWtmOHpKQkI1SGNLWHZsSFV1QW1EXzVFeTZuMERYcG92RE92OVN0cEJCM2trT0NQX0VlcVJWcFhWVzNZUWdzbE5hYVBGS0FtWk5DTkptTFRteWJ3?oc=5",
-"o": "San Antonio Express-News",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-11-28T13:08:11+00:00",
-"seen": "2026-11-29T17:45:42+00:00",
-"status": "unverified headline"
-},
-{
-"id": "1e4a5f08c8f6",
-"t": "Amazon's data centers would change Walla Walla County’s electric grid — but to what extent? - Union-Bulletin",
-"u": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQTEx4dXZoN0Ntcl9nQkhaUUptd2k5NzZwOHdET0JaWThXSlJWS2gwanRMd2RiU29SMFE5bl9yXzFCaTJOcFQ2Qnl5X3l4VDlybDdoT2FoSVlTdmFiUU8tWThESzNDb2FqNGdPVENOWVBUbUpTbXB6dHk1QmdyZjUzZVlCcUpnUWx1U21IM3FzZE1UOHF2eUNzWl8xSjkxSmFWZTJoOGttbDUzaDN1akoyWEpFbV9BVFh1amUwVHlycWswZlBMeVJyTEZ5dmhydTJyMGx0dkpEeVJxdmV2bnZQU2xmaWphWmFGRUxQaHNPT08yQnNxTU9nWVltWktRWkdQazU5Si1aZTBMU1ZDS0ZNRmpTTURUWlotTEpiaXc3SV9scEdRQnc?oc=5",
-"o": "Union-Bulletin",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-11-28T13:00:00+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "52d29b676fac",
-"t": "US Regulator Makes ‘Interventionist’ Pivot to Speed Data Centers - EnergyNow.com",
-"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUnd3WmlXcVpnQ1UtYklyTGl4V3pZMVV4cjRXLW5VcnhWcjFTZDBfb1FDZl9qYUp6U19JV0lSb0Nac0YyYXNmUFVMaXNPUlU2ZmFUSjJsLVBYWjRLTS1PaW9XZ3h4Yng3YTM4ZW5kd0xKcnM1ZWdmbzItVzhHcWRiVUNpT2NncTZ3TWFqWTRzZ2hLSFkxcGJrag?oc=5",
-"o": "EnergyNow.com",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-11-28T12:58:09+00:00",
-"seen": "2026-11-29T17:45:42+00:00",
-"status": "unverified headline"
-},
-{
-"id": "7e435d20ed57",
-"t": "NIMBY Pushback to Data Centers a Boon for Bloom Energy, CEO Says - EnergyNow.com",
-"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUmVnMDE5RDcyTWRBSXRzTnpkcFRZRVdDSnlyWkRYZ0sxU19wM2otYk1iU1cyR0txb1pIWkZuR1NRS0VXdGJnaDFCRC1pLTNZM2RZVUljTVJHUkFJdlNZaFV3YmZoTXh6M1ZwYWhZZGhfN1dMc2FBdURoYS1oanFIWXJXMHVJbkNHbGFrQnpFeHctcl9PSXhmWERR?oc=5",
-"o": "EnergyNow.com",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-11-28T12:54:24+00:00",
-"seen": "2026-11-29T09:07:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "32b172bb0994",
-"t": "INSIGHT: Giant US Power Merger Bets on AI Build-Out, but May Hinge on Power Bills - EnergyNow.com",
-"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYkNmMWNDVXZ6dGtpV0RQZGs5YUZwX29YTmFkVms1YzltbTlFbjN5OWN5UmtEV2lCZHNUUW1ZVnpJbEdCSXlJeWNUZG5VUk5WV0JGSnB3dXJmTks2ZFM2WFB2Vk5lNzNjSHdNY0NIdGJINFlyeUtuanhiMl9JS3ZQOEVkaDFiNkdLTGlTUk1QU2laZU00eGJSVkFkZ2Q4N21kY1VEamgySE84ZmxEbVVz?oc=5",
-"o": "EnergyNow.com",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-11-28T12:37:17+00:00",
-"seen": "2026-11-29T17:45:42+00:00",
-"status": "unverified headline"
-},
-{
-"id": "fcbe3daaca45",
-"t": "M&A: Williams Agrees to Buy Momentum Midstream for $5.5 Billion - EnergyNow.com",
-"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaHh5Rkhxdmw3U0lqSFJyQll3NTRmR1gzR2J6M2pxeHhCckRCOWlsdWdHRHdCRDlUZHk2bURFb3RiVXhWOVF0el93andESkVKUkVfZ2V4SUE2QXg0bVdOakxsWWJPRVY3Vkc3dnlzT0FHWGdBaVVrVmJ4VEdFWWFTNXpZb0xVQVhicVl6ZnY4LXRHZw?oc=5",
-"o": "EnergyNow.com",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-11-28T12:33:40+00:00",
-"seen": "2026-11-29T17:45:42+00:00",
-"status": "unverified headline"
-},
-{
-"id": "5bbae10abd07",
-"t": "Why CrowdStrike’s Zscaler Acquisition Could Pay Off Despite the Risks - Investing.com Canada",
-"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSDdaNmxQZG9venJKMEx4Sm9wdjhWVllHSi1ZOUZfSUpQamJ1eGI1SDRNQkNPNlAtbFFzZkVraUZRcnlBRUtCLTM2MC1Da24zVE5QQk9nR3pEVXdjTVV4WUFwVUp4OExmdG96d1FuX3Atcm5hTFAzaFRRTHV2QVZfTFZYanB6NUNMLUQzUWtuX21Qc0VMYXpTZXZPMGNIQnpJQWRUOUpyQ01HQXp3ZHZJWjZR?oc=5",
-"o": "Investing.com Canada",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-11-28T12:33:36+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "cac1d1114e51",
-"t": "Black Friday shopping frenzy hits different parts of world - TVB",
-"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRzFKMVZmSGRTV0RKMm1RTzk4OWlBc1AwXzZodmNOcEpkQVZEdTNHczlJTk9ZdDNlaUN4SFBaRUdST0xfSHdJZ1NNc3ZSbjdtT3JGOXZpSkY3MmdxWHE2X1k0UWlMVHA5R0RrU29ick01UTJmVy1fSXZpMTVPcnJVQndaNU4zeldreHc?oc=5",
-"o": "TVB",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-11-28T12:16:00+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "951ce4819438",
-"t": "Microsoft and Chevron Sign 20-Year Power Deal For Texas Data Center - EnergyNow.com",
-"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmtOMnRJVnZpV0VpVE1FdDZhSGJtLWtoY0Q0ODhXaVpfdzBmQU16X3A3MUw5TEo2T0VoRTBwZXlvX19kLXcyMFVXUE9yNGpxekRWcG4wOFQzYVJiMHJVWTEtY0JiOVhyeXlhaS1EX1ZaRDhPN1Q4S2tCOTlNT216eVl5WnhBeFpNa2RDOVBhWk1CdElYMWZ6eHZqSFBjN1k?oc=5",
-"o": "EnergyNow.com",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-11-28T12:15:12+00:00",
-"seen": "2026-11-29T09:07:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "b74535fe65e7",
-"t": "CoreWeave revenue more than doubles as Nvidia props up the AI cloud - Crypto Briefing",
-"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWN2N6eUEteGhITnV6M3ZKT1VybzlNZElQczlOY2dmUmRkaDZ1THowOTNGQ21JdFVZd0Q3WGVPa01RNzZ4WTBzMF9kajZyVzRwWXNXakVjMmNmX0hFQ25ERWs4SUdSTzFpaUJqN1NITjdWbzNDaGpN?oc=5",
-"o": "Crypto Briefing",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-11-28T12:15:05+00:00",
-"seen": "2026-11-29T17:45:42+00:00",
-"status": "unverified headline"
-},
-{
-"id": "3db9604ecdda",
-"t": "ERCOT Sees Surge in Power Demand by 2030s Amid Data Center Growth - EnergyNow.com",
-"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM191RzRRSjZTN2R1X2Z3cTkzTW50U1VOUXd3VmYtS0N6Z2lsWHhTUzl4ZjEwR0UyRmk3SUF0WDJlcEtYZm1oMGFxM0V3cmlXbzFqV2hadnJjcWxQUWVNTGM4OVB1VkRyMThoZzIzR2x0SzdoSFRLc25mRVlIQkN6VjNvY0VjWlFQQ2tubF9JcXk5b214MGhRc2NLUHY?oc=5",
-"o": "EnergyNow.com",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-11-28T12:04:24+00:00",
-"seen": "2026-11-29T09:07:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "1ae0a8bd6669",
-"t": "Social Satire: The Only Field Not Affected By AI Layoffs! - M9.news",
-"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZkttMVd6RnRxVEctbHFmWU12eG8tNkhMaEhJYUFiWFVTNjc5Q2x6NUE5TGpfZzV2emNwblJIRVRlaXctRGlibzlLR2tla1hydXNTZW9mNFhRV1dncVBjNm5kQjJxVzV3TlZMU2hhVmNDNWxQMHZFSWpGcS1LelR4Q1N0WjB4UjjSAYwBQVVfeXFMTUM2QU8zZzNzQ3B4RWNVR0lwbzk0WFEtMUNTa2tkeE9xRmg3WTVHTDktVHFSaHI1dDhkUmdBMmhrYU9CeHczYVN4NVhrdm9aV3c4UkVFSWg5ZHQxT1FRa3hiR2hoY0xxUW5UdmVpd0VpSHNLbVA4dExyZHNJem1XX09PemVwVnF6bkFuVmg?oc=5",
-"o": "M9.news",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-11-28T12:03:05+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "4da55b90226e",
-"t": "Maryland AG challenges bankruptcy auction of Character.AI user chats - NottinghamMD.com",
-"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSHUtVUhmU3h6R3hjenNJdzkwODJ6YkJoS29RUU1hajIxQlJDSkdJbE4yMjFKdlNmT1pGTHFDa0d4N2Fucm9zRkI1WU1aUTRNN3hQX21tY19aTjJEa0dENmU2Q0xjVlN0cHRnVU5fVG1zQmJDSlh6bmVtV1VIdkF2TkprNnp0bjdLZmtsb3Q4aGJCcE40ODNvV2dSVU1JWGtYNEd4MUNjVk0?oc=5",
-"o": "NottinghamMD.com",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-11-28T12:00:00+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "2dafb7f595d5",
-"t": "Chile Seeks $80 Million Fine Against Apple Over iPhone App Store Restrictions - Tekedia",
-"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWFZuemt4aTlmMVRUVXhFdFgwaXVQQjMwRUNBSm5fZmVNSGV2LUFGMUx4bXQ2XzVyQ1hNbVd5T1puQjJuMXNXX24tRXMtZ2kxYV9Lc0FIS2NXTDJ2OHRKYjdOVEpHUTZpRXZCTUpGRk5HTG9aY1EzQWktREVvS19qVFo0eW5pNmh2akhBNkxmM3hHb3RUZnQwTWo4enhNNEVnN01j?oc=5",
-"o": "Tekedia",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-11-28T11:56:24+00:00",
-"seen": "2026-11-29T17:45:42+00:00",
-"status": "unverified headline"
-},
-{
-"id": "274beb635b3f",
-"t": "City Pauses Oliver Avenue Flood Project - Wisevoter",
-"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTGJhTExlOTZwazNPc1lYWC1jSVZ3TVNoZ2VmQ0ZXNmJzaVFPcDhWdHlubWpZaFNXM2I0TWVUWkdTM1l3UTVqWHVZNVdtd0toVTA4MVU2eXBMcjRFSHBGendMRXE1ZDhJRjZLbTBGTEVjejNtQ3ZSUzg4b09vZENtRWNOc1JfbzEzY2l6OUxpRVBnMlVta2R0TEJtX3FTN3Q5dzVmOGVn?oc=5",
-"o": "Wisevoter",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-11-28T11:43:14+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "5bf8da9c47bf",
-"t": "ANC KZN official accused of lobbying against MK coalition in eThekwini - IOL",
-"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRmYxWFVwZ3JOakdwUm9rOEsyczBLZXo1eWlQOUlrdjhWV19tREQ1dVkxRXZmVjFnMFZvZzZjRUlnNkZYMm90U0lMenJtcjlPY0k1c3ZPb1F4cGR4a25jaTBMSkpJSEZKa19TOVktS0dnSUQ4WnpBRUp0VXE2WDRoMnJVSDJxaDZaT292LTFFWXkzS3F5U00yQUJyLUNfSm1zYUw4MUktWlNJNDRHeHdrcmNIUkNtZw?oc=5",
-"o": "IOL",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-11-28T11:37:13+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "83723fd30aef",
-"t": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-"u": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-"o": "BBC",
-"lane": "news",
-"at": "2026-11-28T11:35:34+00:00",
-"seen": "2026-11-28T12:14:14+00:00",
-"status": "unverified headline"
-},
-{
-"id": "816b90164d9b",
-"t": "Danny Trejo Tried to Quit Pawn Shop Film - Wisevoter",
-"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa2RpS201aEpsTFBhRDhfTmYxVTB0bF9wa2pfbE5vaTZ0U0lsU2JuQ1NkNWYtOFl0ekRvWEVrZUd6ZXlBdE1nMzNDeTc1TExzeEo2UkJEUHhjQmVSS0lIaXdRVmtDdm9ESkhDdUtmRFJabWNhcC1TUkkzWUhKQmVhVGRxb3pQMlh5VXc?oc=5",
-"o": "Wisevoter",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-11-28T11:28:21+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "8611df79c301",
-"t": "Commentary: Beyond the vote — Establishing data center restrictions requires transparency, public voice - Jacksonville Journal-Courier",
-"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ0t0OW4td0FiSG9BdW5BVEZERTYzd3c1ZzJ5eGxxQlVNYmdkRW5QZlRCUklTZEdUbGltVThSZEs3YW04VGQ3NGU3UUVKWXZ2NWhsVmx5UU50SktDZlpKWUFOVEMwdlRodnZDZEhyc1BvcUJjcGhaQzJQdHIwU3JWRUZyckZyMTB4M0h3TGNwa0xVZGJyTmZieWctbnhmOUU?oc=5",
-"o": "Jacksonville Journal-Courier",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-11-28T11:25:30+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "7deeed2a1149",
-"t": "Valneva Chases Lyme Disease Approvals on Two Continents While Pentagon Order Decides Its Year - ad-hoc-news.de",
-"u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcU5acWdlQTVRTVV3cnkyYWlXZ2UxZ3dvYWpxQVRrTlQxOUxQRGN0MGpGNVZSYkJGeHRTSjlxZ1ZHNm14Wl96UU4zY0dESzFqc1U4Uk1SN1hnYmJ3RFF2T1pnMGRtQUJ1dEY3UnBZMlh6QlMyYVQxWGY5QjJ1Y1pVLUZNalk4VF92clZRc3dGLXEtVHNXRUN2NU1pdkVFZmI2cWNLZ2ZjQjFYaUNROG9hN3FCVTVpM1gtTUYyWWxhUXlsalBlc09LdDBBUFplOEF1aFZ5RVBOaWtuVnlidkJLeTVVNlBaU3BuTG9veU5TOXkxVVpfdlJ6VA?oc=5",
-"o": "ad-hoc-news.de",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-11-28T11:24:00+00:00",
-"seen": "2026-11-29T09:07:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "ad4be14d6143",
-"t": "SpaceX Posts $2.79 Billion Operating Income - Wisevoter",
-"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLXZXNFJEcmpqd3daNTB3eVEwWDBjd0hGOF9WVlhDOTJlRm1mZmxla1U3WXlrd3U3bmJqX3Q1aVBEaVExOWt6OEhxT2NaRVpTZGstUmVOeUhpaTRTTENmT1BrbU5BaUZVU09kdE9RX3pVN2dhc1QxU1E4TFlMVzA0cXpTM0xUQmRoOHZTbw?oc=5",
-"o": "Wisevoter",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-11-28T11:15:16+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "4d2167090752",
-"t": "Puig to acquire 75% of Parfums de Marly and Initio for EUR 1.2 billion - Premium Beauty News",
-"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYlRMRjlwSmRTMF9Pd0UwYWM1N0xZNGRUZjBlWXVUUDh4V19YZWx3UXltcU1IN3U3ZUx3MnprQXE3S0FtOEJNTG5JWkN5QmdSckt2eWRwQlZ5aGlIQ21vX2RPQjVIb1k2WkJGMkF2d1J4WldZdmlwamdoeGt4V0Nicw?oc=5",
-"o": "Premium Beauty News",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-11-28T11:13:46+00:00",
-"seen": "2026-11-29T17:45:42+00:00",
-"status": "unverified headline"
-},
-{
-"id": "deb620cd162c",
-"t": "BPO workers group threatens work stoppage over AI-driven layoffs - Cebu Daily News",
-"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcFYtWkhQc3FYRzJ1S01TY2ZEYU1Md3FHcTRyLXlvTHFwTEh2WkR5MXVHdGN5SGNSaDZ0YkR2SW9JbjN3N2hCdm9UQm5Fakp1Y0l4UFMzMDdTcS1aZkh2ZTVMWERzTThjM29nekRUdzhTXzRUU1VuOF9QYWRnLUN1bUV3Yks3ci1hei1ib1lsNlVJaWNSM25DNkxoMDRfQVFCTlpSU3JlVkNZUdIBrwFBVV95cUxOd0ZSRUMwOUNreE1FYVNZWTdqT25teDFSRzlONHVOU01IdG84UVd6QlRRYVgxZWM1eFp2a3NzMmQwdnprdlMzOXE0Z25SZDNySnZoTFVOcDc2WlNoZHByTmhkNEV3QjcyWUYzellLYzJGYW4yX25iXzNGaHNJTllFdUh1d1J5ckpwdEJ2YWlOTk9pOV9vT05PN1RNeGdISEY1NEN4Z0NGOE9xRG9iQ0lZ?oc=5",
-"o": "Cebu Daily News",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-11-28T11:00:00+00:00",
-"seen": "2026-11-29T09:07:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "34938fe74fa1",
-"t": "EV Chargers Keep Working in Hurricane-Hit Georgia - Wisevoter",
-"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaENwWkItM01PRGdudDJkdUhxN2dvVm1HdVdqUzhfeXJIU2pDYXZPNzJ3YzBDR2UwSmlCUU96TjlTdHVNN0VZbGY3YmdyYUttWXJVeXJkRGNodlNVWEZQTjkzd2w1eXRLaUFqdXlVd3hXdlFfUHZJM1dzV3k5cFhVUElQajM3M3lkWHNDRmFhMk1xUHdzSkE?oc=5",
-"o": "Wisevoter",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-11-28T10:48:13+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "2aab89f0e1fe",
-"t": "Ahead of the inauguration of the Democratic governor, Texas urgently \"unfroze\" over 1,800 data center projects, with developers racing against time to secure permits. - 富途牛牛",
-"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU0lJNW1oN082ODRIRHpRVERudjhGb0ltaTcxNk80TFFFNUJOLURLTnItYzZPanJ0bmVOTkR6a0lRaUh4Wl9YQXdaWFJmMVVJRUQwZjYwbnlySHNpT1RqZEdGamVPSnEyZlFseFlSTHh0eTU5OW9sbUoxelZ5OWJzQ2hOTDlGbUVDS29QMllSd2NwZktZNnZRc0l5ekljazdLLUs2SGFhZ3c3bUFUUk5z?oc=5",
-"o": "富途牛牛",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-11-28T10:47:22+00:00",
-"seen": "2026-11-29T09:07:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "308342ada1da",
-"t": "UMC stock: Production-facilities acquisition reported at NT$17 billion - ad-hoc-news.de",
-"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcEVCeGN5SWxjejNXb2Z0QldRMWhzWi1kM1Y1THVkc3JKclRlSVE5LUx5anF5MUNXdmVfRGpaZ2hNN2NwMHVEZllGd2E3cEdWWTBfVnZhYlEtSmlMMXFPc3dmYWtFNmQ3T09VdmczUGRUcks3eUVNeksxcTR5MnBrbGZvQnM1cWdxNDRjUWtxazNUQU85d3ZvUzJPSm91bXBJZ29ybHRremFkTGhucHlkNXktTjNBaS1qeHhJdG82V2Y2bkVUNmlsTkNJZm0?oc=5",
-"o": "ad-hoc-news.de",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-11-28T10:40:24+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "82d0f019e7cf",
-"t": "SpaceX Reports $2.791 Billion Operating Profit as AI Unit Drives Revenue - TOKENPOST",
-"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vczBiekhMa1FYLUNUNFUycV9BVFNkT3pCZ2VJeWF1ODZnRGg3Z21zYXJ4ZUxnSGdUMHRyN0pJS3pNRTUybXFMdkNwcmR6dW9BVmFoTEpHMHQ?oc=5",
-"o": "TOKENPOST",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-11-28T10:39:25+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "db7cea952a77",
-"t": "SAP's India workforce could face at least 1,000 job cuts amid global restructuring - Exchange4Media",
-"u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb3BrM0dobFJVQ0JsTGYyUXgyb25WN2ZoRFcybDNkQmZIaHRyeWF6cWtscmRpR19mRGlIclpKeTZpNktrMDRZQkMzamw0QndodGFJbThOY0sxSF9Xc0RQa3FUX3B5U2loNDM0eTRaSXcxVHpMeU9yNFVBSmF6VzM2ZkZqMUV3MXg4U2tCZzNzTVNQNWJ3VnVwTjJoTU5Sd2NsVFRqRjBFdkgxSTBEazNnOFlVdFBuMG9fczJQWHk1SnRuLThldmRud2IxbUd1UjlLMERlV3VKVWQ?oc=5",
-"o": "Exchange4Media",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-11-28T10:31:08+00:00",
-"seen": "2026-11-29T09:07:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "d1d7f6c02271",
-"t": "Amplifon stock secures EUR 1.2 billion facility for GN Hearing deal - ad-hoc-news.de",
-"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNno2Tjl1cHNadjBWMnJNTTAtNV9nbkZkc2s3aUJDR2VMbjZkM2toUDdPME5jOTBiT3lNd0paZGVvLXFGcXNKYWFjSlhCemJnaVdiMzF5cjNZbWlFMV9Cc21PQ1J5UjBwSW9zWjY5bHpRRUdpWl82bUhIdmw3WEhhQjR1Y1JRMnMwRVI1ZXhfc2pOQXVQb0pxVFY1YTJXSlZJTXNpbmVmSHNzT3BZVzZhMmpLa0NaN0lQU0dQTWZzRUdLVjYzc2hHR19R?oc=5",
-"o": "ad-hoc-news.de",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-11-28T10:16:19+00:00",
-"seen": "2026-11-29T17:45:42+00:00",
-"status": "unverified headline"
-},
-{
-"id": "5d46252f6c95",
-"t": "Pa. proposal would let towns pause data center applications - Erie Times-News",
-"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX2UtUC0tQ3ZlT0ZCQkFwLUdnamhqZWl3cUVqS0ZHclItYTMzNF93OGtYLS02WFJndkw4Z1VwXzdPZ0RGOFhnUGNEU3BtTlNvUUVZV3VIXzhNRHh5SHpUa1hjT2lqUzN3endfQUtPRE5YV2VXREFxb1BhaGhMRF95bVNEdjF0THRwYlptZnl4MGZLTmtpaG9QeUpwRDFUenJsZ043YWlEcTBYeWhNNkFWbUxvb3k0TUU?oc=5",
-"o": "Erie Times-News",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-11-28T10:07:00+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "0dc233c94fe7",
-"t": "Woman ‘traumatised’ by Sainsbury’s shoplifting ban after staff facial recognition error",
-"u": "https://www.theguardian.com/technology/2026/nov/28/woman-traumatised-sainsburys-shoplifting-ban-after-staff-facial-recognition-error",
-"o": "The Guardian",
-"lane": "news",
-"at": "2026-11-28T10:00:36+00:00",
-"seen": "2026-11-28T12:14:14+00:00",
-"status": "unverified headline"
-},
-{
-"id": "cf2bb20f934e",
-"t": "Fairfield council to discuss data center policy, moratorium - Daily Republic",
-"u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNkduaU9uajE3TVZ2ZXVHYkdfeTVUei1OVXpWcy02NjNyZ2xvcE9QZnVBOUJMcFRxZFd6QXBuc3U4YzNiS0pBVkxxYVBmWUFuYm90SGZkbGZYS3VXNEpraGZJS1BpYldxMWZjMFFVbXEzNDVNUmhFZWRMUl91UWdnRzVpWmJmelpoUUhJZkNmSzRCRWh1bTY0S0tLcUxvNEpHQllCbmpQeVFPYVhnNUpUbC1RWE41eHQ2a1ZzbjdjVG8xcm1XczFIMXFXWUpIbS1neG9Oc0RVTXlicWM?oc=5",
-"o": "Daily Republic",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-11-28T10:00:00+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "322fccda8b29",
-"t": "Blackstone stock: Brookfield to acquire PGP Glass for $1.7 billion - ad-hoc-news.de",
-"u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYl81SDJKakNROC1lbmRfTGlDWkpKTkJNTThBUU95TlA1Zzg5cGJnMUFINlNOdFhCcERJZ0lwV0Y1TXJSaWtsTU1aWENocDVUMTdyaFB6aUJWOW1WekoyM3hnOExldm9rLVFwUHlfTDJHakpvVXY0U25wRzVGN3h1ZTZIcGFiRWsxaGVHUXlxZEwwazBWbGJpamtmaC1pWjU5X1lUTF9xNkV1TlNjdnVpenYxc01RTjFqN0FoRGx0aXNJeHZkaGc?oc=5",
-"o": "ad-hoc-news.de",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-11-28T09:49:13+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "a1348f18c26d",
-"t": "Brookfield Asset Management stock targets $1.7 billion PGP Glass deal - ad-hoc-news.de",
-"u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb210RFJRdW43cENNa2VzREUwV3p3bjQzbUJ1aTEzalJWOHU4Zm9yRHJ5a04xOGVsR0dXRlNNRWhuQm5IT05VTFhuRGlwZ3hmTjhqWlI0U3QyUmF3emhrNVlCcDZEdHhVSGs3YmZXazAzako0NTN2bHFwZmdxSW1rMlhBNXRnRDRFemVrWVY5d0ZJQ1BMSGtJVExuakp6b2Q0d1lheXRJQnNOSUtaQUZCSWVkMXQzSG1yYmRuWUlJckdnbE1PLUViZGF2bw?oc=5",
-"o": "ad-hoc-news.de",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-11-28T09:48:41+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "101778ae115a",
-"t": "Belgium orders halt to Google data center construction over major violation - وكالة سوا الإخبارية",
-"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVFB1RTlnemZySFVtbVl3aGpPeWZUVjVnVTZjMi1TV0ZGbnRUdWVsdExRbXRjWXdMZVk3R05aUmlOU09QOFplOEwweVhuczZ1SXpEUk5PYlNqVzltZTI5QlJWODBwRkF0TzdwcFdsaThLRGhnQnBNUkNTaEh5eXdxaUNIRlhSVkRmdW1JODB0czFqQVdMMUhJLVVVNlJXOXNtc3JpRjhNWHctUDYya09fWkpYNjJsazVnRXBEZQ?oc=5",
-"o": "وكالة سوا الإخبارية",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-11-28T09:31:38+00:00",
-"seen": "2026-11-29T09:07:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "ad357fb235ea",
-"t": "Coalition tensions deepen in KZN as Mabuyakhulu faces allegations of behind-the-scenes lobbying - IOL",
-"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV0VYUm9qM3lkenJFbHBjTnJwd3RGUUhqYUJ6dkN2TzZCWTZKUUx0dm9TeTkxY2kwTzM4SGtwMEotVkxpNmNURm1WN1FQTGMyaGd6dGZQWDN3b0g3azQzaUF5Qk5yNUsweEdZSXd0Z0hKQ1o3UjVtTWFKTm1CMGdlbE93VDZCaWJfb29xYnNkTTNGb0NrSW80aG9oZUNvd0JzRkM0S01VR2VKandja1drU0dEUV9jQmNleDhHT1pVSk9YS00?oc=5",
-"o": "IOL",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-11-28T09:29:22+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "6c79abd2eda4",
-"t": "Regulations on AI face obstacles in Congress - Northwest Arkansas Democrat-Gazette",
-"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZGxVRlVjYmpkLTg4UEhoRENtWlVLOWs5RTFnQzV1Tl93WEhCRzdXZ0dIMEhNYXctTjF5TnJOWDVPU1lKMXhvZmJCRE5PdTE0RTBEX2Q2VHFNQ0NValB5aHZId3pWcUZoYkhEblZxQlhYckR2VzlYV2gycDRqQWdCcmE1SDRYTml4ZFFWRzZYSzhNUQ?oc=5",
-"o": "Northwest Arkansas Democrat-Gazette",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-11-28T09:19:00+00:00",
-"seen": "2026-11-29T17:45:42+00:00",
-"status": "unverified headline"
-},
-{
-"id": "cb8f93551b2b",
-"t": "Hinojosa Wins Texas Governor Race, Data Centers Face Scrutiny - Wisevoter",
-"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOXl1NXREQXIzOHR0UjQ5dVVqTEVyYkRhbDh3bWFtd0tSdnowNVlOdG1OUFpJOV9LemVFVVVXLUJyUEpEOFNFam01bENpT0JIajBSM19YWnNKaTFjV1BJUlFkUTk1eUFtcFNJZ21XWUIyWnVOQjRuMS1JZXRQNXBKVjYzMjhLUnNxTXBTeGkyZVRLYmdPbEE?oc=5",
-"o": "Wisevoter",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-11-28T09:12:56+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "4d178a4f1df6",
-"t": "CrowdStrike buys Zscaler for 43.9 billion in shares - Foro3D",
-"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSjQ4NGRrUTRuNGhkVk1kVFlFb1poTlJtb0tpUF83UE1OQlhZRXo0SVJpcE5xUHZUZXhPNjlIWWZuR3V1dE1zNEh4RG1nak9SX3FzT0dxNnQxYmFSMGliM25MOHVzLVd6dU5WVi1WSFBYN0p6QTh4bE42czBfUE1CYkZaTEpwNDhfSFZZMHJuRFA1VGZDX3JiblNxV3hoNWs5?oc=5",
-"o": "Foro3D",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-11-28T09:09:42+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "a531652eb804",
-"t": "Antitrust Authorities Target Both Exploitative And Exclusionary Abuses Of Dominance - Legal 500",
-"u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPT21lOHFnTDhjdU1neFJJTHUySDVOMHVNMjRzaGI4TzM0Z0pYbU5BcnVTMU5oR2h6Zmx0S3MzSVFEY2FsQU9qNFJhSEpjejF3SEI5c0U1ZnFsV3hGTGEwckt0eDRsczRiOTBRMTFDa3VzQVFzeGdmdVFpcjFZN2F5Q3doY2UzTWNSQ0V4TU9vemNyMUo4TGtTSzJWenlNRFBha1NtWVVBVzlxWEMwSTI0bWxoS1loRTlkY3FFTkE3c0F3QWNYZ0N4MWpud01jUGVnS2pJcTctMm9aWjJHQUdWSjU4NFlmcDM5ZkE?oc=5",
-"o": "Legal 500",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-11-28T09:07:10+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "78a4913a2538",
-"t": "Cybersecurity Giants Consolidate, but AI-Driven Threats Expose the Missing Trust Layer - varindia",
-"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRjNFeThlZGVZQzNaaUJJRkI3QmJNdlYwUElBTmhuODhpN1hzS3RqNHhPcXdNUVJqSENxLU9tWkFWeE9aVThvZWYzUWJEb1FoMzdUV1RkRW0xRDhvd3lWaHdUQWJod2o0SXVnMEVhelcyZC1KVDJVdUd6MHZuM3FSSjVjUzIwNklCWi1DenExX1dUZ016TmR1dFJmSmFPMkR5Y2tjUXJGZW9NU1NpeVc5ckEzd1RZdw?oc=5",
-"o": "varindia",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-11-28T09:01:46+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "5e494a3df33b",
-"t": "Data center ordinance change moves ahead in Columbia County - The Augusta Chronicle",
-"u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcVRGZF9NNEtTZlFJRHFETVE3eE80bVNRSTNhcjZyWUZWTzNQcG5FZS1qbzd6UkRBZzZrYU5qajZjRWxKcXM5cXJmemFILS1SZ0ZDYXhqbjFxZ0x6UVQzOGx6VEFMYUJxeVFtdk56NjdrOTYtLWRSRG9wdk0yR0l2dE1KdWRwbVpDdlBkMzRYZFhlaEhfU08tc20xb3VtYWMzUHVUeDY3elh2dnB1bXlaZVkxTFpDblJ1Zmw3bzhhcEZzU1Zac3lmdTBJNFViMThidVdRQjA2UTdyRklXZEln?oc=5",
-"o": "The Augusta Chronicle",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-11-28T09:01:00+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "90eba7cc807a",
-"t": "Weeks before Democrat governor Gina Hinojosa takes office, Texas grants permit to SpaceX's $24 billion Bo - The Times of India",
-"u": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQNE5ST00tM3NmS2dlV2pKMnZkdGFFWFJuSzhOQ3h1WDA1MUJnbTJRdjJlTmwtazJEQ3U0eWhzZFFaNDdnN3Y4bVpKTnZIX1hFNTRpV3ZfX0RWdGVzZHJUNGpDaVBtcGwtbUdNN3pndjhXOHV6MEpROFhDcVlPN0xncFJoT0hHRVpacFZMdzdsN0JUVUJYUV9MSmJ2NEc1c3VZMkFuVFVlYVdqNGlRV19RVUNlV1RreUtJSGZCZGx5Q0QwcHpQVV9uS2NIYkVKbERTOTNHUTMwZlFwYVgxOXhaX1pPbXZFcjJZMWtPSVdELURnYTlwaGt5R1dRSTJ6Rm0zZmFvTWtLc3pGekZGTHZZUVBESlVTZ0c0ZjBHNzRkc3FzWUdDbjEtWXV3TDNQbmJtdnB4Z0lfQkZVeDZzQkQzWHZRX1BvYmFBMVJGYzM4aXdudFdoVjhBRnNVOEzSAeICQVVfeXFMTk1BRHg5X05hQ3ZQcEdacVdTNTBtSEg1d3NxdmlWWWRGUGRRZ0tOZi1uTnZja0FVdGZjekh2cUhaMG9WeW15LXNVQ0ZTNlQ0TVY3V1BkTlUzNG1xY1lwOU16QTF5bDZFeVN5Y0ZiOHlIeXBzbXFEV1R2cTdkdk9wY0dMd3kyXzlobHFVLUJMWEZkWnh5dkVyOTB2TFhzTnN3cENDOUZCQkJ3S01uNGRSY0RveTNHNHIyazBjOVQ3Szk3MERycm9TWG5henJtQzhWQWt6Q2xvbWhQOElXTlRpNERNeXEwSnNZbjZqcy1TaE5HTDcwZWlyYTh4cFpYSG1iRENFeE1KWUdFQnJ6TTZjSnE3Y3J1d1JUN2d0OVpnU2hMRTVsZlFZTGt2V01HS1p1U2dsUHVVXzdIbURWYXFWemtHVy03dTVLMjlrenBlTHRpQ0xTbGJBM3VNV2ZTT0sxdFN3?oc=5",
-"o": "The Times of India",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-11-28T09:00:00+00:00",
-"seen": "2026-11-29T09:07:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "3b35116ca29e",
-"t": "ZSCALER REPORTS STRONGER SALES AS CROWDSTRIKE AGREES TO BUY IT | Techlife News - technology - Magzter",
-"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbnc5WEViX1ZfWFZDNkNOYU5NYWl2ajBvd1VxNG1VbmRvRGttaFpHNUo3Mnc3bFA2NVo5YnRpNWtzZURxek91Qzk3bFFKVnJVVlNNSV9Ba1dSLWZ0ekVuREVBRlFqcUw1X1BTaVdiTk83NjBlUk5telppWFUxRVhjS200c0J4WExOVHNnNW1oSGZFM3dJdnFGa0NmdXF6c2NJQnVFckttSjhyVUJEb3VndDJFdzFOOWxTa0N3?oc=5",
-"o": "Magzter",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-11-28T08:26:56+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "0de49c474f42",
-"t": "SpaceX AI division profits $431M in Q3; Starlin... - Pluang",
-"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMFZhR1BaU1dRaVdpaURuX3dLQmg2QzQ3WWdMM1FUci01N1NvT1JfNEtPZXRoQlZnak1aT2ExbmdxeHNPbDJ6ZnZUdXdRN0lNMTNJT29nU3lLRFkzd2g3X1VzQ3d5QUc5eWk3ekZDczQzUVdPLXg4MlNHOE94MVFRN2VmOFV4ZlhYTVd4MWhLbDlSeV9iRVFWb0RscWdaRTZT?oc=5",
-"o": "Pluang",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-11-28T08:26:17+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "fdacaf920933",
-"t": "Spain's NxN acquires hosting and services firm Occentus Networks",
-"u": "https://www.datacenterdynamics.com/en/news/spains-nxn-acquires-hosting-and-services-firm-occentus-networks/",
-"o": "DatacenterDynamics",
-"lane": "news",
-"at": "2026-11-28T08:00:29+00:00",
-"seen": "2026-11-28T12:14:14+00:00",
-"status": "unverified headline"
-},
-{
-"id": "ab46efbf3d0e",
-"t": "Chile’s antitrust authority seeks $80 million Apple fine over iOS By Reuters - Investing.com",
-"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTVgxT2JNY0ZBWlUtNlVfenRzb3dFc2ttWllia1haeG15MmRYLXBvOUl2OXVrM1ZSb2RZYk56T2dBdnhkSkxNQlNSb3drX2tGWG4zX3dUUU8wdjNUMGFSMmpBY3ZQblZZd1RPWFVnSVZHdHk5NnRmdmRKOTZQd0NnSW9GdW9jUFRNYWVtbkM0VDZMQzJMd0V2cHNxbTZTWHI5bTV0eEFldFl2NEJXZlJJVXBsVmROd0tiT3Rhdw?oc=5",
-"o": "Investing.com",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-11-28T07:24:49+00:00",
-"seen": "2026-11-29T17:45:42+00:00",
-"status": "unverified headline"
-},
-{
-"id": "e4987268a911",
-"t": "Microsoft employees use Satya Nadella’s own words in open letter as company offers buyouts to 60,000 staf - The Times of India",
-"u": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQc3B6S2Fjek90c3BSZEhPcFZXV1ZHWHpKN1FaOFdaVDZzQ1BKanVEQVpYOVYtLTVUVjBrODU5NVdLbldHVGxrUzNOck1ySWtLd0phVU15UVJNbXVGUm0yNHYyRl9Tckp2N1J3djA5T0o3V2t5ZFVzMlpJZWNUUjlVeDU4Mnh0VXBvbUVSSHYxT1dJRGFVVmpQSjVNU1N1ZDM4c2VWUjBKZVhQUWpNdVZabkN4YXFXc3hhMi1sUmFFak52d0FSYWd1UkZoRWJPbXlNZ1FIakNOZER2TldDTEpNdVc5LV9wbmpJdS1fUWFZVmtPa1IwaGJtMkM2YXF1U3hxaXlBY3luX3gzeDlaaGVPXzdndmVjQmVBTnQ4VEF1RjdJYk94eW91XzBseEZNa0w1ZVVnM2prcUUwMlVaVFR5Um1KTnQ4X09fNjZEMXhZb2l0Q1FNaXBsdUY3SdIB4AJBVV95cUxPMDd4R2twdHl6YUV2THdqcEtGS2FXVzhDNFpRUmpmSWRXUVlNN08wcjliZ0dLOENHdW1fbVBrRWpsSVZGS290NlVWZTlOTTh6b3FHdl9FRzI4UERtSW9VdnNoTHB6aWZvNWZkR0d0R2xqMFd0VTQtcmtQTWZuQ1h5ZU9tX3d5OGt3LWFfQkdaTktsM3hMbml4THlBU29PaWNZV0JCMnljT3BZWTNfaEVFejhHMjVHQm1IR3hzUlhVZFloUm9CUEZQWHFFTlB5ZWZWOFZTUDVxRU9tcW96QmVfb3F5YXZka2E0XzJiMjB2UllzQ3hWMExoNkotSzJOVmM0dUp1MG5oVWliWFBfRmVnZjZncXFaOHNpd1MzWHNhNkZyQXczdy1VcWh1OTNJb01nRTFOOVJmTzFLSzIwUmw3VkhpS3dOTDVfcEhFU3VKVzRrUk9Banl0bGdody1HSFpF?oc=5",
-"o": "The Times of India",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-11-28T06:46:00+00:00",
-"seen": "2026-11-29T17:45:42+00:00",
-"status": "unverified headline"
-},
-{
-"id": "850a06ac7a26",
-"t": "Google Data Center Halt in Belgium Over Permits - Daily Beirut",
-"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVl9JMnJNZTYyc1hzZU1yYkh3UzFhUXRtT3ltcmlzY015SUpfNHVyOU5pMFVvUlJzQXM5OUpYNzNSWkpmMnlQUDNrU28tMWx4WDRxMkdoWEZ2aTY5WHdqT1JlV3F2NHFzOGtxT0hwaW1relJ6eTdNWkQyLXV6eVhKb3lkc1hoMFdRTUZiRlJTQ2dheHdQak1qS3lrbkpGMXdrdU5XME92R3huZFoza2pvRF9B?oc=5",
-"o": "Daily Beirut",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-11-28T06:15:28+00:00",
-"seen": "2026-11-29T09:07:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "3ea438386967",
-"t": "AI Regulation Must Come Before Job Losses, Says PMI Chief - Dainik Jagran MP CG",
-"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX2YxVmNQdmJpZ21qdUVia0NqYWNQZGNsUFoyVW81ZWhvVzB3X1BPd1lkeDM5ZUdzdi1CNG5OTTZmdWdweGZMNFpZWm9aLXlZVWRIRzhYbVlPd1E4d2FJclh6TTB1U3hQSUpyTFVwYnBUeXdnbERwM1d6QVNCOXV2QjFzSmxZMUJUazJlRkNLbXZDNHpNenVyQV9JOWVweTdSTUY5NWMxUjVUanV5V1hOdEJjUTVyVDNQWGc?oc=5",
-"o": "Dainik Jagran MP CG",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-11-28T06:15:15+00:00",
-"seen": "2026-11-29T17:45:42+00:00",
-"status": "unverified headline"
-},
-{
-"id": "2404bf002294",
-"t": "Texas Races to Unfreeze 1,800 Data Center Projects as Developers Rush Permits Before New Democratic Governor Takes Office - BigGo Finance",
-"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wME5LNklQUl95S0gzLVRKMUJtX3JOMENBcmhOQU1tOHQ1SGRzR2drV042aVJWYXktWm9RWEw0N3B5Tl9KMnYwdUJUWGFnakVoMENPSEx2bWNSWVR4RjU5ZkFpekZaTTUxRWdoakdFRW10enQ3LWc?oc=5",
-"o": "BigGo Finance",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-11-28T06:05:00+00:00",
-"seen": "2026-11-29T01:24:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "221dfea9cdcf",
-"t": "Former government minister broke lobbying rules by trying to influence MSP - The Scotsman",
-"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSE45QU9KTVNnUVRoWTZYbDVCNjhrWmpkdHFtQ2Y4NW0wZk5sZXBDUTJqb3ZtVnJsQzdkbmt0M1JKOU1QY1NqTnY0M0RGZjRIeHdsOEZMc2pONVdIakQ1YnlQSUVOMTZNdmFrck1BTW0tQ0tTTTh5WFZPSGxjMnJwTkdUb2ZXa0llaU5aY2Q4ODhTT3FHUTZvRldzQS03VnVEOUpPQnE1UXptWFRraVhWVmdWd3ZSQ005?oc=5",
-"o": "The Scotsman",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-11-28T06:00:00+00:00",
 "seen": "2026-11-29T01:24:24+00:00",
 "status": "unverified headline"
 }
