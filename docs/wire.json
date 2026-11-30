@@ -1,8 +1,89 @@
 {
 "name": "Tracewire",
-"updated": "2026-11-30T04:23:24+00:00",
+"updated": "2026-11-30T15:57:03+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "5061806588bf",
+"t": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+"u": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+"o": "The Verge",
+"lane": "news",
+"at": "2026-11-30T15:06:45+00:00",
+"seen": "2026-11-30T15:57:03+00:00",
+"status": "unverified headline"
+},
+{
+"id": "22db7b18db13",
+"t": "Verizon in talks over $6bn acquisition of fiber provider Fidium - report",
+"u": "https://www.datacenterdynamics.com/en/news/verizon-in-talks-over-6bn-acquisition-of-fiber-provider-fidium-report/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-11-30T12:40:30+00:00",
+"seen": "2026-11-30T15:57:03+00:00",
+"status": "unverified headline"
+},
+{
+"id": "0c19818496f7",
+"t": "Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+"u": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-11-30T11:00:58+00:00",
+"seen": "2026-11-30T15:57:03+00:00",
+"status": "unverified headline"
+},
+{
+"id": "858aa640d63d",
+"t": "Gazprom floats plans to turn idle gas compressor stations into power plants for data centers",
+"u": "https://www.datacenterdynamics.com/en/news/gazprom-floats-plans-to-turn-idle-gas-compressor-stations-into-power-plants-for-data-centers/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-11-30T10:52:26+00:00",
+"seen": "2026-11-30T15:57:03+00:00",
+"status": "unverified headline"
+},
+{
+"id": "1686515cb44e",
+"t": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+"u": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+"o": "BBC",
+"lane": "news",
+"at": "2026-11-30T10:17:10+00:00",
+"seen": "2026-11-30T15:57:03+00:00",
+"status": "unverified headline"
+},
+{
+"id": "9bcf84492473",
+"t": "Transcript: How to Think About Climate Giving in 2026",
+"u": "https://heatmap.news/podcast/shift-key-164-giving-green-transcript",
+"o": "Heatmap",
+"lane": "news",
+"at": "2026-11-30T10:00:02+00:00",
+"seen": "2026-11-30T15:57:03+00:00",
+"status": "unverified headline"
+},
+{
+"id": "ffaf6f4ec492",
+"t": "Who will clean up when AI data centers become obsolete?",
+"u": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
+"o": "NPR",
+"lane": "news",
+"at": "2026-11-30T10:00:00+00:00",
+"seen": "2026-11-30T15:57:03+00:00",
+"status": "unverified headline"
+},
+{
+"id": "2ad5c1f13a09",
+"t": "Nvidia-backed UK quantum start-up Riverlane valued at $1.2 billion after fund raising - Reuters",
+"u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcFVmTDl6R2Y3MXN3ajJpd2VidXd1T0dZTEpHZW9wSUI3ZlFRc3Atb1R0dmtneEVuRzRJa01mbUU1VjVDbURZaml1SXd2R2lKN3NfSU5Sb0ppOXNGX1JFZTdqTG5vSW9FYVRnQlBENjQ2TWd0TGY5cW9xaGpod2ZmY1JKUlhwZVFWZXNhZFVMZ1JsNHV6MnduUHdqV2Jxal9tRnE4ZlZtR3lkTHBKdkRyOXVvd295SGpuYmRBeUhPZTY3UXhKWGc?oc=5",
+"o": "Reuters",
+"via": "Google News: reuters.com/technology",
+"lane": "search",
+"at": "2026-11-30T08:40:28+00:00",
+"seen": "2026-11-30T15:57:03+00:00",
+"status": "unverified headline"
+},
 {
 "id": "42ab9d68dfff",
 "t": "Anthropic's Hiring Caution and a $900 Billion Tab: What Two Analyst Notes Actually Tell Us - ad-hoc-news.de",
@@ -2109,94 +2190,6 @@
 "lane": "search",
 "at": "2026-11-29T05:20:10+00:00",
 "seen": "2026-11-29T09:07:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "2e3a7d2fcae2",
-"t": "From Ukraine to Libya: Why Pentagon Relies on Bombardier ARTEMIS II to Track russian Forces in Emergencies - Defense Express",
-"u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZGxaQzJrTWdaNzI5Nmd4d2lrYVNWREEyUkRudE1DWUNLSTQySXd6M21GNlZ5aE1pa2VSM3lCUXdKb1VwdUdrQ2xBalczc1VDdGsxbnJWRGotSEkyWmZXTlVRZ3BsMm1vQmtBQ1hzdXI1UW85bEVaLUlkS0w3X2xNbE5jMGRJa0J3QUwzYi0wcVIxTy1SNUgtanZzbzlWUk9DTi1tY2NNMzI3cWZsM2Y2bG5sb08zMnFDWTVyN2k3WFJqT2lKU2VuZFFpcllJdVRRSjliQzlOUW90eWFENUpGcHI4ZkhfVGJTOGRV?oc=5",
-"o": "Defense Express",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-11-29T05:06:41+00:00",
-"seen": "2026-11-29T09:07:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "220be08d71b5",
-"t": "Former staff and safety critics say Anthropic has drifted since its IPO - MLQ.ai",
-"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUU5BUVlpZU1PRVl0VjZnYjJhWWtOODNNUjQtQi1RYkFmT0pGN195WjdqSVhnZ2ZQTWVMMjhuNWczcEhDM0ItN1VZMEUtYVVWQW9Icy1URGpkVGQ2VVV0dUhJeFpKelJZbEdkRE40Ty1aMlRObExMTXN4bVBGcHlTZW5CbU5SRl9ETWlqVXhUbkVVQk9RU0Uw?oc=5",
-"o": "MLQ.ai",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-11-29T05:03:47+00:00",
-"seen": "2026-11-29T09:07:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "7d68b6f3bedc",
-"t": "[WOWTALE Global Weekly #6] Nvidia's CEO Is Back, CrowdStrike Buys Zscaler for $43.9B, and Agent Valuations Keep Climbing - Wowtale",
-"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tbndrbHgwZ3VPRVRqeW1ZbEV1TlEwRVc0M2ptdjBGYXlXUWhnRWhNNU84WmV5b0sxc1VxcDRUbC03d3hYV1FTaHRrb3lVWjV3Q3Bv?oc=5",
-"o": "Wowtale",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-11-29T04:54:38+00:00",
-"seen": "2026-11-29T17:45:42+00:00",
-"status": "unverified headline"
-},
-{
-"id": "890b2e550ba1",
-"t": "Elliot Callender’s Anthropic Hunger Strike Enters Sixth Day Over RSI - www.tokenpost.com",
-"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tTmVqZzZibEM5NnlXVVRzZnRPR0l3TTQwc3NfNmNidUJjS2NfS1JkTUh6STktelZsNUZhck5ES1RUZTFPZ01WRHh1UWwzS19KZlZ3RjRNN3dndGc?oc=5",
-"o": "www.tokenpost.com",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-11-29T04:45:00+00:00",
-"seen": "2026-11-29T09:07:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "3e23da77ac74",
-"t": "SpaceX gets approval for 1 million data center satellites - The Victoria Advocate",
-"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSllMU1dGR25QNUdDckQtQjBucVhUYWpieVVTWEhVUm1TWmktQm5vOFUzbEx3VUd0bkpaRDhmanpvWEVVNlNzMFdpLTFObnhLY2NCUnJSS0dTLTZFVzJ2bkJ3VURhYWRKMGJYWGV0LWlxVWUtUEhYbzVKVnJKMkZudVNiaHlHd1A5aDFpSEU2dHZhLWdEVTVzNE9JMW9NN28?oc=5",
-"o": "The Victoria Advocate",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-11-29T04:20:56+00:00",
-"seen": "2026-11-29T09:07:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "f7bcb97d4fdb",
-"t": "AI Data Centers: 25 Projects Canceled, 7 Firms Sign Pledge - shattered.io",
-"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbm5uR0Mxb2NSa0o2UzFVYVpoZ3pweVFna3o2OWFXQWhQOWZMcjhSS3ZEU2JjMUUtUlFWb3BheEl4c3V1Vm9TdnFMWWZrZEJuS1hnTVlnVER0ZjhJSGxHbmVzMWtLX0NJb3ZvcmNua0RyQ3JWQVpNaEw2RkFWWFZrcWZwRWlKN2c2UkV4akJ2VVdJRmV2SEM3bkpuSDBvTzA?oc=5",
-"o": "shattered.io",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-11-29T04:10:09+00:00",
-"seen": "2026-11-30T04:23:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "dad64e8f3b38",
-"t": "Which Agencies AI Engines Name for Agentic AI: 16 Answers - Everything-PR",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yc09pUm8yWE4tRTR1Vi1QLWRRbENXcXh4UnJKSXI2OExuYTFyNUhkcWI1by1VYmQzUV9sLVRDejJiZjdMelhwWTd5Y3FKZmFXUGFCQlZXek1rblBXWElQaWFkeTMyVXM?oc=5",
-"o": "Everything-PR",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-11-29T04:03:23+00:00",
-"seen": "2026-11-29T09:07:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "5bf8da9c47bf",
-"t": "ANC KZN official accused of lobbying against MK coalition in eThekwini - IOL",
-"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRmYxWFVwZ3JOakdwUm9rOEsyczBLZXo1eWlQOUlrdjhWV19tREQ1dVkxRXZmVjFnMFZvZzZjRUlnNkZYMm90U0lMenJtcjlPY0k1c3ZPb1F4cGR4a25jaTBMSkpJSEZKa19TOVktS0dnSUQ4WnpBRUp0VXE2WDRoMnJVSDJxaDZaT292LTFFWXkzS3F5U00yQUJyLUNfSm1zYUw4MUktWlNJNDRHeHdrcmNIUkNtZw?oc=5",
-"o": "IOL",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-11-29T04:02:20+00:00",
-"seen": "2026-11-30T04:23:24+00:00",
 "status": "unverified headline"
 }
 ]
