@@ -1,8 +1,149 @@
 {
 "name": "Tracewire",
-"updated": "2026-11-30T15:57:03+00:00",
+"updated": "2026-12-01T06:37:38+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "e10cf52bbd56",
+"t": "Chairman Carr Announces Jeremy Broggi as FCC General Counsel",
+"u": "https://www.fcc.gov/edoc/427606",
+"o": "FCC",
+"lane": "agency",
+"at": "2026-12-01T06:37:38+00:00",
+"seen": "2026-12-01T06:37:38+00:00",
+"status": "unverified headline"
+},
+{
+"id": "ff1a5d92515c",
+"t": "China restricts exports of humanoid robots — and underlying tech",
+"u": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-01T02:56:04+00:00",
+"seen": "2026-12-01T06:37:38+00:00",
+"status": "unverified headline"
+},
+{
+"id": "5e0127e05841",
+"t": "Request for Information Regarding Information Technology Exams",
+"u": "https://www.federalregister.gov/documents/2026/12/01/2026-24372/request-for-information-regarding-information-technology-exams",
+"o": "Federal Register",
+"lane": "agency",
+"at": "2026-12-01T00:00:00+00:00",
+"seen": "2026-12-01T06:37:38+00:00",
+"status": "unverified headline"
+},
+{
+"id": "7621d08071e0",
+"t": "Judge advances bulk of claims in WhatsApp whistleblower suit",
+"u": "https://www.courthousenews.com/judge-advances-bulk-of-claims-in-whatsapp-whistleblower-suit/",
+"o": "Courthouse News Service",
+"lane": "news",
+"at": "2026-11-30T22:36:55+00:00",
+"seen": "2026-12-01T06:37:38+00:00",
+"status": "unverified headline"
+},
+{
+"id": "3c20750ffb7a",
+"t": "Monolithic Power Systems executives sued over claims of Nvidia chip defects",
+"u": "https://www.courthousenews.com/monolithic-power-systems-executives-sued-over-claims-of-nvidia-chip-defects/",
+"o": "Courthouse News Service",
+"lane": "news",
+"at": "2026-11-30T21:34:56+00:00",
+"seen": "2026-12-01T06:37:38+00:00",
+"status": "unverified headline"
+},
+{
+"id": "6c72931ffbd1",
+"t": "UK's Burnham confirms AI enabled hack on government - video",
+"u": "https://www.theguardian.com/politics/video/2026/nov/30/uks-burnham-confirms-ai-enabled-hack-on-government-video",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-11-30T20:42:21+00:00",
+"seen": "2026-12-01T06:37:38+00:00",
+"status": "unverified headline"
+},
+{
+"id": "efc6f344c722",
+"t": "Anthropic CEO says Congress should act to slow down self-improving AI - The Washington Post",
+"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQWp5TU03TEluUmxrYmlWOW4ySmNrZ3VhejZQVjlpWkFQSlliSENqV1N2blZfOWhpcTFZS0lxcEhyUE9XQzF1NDNKQzE1VjZtTUgwUkNGSWN1RWZ3NENBbEYwMmVQTHJCMjFCOUllallwVmw1MVpFeWhHYzZNNEhwT2xKeDBwNkJGb0ZaS2ZjeDRhUnZGR0I4MldMVWlDczNsbXNMdUI2cG9SUnoycTlVNDE3a3JYdy1vUGVFQw?oc=5",
+"o": "The Washington Post",
+"via": "Google News: washingtonpost.com/technology",
+"lane": "search",
+"at": "2026-11-30T20:31:09+00:00",
+"seen": "2026-12-01T06:37:38+00:00",
+"status": "unverified headline"
+},
+{
+"id": "71e06904c638",
+"t": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+"u": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+"o": "Ars Technica",
+"lane": "news",
+"at": "2026-11-30T18:28:09+00:00",
+"seen": "2026-12-01T06:37:38+00:00",
+"status": "unverified headline"
+},
+{
+"id": "71a90f671f0b",
+"t": "So You’ve Heard About Flock. Now What? 🤔",
+"u": "https://www.eff.org/deeplinks/2026/11/so-youve-heard-about-flock-now-what",
+"o": "EFF",
+"lane": "news",
+"at": "2026-11-30T18:19:13+00:00",
+"seen": "2026-12-01T06:37:38+00:00",
+"status": "unverified headline"
+},
+{
+"id": "06e0c427d2c9",
+"t": "Core Scientific closes $1 billion+ credit agreement",
+"u": "https://www.datacenterdynamics.com/en/news/core-scientific-closes-1-billion-credit-agreement/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-11-30T16:38:29+00:00",
+"seen": "2026-12-01T06:37:38+00:00",
+"status": "unverified headline"
+},
+{
+"id": "5cb7bbe96120",
+"t": "Ark's £2bn data center scheme in Watford, UK, rejected by planners",
+"u": "https://www.datacenterdynamics.com/en/news/arks-2bn-data-center-scheme-in-watford-uk-rejected-by-planners/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-11-30T16:37:07+00:00",
+"seen": "2026-12-01T06:37:38+00:00",
+"status": "unverified headline"
+},
+{
+"id": "9a409556b36f",
+"t": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+"u": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-11-30T16:01:13+00:00",
+"seen": "2026-12-01T06:37:38+00:00",
+"status": "unverified headline"
+},
+{
+"id": "0cfad3f0695b",
+"t": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+"u": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+"o": "TechCrunch",
+"lane": "news",
+"at": "2026-11-30T15:59:45+00:00",
+"seen": "2026-12-01T06:37:38+00:00",
+"status": "unverified headline"
+},
+{
+"id": "1425975ae264",
+"t": "The Next Senate Leader Must Avoid Closed-Door Hearings on AI",
+"u": "https://techpolicy.press/the-next-senate-leader-must-avoid-closed-door-hearings-on-ai",
+"o": "Tech Policy Press",
+"lane": "news",
+"at": "2026-11-30T15:42:27+00:00",
+"seen": "2026-12-01T06:37:38+00:00",
+"status": "unverified headline"
+},
 {
 "id": "5061806588bf",
 "t": "Now Jensen Huang says Nvidia will get tough on AI export controls",
@@ -21,6 +162,16 @@
 "lane": "news",
 "at": "2026-11-30T12:40:30+00:00",
 "seen": "2026-11-30T15:57:03+00:00",
+"status": "unverified headline"
+},
+{
+"id": "b67c1b1c1397",
+"t": "Florida Businessman Sentenced for Tax Evasion",
+"u": "https://www.justice.gov/opa/pr/florida-businessman-sentenced-tax-evasion",
+"o": "DOJ",
+"lane": "agency",
+"at": "2026-11-30T12:00:00+00:00",
+"seen": "2026-12-01T06:37:38+00:00",
 "status": "unverified headline"
 },
 {
@@ -2024,171 +2175,6 @@
 "via": "Google News: antitrust",
 "lane": "search",
 "at": "2026-11-29T08:04:16+00:00",
-"seen": "2026-11-29T09:07:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "3dd14ca59829",
-"t": "AI vibe coding startup Rocket New informs users it is shutting down by end of year - Moneycontrol.com",
-"u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdmNiTjB3SU1Tc3FneWRzMkJNYXNOOXZkY0xwXy1fY3ktbmhUd19LX3R1bDJnMHlxVWRBUmFDbWFPWDNZUFo0OFczQ0hFRmlicW40MWtYRFp5UlMtcl9yQzhqTTloMXc5b0h3OFJHWlhBdml4U2dnVTk3YnJNLXEteGcxcUc4MzVUMTRiMEM0TlVHV2dfV3hRZi1QM3FiZzlrOG1sX0tCUG9HYkpWSGpnNHBLdWh5N0FkTU9TNS1mZ1FSOG5OVl92WTVQekZ3VnJDOTdUUldRaHV2UnZUQTVDSWZrTGQ0UQ?oc=5",
-"o": "Moneycontrol.com",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-11-29T07:41:08+00:00",
-"seen": "2026-11-30T04:23:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "01e11250ca7b",
-"t": "Isracard in talks to acquire digital bank One Zero - CTech",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hSU5IYmoyZ0hMQkhNRko1U0xtU2huRkhsbkwwaFhIdEE4SVotRUVEVjdGZ2l4TklZcUM0aFh1MGw3SkNWcmFyS1hFbGVtZS05VEFDeWpXajZsdDdVd2wtZDBtSm9ENVU?oc=5",
-"o": "CTech",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-11-29T07:41:00+00:00",
-"seen": "2026-11-29T17:45:42+00:00",
-"status": "unverified headline"
-},
-{
-"id": "0606cebf88bb",
-"t": "Magnite leads ad tech with strong Connected TV growth and positive profits amid Google antitrust ruling. - Pluang",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdE9IdHBYRjluZ1JtTlJQLUx2YS10aHFscXdQd3pZMXFBQTNMZHlvd2RhbURER1lrMndGMHNYVTZQcE9xQnNleElMWkZBcndheEk0U19sTmlPS0lUeVhNenZMOGdSWEdQRGM3ZjVXT2N5WlFOQlhiVEhGTWNpcFlucHRPbURwNGxPalBLRVBScjhQZ090?oc=5",
-"o": "Pluang",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-11-29T07:24:10+00:00",
-"seen": "2026-11-29T17:45:42+00:00",
-"status": "unverified headline"
-},
-{
-"id": "7a9f772b7202",
-"t": "Magnite's 2027 Outlook: Connected TV Platform Solidifies Leadership in Streaming Ads - The Globe and Mail",
-"u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdE5JLWM1eHVxQlUwSml2a1dsR190SUtKYS00RmpPd2NzZmRubDhZU1FBNHBFTkpPQ1dTOFo5S1dlbndmbWYybzllTzA4cm43UndTcUpWSWFlSlFjLWpLWXZISDFiSm5IRlpFQjVVaTI2T05kZ2RUWmFrbElCU3RfS3ZzR081LVRRNE5RM3pldnh0Z1UtWFlMSnAyb1IzSnhoVE1md0ZpUjFlcllONkp6eTllVmlSZkRYTWpnVEdOOGpVUEtMNlQ4YmFMclBnTC1PZXBZVW11OG5lQXpQSWt2aXhIdFJmek9IZWZ3TkFVTmNja1dSWFE0X191ajBfZw?oc=5",
-"o": "The Globe and Mail",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-11-29T07:23:49+00:00",
-"seen": "2026-11-29T23:21:47+00:00",
-"status": "unverified headline"
-},
-{
-"id": "7995ecb5f02f",
-"t": "Masters’ Union Layoffs Reported - BW Education",
-"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOamZheHNCdTNiZVpoSGVraWFybDFSVG9PQ3FiN3U2ZnNUckVQWVR5dzNHLXFmb1BsN3gxbjFiNF9CMkhoM253RmF1ekFZU1ZlYWN1RDNyOGVEMDZ0cHo1VFdNQlVpZm1INnZJYWlfNDZkWkk3eWpZbGVSVkZoTGhMUXMtT01oOUJoV3hlMWhmb3RqelMyWUFaUG1Hbi1MckVNeHE3bkdCZlBxcUl4eVE?oc=5",
-"o": "BW Education",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-11-29T07:21:20+00:00",
-"seen": "2026-11-30T04:23:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "0f61b16c30f7",
-"t": "Tech This Week: Jensen Huang returns to Nvidia, CrowdStrike’s $44 bn mega-deal, Apple’s AI crackdown - The Financial Express",
-"u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQT19JQXk0Q0tvQU1UWk9Ga0tzcmpoRkotSG5kZF9NbW1rRkdZaGx4SkFyTXJ5MUxJN2dkeFpJdjZmR1ExZEx3QzM3Q1lLTWlkbUJJUEU4NEtwMXFrUVdhT3lKMm0temxzSDMxS0tLdTdiWldtT0xqcGFtMVJPYldWVi1iRHhKOURyZnZyaE5ZQnVkeXE0NVFoU2RZYksxd25qNTN5MGRYV1FzYS1FcUZiMklwNW4tV3ZvUmloY1M1QjF1MkJkck52QmdxNnZTWHZTSGtRb1RNTHVLenBEQTJxalVIOUpfMVnSAe4BQVVfeXFMT2s4WmNTYW9Tc3dXX3pUd09hRk9VbVdocDczSENMLUlVUVE3NmZac3RWUTZONlNCVVF5ckotcjRoSTVORk96MktONnl0R2Fib3J2Z0NuWVhxQVphdGdSSW51SmZJdkd6b0ZzaTJicW5aSlJRcFRlM3c1WlNNSTFZNFhESFdMWDhtbjRkRnJmTFAzWmVYUHVhTUg1UExGTTN6NldxNjdXYlNHWTZCdWJCVG12YWhISDRJaF9BTkZQQk9TNUtvZGRnQ01mcjNONEU3QU1aSFhLeVFnYmRuNE9RRjhmOXRhdy1aRWFkMDVMdw?oc=5",
-"o": "The Financial Express",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-11-29T07:18:58+00:00",
-"seen": "2026-11-29T09:07:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "bbeb286cf153",
-"t": "Newly released UK government files reveal Peter Mandelson sought advice from his own lobbying firm on a s - The Times of India",
-"u": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOcnZWVHFWNk1jMjJOdVdpUXp0ckJoWFl2UjlmZDd2c1RVN0wzWGFNSno3cWhuNGpwbTNQT2h4UTRTX1FCd183Z3h6anBTSXhyZFdseGUwQ0FnUEtERkE5dnUxamI4dXVuYlQ3VEdxX3VOVXB1X2ExTURCZjBEcXRvcUtBbmVoTm1hSTRFdmducl9ZdXEzQ0IyN2JxM0d5MVNXd0w5OHpsZ1UwODREd2IyOWR3X0JKYVVRRnE2dHZpQXJnaF83TVhOUGhtNnZFdVN0RTdiUVNjejlSTk5leHhZejZTVi1ieXV2dDhNZDBzeXVYdGxEb3JVampaU2lZOG5MVnpkUTJWM2RzOTZWTEJ6akpZTGZYUGhlSVcwVElvWTUzeE5QSFhaWWZfNkpabU4zZS1YREhKME9Qa1I1bVNkNkRMZ0ItakVnYkk0LVNJZnJUM1V5ZHlnbThuRXl5S0VWVC1nWNIB6gJBVV95cUxOVUJKbW04THZ1V0pCbWQxbktxQkdDQTByanZvd3RvSWo1eFhLXzhrRE1fdkZLVlRLRHpMdFVkekZQT1RGdWdUVlcyaGtPV2U4RHRsbndrbEVUVVBqT2pISjFSVDJqUnl2bnM2dVNwWU9HMzZOQzVDSkl4bXI4RzJIMnJFd2RPZmJaQmV0cFZEV0Zqb2J3Vk1GZzh3LThtMlZWX2JYYjBESDBjLXl6bHVOWnR5OXRmMTQxUGF0ZEw1em13eXp3djJZQmhmSkZmaGJodWlKRlUxTlplTHhDMTBpMlRBUXZqYk5jTE1mcFVBeTI1d1VDSklDUHVaSVhyMk9RZV94TDlicDFKMlZldVg0dWpsY2g0LTd4V3RYOGJwRmNhd0g5WTJaWTBVaFZtTXcyUFBZNWZGd0NSVnM0QlJCRnJ3QUJUVHFwVkZ0bmJQZHV3eEttUzE5OVF5ZUU1RmtGYU0yRER3ZnJydw?oc=5",
-"o": "The Times of India",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-11-29T06:31:00+00:00",
-"seen": "2026-11-29T09:07:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "a725c40c9ec7",
-"t": "New Mexico lawmakers draft data center ground rules for 2027 session - Santa Fe New Mexican",
-"u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOY3hnU1VNWkd2eDJfZWhFV0xvclBzUGtqSEJmTXRNZWJzRWtNTWNpaXc5SXc5U1lMV3NvaUVmMFFWUUlIN3JfZnpFQVhOVzRvSUxRRHlyeHJTa0lmUWNsNHk1WFRMWFlTVnRNdjliQlktbHU5ajJXUHlhVjhRR2FTSjBXRDNSeE9PV1F3STBlTzQtaUsxajhMLXMtd0VEbThwdTBvOFpCeFl4d2lXZ0Q0MWdWbWZ1Skt1b28wYko1OHlIZFlGWk1qWXVfS3BEcFBicndLZEtHMkV2cXU5SGdfVklsWXExSTVORURaQmpId1FZRU1BSEs2Q1BnTjA?oc=5",
-"o": "Santa Fe New Mexican",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-11-29T06:30:00+00:00",
-"seen": "2026-11-29T09:07:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "f8f1fbcf7433",
-"t": "Verizon Eyes $6 Billion Fidium Deal - varindia",
-"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE16NDg0UmFibHBELU5xb3cxdXRqWUdFZ3Q5S2wzQTRfZ2E2WlFCVy1jUklYMkR6QU5iNm12MV8zbm9pYm5RWE1xaURHVUJuYjJDX0hnZ3RzVEdYUk9LaW1mM09RUGh1UXVaS3MxcUNkSTZNdw?oc=5",
-"o": "varindia",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-11-29T06:16:30+00:00",
-"seen": "2026-11-29T09:07:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "d9029afd991f",
-"t": "Theresa Rodriguez-Moodie | Paying attention to the real cost of AI infrastructure - Jamaica Gleaner",
-"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQjJpM1BOM3dIU2o0SjRrM0pycFlmS2RraVlEUl92WHlLOUtXTDU3Vk5CZVRnalo1dUE5QXpQdWtNeGJGTE1penlQYVQ0RmY0a0UwUkxOSzBCUjlfZV9FOXRsNnRqcWpBb2VDbGJfRERteWw3N1dOQ3NHMzNJdkJ5WjBaZldzcXZ4VVZLYzJ2bTZ1NnhIVmllYnRfRTVwS3VvbmhOLVYxaHBwSUtLd0Y3TlBiR0ZzRTlXQm9n?oc=5",
-"o": "Jamaica Gleaner",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-11-29T06:06:23+00:00",
-"seen": "2026-11-29T23:21:47+00:00",
-"status": "unverified headline"
-},
-{
-"id": "ed7e0cf9709e",
-"t": "As Europe's most valuable software company SAP plans 10,000+ layoffs, the company has asked every team to - The Times of India",
-"u": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPcHhaX3pjbGxjTl9Jc0hfY1F2MGVncnF6RGJaalJUd0RaRmM0dUpzdE94OThVMW5wSk8tbWs3MU5tRElBandrVUFfU0IxUVI0X0p0R0wwTEdyaWdua05HSmJQQWJMdWZObVlTLU02QlQ1b202OHJsZWJnZ3VBQlhvV1pKUHJiLV9Da2prbGFNNDNMSHlxWUkwb1p1dmZ4OGhnNkNxNExUQ1MtdFdsbGp0eFd1Y1QwOHkwWEJheDN1NzAybXNJNXlhdXlab2ZJTzNDbkthVHl4dHVhWFZubEZ3QXFkcEMzY1Z2bXFiT1UzWkdrN1VPTENtRWRhZHozS0x6WVFlam1kTUJoRTZKc3RMNkxnSkw0Q29WaEHSAZ8CQVVfeXFMUFhSN1hyemM5eHk1QjVpWW5WSmVkU0l6MUh5eEpaREkwUjJKLU43TVFhbGdwd1BHOHVoLUpVbEpNRi1BSW1YWkhqTGdBZlNXRFQ0UGVneEJfcXFnaGhiWXhLVldkRkVMUnBFbjQtMjN5YTl2RFBmUEtYZzViampudmFGb2psNTkxdjdLSmpjMG96OVVWZC1tTWNfVEZvMXRZbTBKYjY2RDdPaE9KYmE2MDFPWFVPcjZIX1Q3bUN1UWp5U25BSms2MUdRRXE3NDFNOVFnQ2FQbElMM0RQaWh5dlM3RUF2NTNBSUFfV0JhR0dQempDY1g2akJJZE80OEp6d1VoSGdBVEZLTG5jaEVqVl9lQlZFNl9OLWdVVHVzOWs?oc=5",
-"o": "The Times of India",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-11-29T05:59:00+00:00",
-"seen": "2026-11-29T09:07:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "da499272fa8e",
-"t": "Data Center Coalition: Josh Levi Faces 3 House Hurdles - shattered.io",
-"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMTRWR0M3YjRSUE1PMkNIeXpNVVRBbGVDd1B0VGRPX2k2S0lnX1lReEVMR0Fwdnc2TEJDMHptbHphSERtX0Z3RHdxRXRPSUQxMEVkU2JLekpMLUlIWFBoVnFNUFVrZ3lPbXBmOEQxV3ZjY0FxWGU0dXR6TkVmeWM2b1FHeGRGb1hJQ0NHQkF0S3hqYUZNUmxXblFSemlTcnZa?oc=5",
-"o": "shattered.io",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-11-29T05:50:09+00:00",
-"seen": "2026-11-29T09:07:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "2b4cb4e1d813",
-"t": "Jail term sought for recruiter of 30 Pinoys sent to Russia but ended up in military - GMA Network",
-"u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVkN2ZDk0Q1NoTHFFdFNmV1VXc1pVSWhUYUlUQlFCRWRFbUc2VDYxOUJvdTZWRlBJcUg2WEVTWUZmVmFSZXdoejZraTRhRDhjLWExeGxJTEEydnFSNWNuX0IwT3djRF9fd1RVUmhoMjZsU1pUU3JmRFFCODdKSXNmMVRaZXJGTkNuTmFKb0l3RWhZM2pZRXY3ZkczbkxiUlpqUEYtcUpaWkdVOTB2cDRhSkZWZ0N4SnZhdXlYdW9VV2lZUm9IRjQxeERwZFJPUVpZWnhOU0pYYmp2azhwTHc2al9oOFR2d9IB6wFBVV95cUxPT1NYZ3VJanBOZnk3VFNTd3BHYmIzb0E3ZHNYbENseEhNeDAzZGlHYkNRcUhrQnZLV2hNUVhrOTFua2x2Z25FUkI4Q0wwNk4xU3RlY3U2WDJndlFVRFhwY0pFcDdpWi0xdEpNYWJxQm1ObzdOLXZSUUZ4eVVLQi1mUXdrQVJZZno5eHpuYW01RFVPX1ZwdGcxM2pyQU85b1FrdGZYdldDY0tEdVNrUU40aUxLZ0VCcmpaM2c4dlU0N0RPVHhTdEpHdDFCbDZaOFA5bl9tS2lIUHY5bkRhQWZnclFVZjFNeTNXbC1B?oc=5",
-"o": "GMA Network",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-11-29T05:49:24+00:00",
-"seen": "2026-11-30T04:23:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "df5fe7990527",
-"t": "Quickreads: Get quick information on latest, top breaking news - Hindustan Times",
-"u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbG5FMHNYdVYzcFhVaEYwekt2Si1VOFRXWDZyRVZoTTRaYk9HUFpBenVCRm54aS1NOTdreldRZ1FXMy1ZcEVkZlE2dG50WGtoTnBqMFd4VjFUbVZvZXhvRi1uTkhfT2M3bFdPXzdwazFZZDFqeW9Tc1RJWnVDdmpnQ0FGTTN0OXdlTHRzSUszVWNQSnZHMGJEU2tiWlFEdzBjU2tsZl9PbnV2WmVDNjRWM0RxaEJsQi0zc1lLSmJnZVZEWktCRzd6eGlVbXNVa2dxTWIxZ0dJeDFqNFk5aDhVYXNDLW9hZXVxM0pXUUk1eEtZR3pOTEVN?oc=5",
-"o": "Hindustan Times",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-11-29T05:28:38+00:00",
-"seen": "2026-11-30T04:23:24+00:00",
-"status": "unverified headline"
-},
-{
-"id": "dc69e571c631",
-"t": "287g agreement: can a state end its sheriffs' ICE partnerships? What the Fourth Circuit's Virginia ruling decided - Hassan KOHEN",
-"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMnl3bDFvSFc1bE9Yb0VFYkk3WWdRV0hDTFcwWVJyY2RKWDRGMGdPOEp6Y21jWDRKYlFQa3Rham9DQldYa2t5OWV6ZmROR09IMzhLTUc3MEQ4bl8zMzYyUFF4MlNWSDB5OFc4UEVpSGhGR19fWTc2YXBXWU1QMWcxbU9vVDFMVlhLUWNaZWhMWWdWcmRaZ21YdGc5S2hZaU1IZlpONjNHTUp2bms3QnF5cDZ5M1pTTnM?oc=5",
-"o": "Hassan KOHEN",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-11-29T05:20:10+00:00",
 "seen": "2026-11-29T09:07:10+00:00",
 "status": "unverified headline"
 }
