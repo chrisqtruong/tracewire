@@ -1,8 +1,140 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-04T04:08:11+00:00",
+"updated": "2026-12-04T13:52:56+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "423d5cc3b9aa",
+"t": "FCC Places RETN US LLC Communications Services on the Covered List",
+"u": "https://www.fcc.gov/edoc/427678",
+"o": "FCC",
+"lane": "agency",
+"at": "2026-12-04T13:52:56+00:00",
+"seen": "2026-12-04T13:52:56+00:00",
+"status": "unverified headline"
+},
+{
+"id": "117f23a5bb04",
+"t": "Tech giants agree to 10 rules for AI development after meeting with the King",
+"u": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+"o": "BBC",
+"lane": "news",
+"at": "2026-12-04T13:17:20+00:00",
+"seen": "2026-12-04T13:52:56+00:00",
+"status": "unverified headline"
+},
+{
+"id": "e6e44f3c9c81",
+"t": "ERock to supply natural gas generators for 486MW bridge-to-grid project planned at Texas data center",
+"u": "https://www.datacenterdynamics.com/en/news/erock-to-supply-natural-gas-generators-for-486mw-bridge-to-grid-project-planned-at-texas-data-center/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-04T13:10:55+00:00",
+"seen": "2026-12-04T13:52:56+00:00",
+"status": "unverified headline"
+},
+{
+"id": "c4adfe1206cf",
+"t": "Nvidia CEO Jensen Huang denies intentional wrongdoing during three-hour Congressional grilling",
+"u": "https://www.datacenterdynamics.com/en/news/nvidia-ceo-jensen-huang-denies-intentional-wrongdoing-during-three-hour-congressional-grilling/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-04T13:00:00+00:00",
+"seen": "2026-12-04T13:52:56+00:00",
+"status": "unverified headline"
+},
+{
+"id": "d4bd73fb2865",
+"t": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+"u": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-04T12:26:31+00:00",
+"seen": "2026-12-04T13:52:56+00:00",
+"status": "unverified headline"
+},
+{
+"id": "ff11c0dad244",
+"t": "Trump's Nvidia defense has his GOP allies privately fearing impeachment",
+"u": "https://www.axios.com/2026/12/04/trump-nvidia-impeachment-jensen-huang",
+"o": "Axios",
+"lane": "news",
+"at": "2026-12-04T10:49:09+00:00",
+"seen": "2026-12-04T13:52:56+00:00",
+"status": "unverified headline"
+},
+{
+"id": "728679d5dc50",
+"t": "Sweden's grid operator pauses large load connection decisions as data center demand surges",
+"u": "https://www.datacenterdynamics.com/en/news/swedens-grid-operator-pauses-large-load-connection-decisions-as-data-center-demand-surges/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-04T10:38:03+00:00",
+"seen": "2026-12-04T13:52:56+00:00",
+"status": "unverified headline"
+},
+{
+"id": "7132791c8ded",
+"t": "Sponsored: Huawei Digital Power advances grid-forming validation with Fraunhofer IWES and launches a BESS value quantification tool developed in collaboration with VDE",
+"u": "https://www.datacenterdynamics.com/en/product-news/huawei-digital-power-advances-grid-forming-validation-with-fraunhofer-iwes-and-launches-a-bess-value-quantification-tool-developed-in-collaboration-with-vde/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-04T10:00:00+00:00",
+"seen": "2026-12-04T13:52:56+00:00",
+"status": "unverified headline"
+},
+{
+"id": "cff284c94dc4",
+"t": "Aluminum Generators Could Ease Data Center Backlash",
+"u": "https://www.datacenterknowledge.com/energy-power-supply/aluminum-generators-could-ease-data-center-backlash",
+"o": "Data Center Knowledge",
+"lane": "news",
+"at": "2026-12-04T10:00:00+00:00",
+"seen": "2026-12-04T13:52:56+00:00",
+"status": "unverified headline"
+},
+{
+"id": "f4ef6e54474e",
+"t": "Portugal could attract $28 billion in data centre investment by 2032, industry says - Reuters",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNWhEY1p2N0t3VURfZFpITVhIQjk1S1hBX3o3djBPLUhOcEQ2X3VpUTFTX2VGdU5mWkZqZkhRWmZWS0FJb2tPM1o1TnhORm10S1dnLU5Ga1hsV3k1MFpSdEtLdHZDcnlpMFJwWjA5VzFselpaekFNZnZOeW5seXJzNDFRVlBSeGhfRVZBZk9PR1R1cl9aVnFKZ1JCUnlaaWt5ZWhMSjU4M2dGX0N1WVNBaVY2MEpBbklrRFlvM1NzWXZRX3M?oc=5",
+"o": "Reuters",
+"via": "Google News: reuters.com/technology",
+"lane": "search",
+"at": "2026-12-04T08:27:59+00:00",
+"seen": "2026-12-04T13:52:56+00:00",
+"status": "unverified headline"
+},
+{
+"id": "7a5d8012639d",
+"t": "Bill Gates says AI should be next Congress’ ‘highest priority’",
+"u": "https://www.politico.com/news/2026/12/04/bill-gates-ai-congress-01192495",
+"o": "Politico",
+"lane": "news",
+"at": "2026-12-04T08:01:00+00:00",
+"seen": "2026-12-04T13:52:56+00:00",
+"status": "unverified headline"
+},
+{
+"id": "968c691917a9",
+"t": "Plans for 140 datacentres in UK could see sector consume half country’s 2025 electricity use",
+"u": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-12-04T07:00:38+00:00",
+"seen": "2026-12-04T13:52:56+00:00",
+"status": "unverified headline"
+},
+{
+"id": "db388e8161cf",
+"t": "AI data center firm TeraWulf looks to raise $5 billion in bonds, FT reports - Reuters",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdF81ZlpGZGFUYWVpSXZrMlJqLW1MYkt1R3pCRU1VVWxMUE1SYVR2bjJ6U3FwT1p2dWtoS055OGVRLThkWWhpTXptaUlvZkRmaTZaejNFaE9CVmNnR2RxWEY3cnQ4SWd0UUxCOXRXeWFTNU0yYlRJT251UGhyLWNBNkZlbnM5QzFRc0FZWnU2Vlp3Y2VzNU03eGlWNG1KZ0tkZVRDSFhMVkc4a2xlRUJmbDBsNlI?oc=5",
+"o": "Reuters",
+"via": "Google News: reuters.com/technology",
+"lane": "search",
+"at": "2026-12-04T05:01:10+00:00",
+"seen": "2026-12-04T13:52:56+00:00",
+"status": "unverified headline"
+},
 {
 "id": "231fa2d579bc",
 "t": "Piedmont council approves data center rezoning despite residents' concerns - KOKH",
@@ -2033,148 +2165,6 @@
 "via": "Google News: dc-water",
 "lane": "search",
 "at": "2026-12-03T14:47:27+00:00",
-"seen": "2026-12-04T04:08:11+00:00",
-"status": "unverified headline"
-},
-{
-"id": "eff017ceb8e6",
-"t": "Warren says breaking up Nvidia may be answer as lawmakers scrutinize chipmaker - TradingView",
-"u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZTRFSm4xS1FEMlA0dGRXQXB1dWJlYm5ndXNTOXhmd1FLZndDMFNidnVFRTdld2JnRFNWbnphWkFyLWdSM290cDVJVldjdnRGYnF2WEZlZW1jN1E4SzRHcFhvdlNwX2NqNlBRZmdjYWc3X21MNmktNWliZ2ItZDlBOWFmam1OME04aURuWURJWjBSbEcxZl9FVThpa1JsOHhRQ1VaaTVfS3BZWHA3ZGFxZ3pFZGUxeFdlWU5INE1XenFIZmdSTFBqM2FwRF9zWDQ5Z3FUWkhmYzE?oc=5",
-"o": "TradingView",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-03T14:47:03+00:00",
-"seen": "2026-12-04T04:08:11+00:00",
-"status": "unverified headline"
-},
-{
-"id": "1da7516afda7",
-"t": "FedEx's $2.975M CCPA Fine: What CalPrivacy Found and How to Check Your Own Site - JD Supra",
-"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGal9FVmdXRnAtZjd6TVFGdUQzUEZ2bUZXNDlLbjhkUWN2QWhGLVFSN24waWJycFpXSlpZNVp6YVI0SHJIUWhEZHU5d091dGZJSEZaTFMySm1Dbjd2WkVtWnc2NmxNTDAwZWxRNm5sMmtmb2hFdkVYT280b0Y?oc=5",
-"o": "JD Supra",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-12-03T14:44:56+00:00",
-"seen": "2026-12-04T04:08:11+00:00",
-"status": "unverified headline"
-},
-{
-"id": "1d68400224aa",
-"t": "Leidos wins $24.8M Pentagon DIU deal to map Earth's magnetism by drone - MLQ.ai",
-"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMVlxVGFtUUpRS1VYQ09OWlVBcHBtQjRMbUpUVHpoX2ViRzZJNGZsVWdZRi1lLTN6QWxDYXFjS3hjQnJuTUpqX1RIWEpzcmlwWmNwQmM5TzFQV0xvVmltbUtGUi13OWtDSlUyblZJem9YQy1Qa01RNGlYQ2QyRF9wT2tDd1MyUXlVNURTcjl1dkhyUQ?oc=5",
-"o": "MLQ.ai",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-03T14:31:16+00:00",
-"seen": "2026-12-04T04:08:11+00:00",
-"status": "unverified headline"
-},
-{
-"id": "30febef5ac42",
-"t": "Here's when leaders plan to weigh Cromwell data center moratorium - KTTC",
-"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMzQ1M0JGUjNJdFFybkFqb2xjLUZrTzQzSkppdWVYaHJqMjZIMHF0SGNjVEVfTGp2aHBYOTFDbnpQa3FseEdTVEZsS1lfLWNCUENzeG5rWjRmNzV2UnI4MGg1NU9nb3JWenhTSW13bFpacFlqY0lVVDdoS19BTGdLUnN3UWpZeXE3aEtwdENxRkUtY2F3RzlGN0t1blhHbjBDQmc?oc=5",
-"o": "KTTC",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-03T14:23:05+00:00",
-"seen": "2026-12-04T04:08:11+00:00",
-"status": "unverified headline"
-},
-{
-"id": "fef46171065b",
-"t": "Hazelwood City Council delays data center moratorium, advances permit requests - FOX 2",
-"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcmRKd0hDMTAwVEExSlI2T1BZUWxGLWdaczdWS2g1Y1Myd1NpN3VzOU5zRE44OEdDX2NuRkJiT09ZSEdrdE4tcmRiaUwxUlVpM01fdzIxVHVJTjNKbGR3MnRhcjlsQTFaeXBpd3ZMdHJhdG5Scmc4M3RoeG1hQlc5Z2NFWVdRV0hMRnpvRGdfWERqTUxHMDhBNXRrR2VvUlJxY3VNU1UxMlo2c1NYSFhfa3Rn0gG3AUFVX3lxTE5CYTlDNFRhZVdfNVVwVExHVU5qLWs2SXVTaWxXTl8wbC1IRlZxRGdmOHZyX1JRNWQzMzdIZWdkSVNkLUxTVENKS01oWmNJS3V3Rl9rSXNiMWpRRUFNcm5DMVBXZ2l4TlFZUTkzaFJWMkpxeEh4WE0tUGxKR25xa0hYVXRFTWJxa2J4cndhbEFYcmJwTk1GUWNnME5kcGhQXzJiMERuSTdVbC1YWHJicV9RR2hzVEpKNA?oc=5",
-"o": "FOX 2",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-03T14:19:02+00:00",
-"seen": "2026-12-04T04:08:11+00:00",
-"status": "unverified headline"
-},
-{
-"id": "0b0849e3a013",
-"t": "\"That giant company is too big and too powerful ... we have antitrust laws\" -- Elizabeth Warren suggests Nvidia should be broken up - X",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yR2E0dnBzZUxELU5uRkJzYW05dTZNakZOUnlocHRxOXNZX1BGcEdlT3FkVlBaeTRJQ3Z4N3lPeEZxR2RYZUpfMHdKTUVHWWRZakdSbXdLdmxOSlhIcUxlUXA0TUJUclU?oc=5",
-"o": "X",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-03T14:11:43+00:00",
-"seen": "2026-12-04T04:08:11+00:00",
-"status": "unverified headline"
-},
-{
-"id": "574471ebdc9f",
-"t": "Could Hot Bricks Make Data Centers Cleaner?",
-"u": "https://insideclimatenews.org/news/03122026/inside-clean-energy-thermal-batteries-data-centers/",
-"o": "Inside Climate News",
-"lane": "news",
-"at": "2026-12-03T14:00:00+00:00",
-"seen": "2026-12-04T04:08:11+00:00",
-"status": "unverified headline"
-},
-{
-"id": "f4cf00728221",
-"t": "Data center tax breaks siphoned millions from WA budget, report says - The Seattle Times",
-"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ0ZpVWNMbXhjdndROURYM2EydHN2bmI3bDI4S2J1Mk5QbG9XTFlxMWVHRWhxQkplVDRzZWxZTmR3Mjl2WjRCbDZzVlRMaExTbWNYanRsYm5xZWFfNS1ZYTdRY3BTTXRLU2RVT1ZZMFoyXzFnOENIc1dISVMyemxNd2t0cVZZRm9RZDlpTzdTc1JlQjVpdkQzMkNpUUx1eTFnbUhYRmdMa3JlTTVYaEMzTkdZM3MxWmthUU1j?oc=5",
-"o": "The Seattle Times",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-12-03T14:00:00+00:00",
-"seen": "2026-12-04T04:08:11+00:00",
-"status": "unverified headline"
-},
-{
-"id": "51e40f28d7da",
-"t": "Exclusive | A Wave-Powered Data Center Will Soon Be Bobbing Around in the Pacific Ocean - WSJ",
-"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeDBOckE2a1FYc1VReTEtX1ZNN0NNVHA3WW9jck5QMVVVQXBRYjJkeE10SnFDRHhiZVBDa2IzS1NKSEoxdFlLNmx3TlhNT2FQYUFOYVZ1R3RMdFA1U3pLamhnc0lSQjM0SWIyOFJnVjNlTU81MmRMMkpmd3B5czFJRllwemQ2STI1a3RQam1BWVA3YWVqOE1qQlFQRy1VMmlGZktua05vRVFEMFpuUzhXN0F3?oc=5",
-"o": "WSJ",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-03T14:00:00+00:00",
-"seen": "2026-12-04T04:08:11+00:00",
-"status": "unverified headline"
-},
-{
-"id": "daa112dc8cab",
-"t": "Hershey agrees to buy protein-bar maker BUILT Brands for $2.8 billion - MLQ.ai",
-"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ0dkUVR4aDZBVnJKblo3cFFkNklLbTVLM0dST2tVLUl5b25jZGtieHRzTmE2UDlIdU1XTEl1eFBpdFR1Y1JKMzNta2RPSl9vaEtNZU00V3I2VHhfY1JxRWJhTlpVdUpNd2tObnBDREM4d3ZLZFpxUVF1akpqdUpWVnBuc0d5TjF3OVJTaGhKUjVlQQ?oc=5",
-"o": "MLQ.ai",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-12-03T13:56:16+00:00",
-"seen": "2026-12-04T04:08:11+00:00",
-"status": "unverified headline"
-},
-{
-"id": "ffea502c3a75",
-"t": "Polaris Settles Minnesota Privacy Act Violations - Wisevoter",
-"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU0lzbWpmdDlRM25iaGQxbVo2cEcyelIzYVhXWjFlcVFjUy1xRG91LUR4UkI0d0JPampsSHpaQ0pLQXRHMWp1RTl3bXlVVGx4a0VzbnlFOEo5Yjd3TUktU01JNnNsNXBGWmhiWEkxcGpHTXhUTTlwWE1FYVE1MktYcktwLVA5Ull3NzF5cFM4cEphNmJDa09jRQ?oc=5",
-"o": "Wisevoter",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-12-03T13:55:11+00:00",
-"seen": "2026-12-04T04:08:11+00:00",
-"status": "unverified headline"
-},
-{
-"id": "7bb09c02601e",
-"t": "Two AI Leases Worth $35 Billion Show How Far Bitcoin Miners Have Moved - TradingView",
-"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSTV4TWQ5QXNPUkttUWVHYnlUUm5yc3Y5TGg0OUcyQ0dGcjVYTnlWMVpHYzF3aHY1QTBtNVdjVkM3bnJuU2RERy1JMGVfUE1DSEI2bXI1el9kSVNReUlKLWdRODllOUlfcmFVbkE2WVlaRnZzZWctZHBlVzNiN0NxTkdaa2QtLWNwc2djNW5wLWZyYU5kNWlIZ0ZMdGJMMGM0TFYyeUJxWmJIYkZnUzl6VGpIOWdHeXZ0WG1iTERGbG5aTmtuVVBzcEpR?oc=5",
-"o": "TradingView",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-12-03T13:51:00+00:00",
-"seen": "2026-12-04T04:08:11+00:00",
-"status": "unverified headline"
-},
-{
-"id": "0bac4e302ff2",
-"t": "Tech Layoffs 2026: Job Cuts Across the Industry - TechnoSports Media Group",
-"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kazVHeHV0bjZybzR5QVdoOUF6NTFGbTVjMHBSdDhFdjFOd1JxckY1cUQ3V0hDSTBHSHdWTmFOazVOYzk3QktXVkFGcXFOeC1Hb3c0VHpza18?oc=5",
-"o": "TechnoSports Media Group",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-12-03T13:50:55+00:00",
 "seen": "2026-12-04T04:08:11+00:00",
 "status": "unverified headline"
 }
