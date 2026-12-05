@@ -1,8 +1,38 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-05T03:09:51+00:00",
+"updated": "2026-12-05T11:57:46+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "df8c1a7eda25",
+"t": "Nvidia’s board faces new threat from Congress",
+"u": "https://www.politico.com/news/2026/12/05/nvidias-board-faces-new-threat-from-congress-01194786",
+"o": "Politico",
+"lane": "news",
+"at": "2026-12-05T09:00:00+00:00",
+"seen": "2026-12-05T11:57:46+00:00",
+"status": "unverified headline"
+},
+{
+"id": "b225117fe4bb",
+"t": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now’s the time to decide | Gaby Hinsliff",
+"u": "https://www.theguardian.com/commentisfree/2026/dec/05/ai-slop-bbc-licence-fee-streamers-public-broadcaster",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-12-05T07:00:19+00:00",
+"seen": "2026-12-05T11:57:46+00:00",
+"status": "unverified headline"
+},
+{
+"id": "63a5f53530d6",
+"t": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+"u": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+"o": "NPR",
+"lane": "news",
+"at": "2026-12-05T03:49:54+00:00",
+"seen": "2026-12-05T11:57:46+00:00",
+"status": "unverified headline"
+},
 {
 "id": "9fd5adb580c5",
 "t": "Union allows variance for planned data center despite opposition - Tippecanoe Gazette",
@@ -1521,6 +1551,16 @@
 "status": "unverified headline"
 },
 {
+"id": "117f23a5bb04",
+"t": "Tech giants agree to 10 rules for AI development after meeting with the King",
+"u": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+"o": "BBC",
+"lane": "news",
+"at": "2026-12-04T18:26:00+00:00",
+"seen": "2026-12-05T11:57:46+00:00",
+"status": "unverified headline"
+},
+{
 "id": "b78ec33dc1fe",
 "t": "Anduril Wins Pentagon Contract for New Space Command Network - Benzinga",
 "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaFNmT3dQYWhOMVltNlZKNklzbEY5RUhGUXExTzlXVWFzVlladmVkZVNreGlBTGdPR2xKYUpjZkNELWZ0NGlWNEF2V19BbDJfNm1qSXNVOU93RGhaMkJqTmZ1V1ZRT0FScUFMMk9PbEFSbTVabzFXTXhyZEU0UWRtUnNqX1FRc0ZmLTVBTGliU3dLREdfOER5djlTZVFqWEtybWV5eEQtci1vRkducVAzdnI0OFVFeUZ6UXlCRDFWbkc1Zw?oc=5",
@@ -2138,50 +2178,6 @@
 "lane": "search",
 "at": "2026-12-04T15:35:00+00:00",
 "seen": "2026-12-05T03:09:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "7f33c2b11e46",
-"t": "China demonstrates armored humanoid for battlefield support - The Rundown AI",
-"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKQ1oxS3BCbnY3Vzg4MWViQnFFbHhzRnlEaVV5X1l4S2t4R3RuWDQ5cFpsNXdQZUstMEstUWg5azJBeUowQkpRY2VyUEdiUlFmV0V0WjlDcDhvWnVmQnFiVmxzQV9XX2wzdmMxWnMxbDRubUw3c09yM1lmSHpBTUk?oc=5",
-"o": "The Rundown AI",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-04T15:34:53+00:00",
-"seen": "2026-12-04T21:47:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "dd30cb1c2b03",
-"t": "Nevada Rethinks Data Center Tax Breaks as Power and Water Demands Climb - 102.7 Coyote Country",
-"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbGx0R0hOTHc0eVp3bFpyZUlFT3dIVEVwZ3MwbWJvRXllS2FqWFZXU3dEOHcxVG50eEZsa0w4aV84eHVkcnpYeDMzRHJlR2lWZnk5cUlyNm1KLUhKTVFjUk9ka0ZwVnpkZERiTVgwVFdaYjNpOXlTc1hIRjNoUTZjcHg4YmlncXZ2ck9hdDR3Y0JEeHNDSmRLeHp5SmxOQzhKenBoQU4yOHFsa0RYOUNYTQ?oc=5",
-"o": "102.7 Coyote Country",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-04T15:33:28+00:00",
-"seen": "2026-12-04T21:47:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "aafc332aa1f3",
-"t": "Four questions for Wyoming's data center boom, and the answers so far - Your Wyoming Link",
-"u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNT1U1dzVBTWw5RGxoRV93RmtENXZWazRzQ2lORGFJdlR3WjEtU0FUMllkSFlYeTRCWlBwYXlzbWxfMTJvSW9lemhhRGM4NWNsV2VGUVlnY1ZpRkU1dGhJVkFBN3hIRTVLWjdFOXVoUkIzeEZjQlZTV1hYVEtFR0g4cWp0R0o2WE1yeFBwMFZEUUh3NXN3QXlVME9rQzd3MG1aMEljMk55NjFDREdNa1cwY1BmcDJyTFFjcVBtekFRU3BZR3UtbDZFWkNqdF9SZDIyLWo4bW5JX2d2VHdSaHZZaFpLODlSR2RWbzh2MXk5MmNidmRjQjFyVzlaa00?oc=5",
-"o": "Your Wyoming Link",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-04T15:32:00+00:00",
-"seen": "2026-12-04T21:47:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "9611faa3e9f2",
-"t": "ACC Announces Punishment Decision for Clemson, Virginia and Virginia Tech - Sports Illustrated",
-"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTjNqS0tEdTVfaGNTcnJ3cWprb25sTk9JaFlnRHpuU18zTF9mcVhlcGFhX0x3VjNUMWVHYzNzeE5pc1dvNW96ZU5LdmtOMUpjY2puQV9XWFl6T2t5aGs5SnRHVEFYcWRPblplZDRSSUM3ZkdEM0ExWEFXY2pKSjl1X21ERU9rNDFVcGFGbnR2R3had2tCNnZrZHd3VXZDT0dfaXFvbWtGZGNNV3pCeFVHM0dxcw?oc=5",
-"o": "Sports Illustrated",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-12-04T15:30:00+00:00",
-"seen": "2026-12-04T21:47:23+00:00",
 "status": "unverified headline"
 }
 ]
