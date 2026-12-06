@@ -1,8 +1,38 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-06T01:47:20+00:00",
+"updated": "2026-12-06T09:31:09+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "a9f5bd27e684",
+"t": "FCC Proposes $5.47 Million Fine for Lifeline Program Fraud",
+"u": "https://www.fcc.gov/edoc/427711",
+"o": "FCC",
+"lane": "agency",
+"at": "2026-12-06T09:31:09+00:00",
+"seen": "2026-12-06T09:31:09+00:00",
+"status": "unverified headline"
+},
+{
+"id": "4ef7e406cfcd",
+"t": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Sy",
+"u": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change",
+"o": "Federal Register",
+"lane": "agency",
+"at": "2026-12-06T09:31:09+00:00",
+"seen": "2026-12-06T09:31:09+00:00",
+"status": "unverified headline"
+},
+{
+"id": "2bdd4de40c49",
+"t": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris",
+"u": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-12-06T06:00:48+00:00",
+"seen": "2026-12-06T09:31:09+00:00",
+"status": "unverified headline"
+},
 {
 "id": "f18cef434c6d",
 "t": "Northwest African American Museum Hosts Black Santa Event - Wisevoter",
@@ -1536,6 +1566,17 @@
 "status": "unverified headline"
 },
 {
+"id": "7eef1be74889",
+"t": "Trump backs Nvidia's Jensen Huang despite bipartisan grilling - Reuters",
+"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5",
+"o": "Reuters",
+"via": "Google News: reuters.com/technology",
+"lane": "search",
+"at": "2026-12-05T02:31:41+00:00",
+"seen": "2026-12-06T09:31:09+00:00",
+"status": "unverified headline"
+},
+{
 "id": "a9e6aac09870",
 "t": "Youngstown Residents Weigh Data Center Impacts at Jacobs Road Town Hall - NewsBreak: Local News & Alerts",
 "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVk1Ed1gwUW9jaTlLR3ozXzJZaEt2VE5fZ3N1ajRZTkxBYzFwbnFZZ01wWVlKN0t0N1hiWWtSYW5LZk4zSUxFOU9YdVNEa29lNEFybXdtQ1V6NnI1Zy1JQnpkelpSb281NnJnVWhHSVBQbUFuWndoU0xIR2ZMNXVndUs1LXBDNnB0MEtJRmNfaXhoSzg1OTRZZm1kdmMyN3JPRVhlbWkwd1BFLUNjN0xXcDZoWVRJbE1xekF0TFlvYWdua1ZpU0FPRG8ydmp1aUZyRmc?oc=5",
@@ -2145,50 +2186,6 @@
 "lane": "search",
 "at": "2026-12-04T22:44:36+00:00",
 "seen": "2026-12-05T03:09:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "a661a6363aa4",
-"t": "Proposed central Pa. data center will meet all township conditions, developer says - PennLive.com",
-"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVTd1U2h2YzVjc0s2YS1yUmlsU3ZPU0JEdjM5d2szalk1dktwLWxlbXJDc0NUTUxxNlJsMmdqekFNZXZfRWoyQXNHa2NIdURDYUprYTNrbWdxdEtRbm9PblNub2NYMUVHN1R1cVVWN3NsdDBMNS1nUkJNb3FUTFc4c1psZldndnhKNGxvb1VRTG1ETEc5ZDdQN3d2VUVRYXNvX01hRk03TnhsaDdrTnUyVXpDZFh0ck5GM3R5Y1hHYVTSAdQBQVVfeXFMT0REZE9heVhuSjNRUWllcUtlb0lScXBhQWJDanVTQ1U0YWRPYjFlSkYyeFlOZnZTY0VnNl9ueHZTeENMOUI4cVBnZkdEeE81UTUtQlZ0ZG1uSUxjMmZHRHlWTjlUaWZEQWhHa1JUQUg5SktqcHZIWFFTUWVDUTJFNWg3c28xYXRWd3N6S1VyMkJlM3VHS1pFblZtbG9VRHhGRml3R3NaN3djdnlwa2FrWlpnSUhSdjJlQU9ZREs4QWhrNGhsSl9UYkdlaXdmT3JtcUs5TC0?oc=5",
-"o": "PennLive.com",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-04T22:39:00+00:00",
-"seen": "2026-12-05T03:09:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "957ed81f1228",
-"t": "Dade County considers 90-day moratorium as data center proposal advances - WTVC",
-"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV3c3S2g4M0FrY19jS3k2cTNpblBBaDJNelR2T3VPZDc2Vy1SV19UZFJWdW5vVDZfM1YyaDhHVG8wVDg4aGpnZFFsTnhCUG9rT3lXcUxDSzAxRXZIYzY4RDRzWmlCX2tJWkNMbHlkSXliaFhIU2NrdUZ4MkpjMno1SEFLbWljREJEZVhQbVRyV3gzaVdZX0o1WEJSM0ZXczd1cWRHbUhtcmdVdFMxcEF1MHVKOHpIRThmZ0dsSEE1bGdEQXRfY015UUt3?oc=5",
-"o": "WTVC",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-04T22:38:21+00:00",
-"seen": "2026-12-05T03:09:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "3db9604ecdda",
-"t": "ERCOT Sees Surge in Power Demand by 2030s Amid Data Center Growth - EnergyNow.com",
-"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM191RzRRSjZTN2R1X2Z3cTkzTW50U1VOUXd3VmYtS0N6Z2lsWHhTUzl4ZjEwR0UyRmk3SUF0WDJlcEtYZm1oMGFxM0V3cmlXbzFqV2hadnJjcWxQUWVNTGM4OVB1VkRyMThoZzIzR2x0SzdoSFRLc25mRVlIQkN6VjNvY0VjWlFQQ2tubF9JcXk5b214MGhRc2NLUHY?oc=5",
-"o": "EnergyNow.com",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-12-04T22:35:16+00:00",
-"seen": "2026-12-06T01:47:20+00:00",
-"status": "unverified headline"
-},
-{
-"id": "e71a8c64573b",
-"t": "Is the Attorney General Undermining Arizona Decision Makers to Stop Development Projects? - Yahoo",
-"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeVduZ25KRG0wYmNJVDVZR09EZl9Wa3lrWXhZQzF6Nkpvalh5SlBFclozb0pRTExnbktnQ0tmZzNuRVJOazg5aUhmRTFURjhGeGxiTFRTWFNHZk5kc0l3RGpoV0p5ZWxNWC1nUWh6RWlWakNkLVM0SFRjakRXM1I5RXZJek84NGJxS0lZc2xMSndJSVFGQk9BYzlB?oc=5",
-"o": "Yahoo",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-12-04T22:34:28+00:00",
-"seen": "2026-12-06T01:47:20+00:00",
 "status": "unverified headline"
 }
 ]
