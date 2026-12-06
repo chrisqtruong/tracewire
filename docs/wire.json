@@ -1,8 +1,39 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-06T09:31:09+00:00",
+"updated": "2026-12-06T18:10:35+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "bcffd445c7b1",
+"t": "Blanche says US is investigating Nvidia 'because of who they are' - Reuters",
+"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbDlPNUh5eHpwQmVRSnBaSHIzUk5vVDRCNlZpQjZkUl9SRVpvSTlEaWl0UGdrWkxlQWRoZUxrRVNTbE91aXdGRzdMa3J6SzdHbDRWNnY4eTdRUlFUUi1TRzFYYmtRRVZWd1BSRllfSjNwcmlzZWJHZWFQWGlVWGVuUTdKYVN2ZGNWSkRlemJHY05aTDNVYmV0YkkyTWVSR2M3bmcyNnBsR1FpSHc?oc=5",
+"o": "Reuters",
+"via": "Google News: reuters.com/technology",
+"lane": "search",
+"at": "2026-12-06T14:48:32+00:00",
+"seen": "2026-12-06T18:10:35+00:00",
+"status": "unverified headline"
+},
+{
+"id": "0b18a152be58",
+"t": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
+"u": "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic",
+"o": "Axios",
+"lane": "news",
+"at": "2026-12-06T14:00:07+00:00",
+"seen": "2026-12-06T18:10:35+00:00",
+"status": "unverified headline"
+},
+{
+"id": "e9bbf077d115",
+"t": "UK business secretary rejects calls for new law to regulate AI",
+"u": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-12-06T10:28:41+00:00",
+"seen": "2026-12-06T18:10:35+00:00",
+"status": "unverified headline"
+},
 {
 "id": "a9f5bd27e684",
 "t": "FCC Proposes $5.47 Million Fine for Lifeline Program Fraud",
@@ -2152,39 +2183,6 @@
 "via": "Google News: contracts",
 "lane": "search",
 "at": "2026-12-04T22:53:44+00:00",
-"seen": "2026-12-05T03:09:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "134be73ebb24",
-"t": "Arizona County Staff Back SpaceX’s $50B Data Center With Conditions - TeslaNorth.com",
-"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV1k2Xy1WMDNoQW1yeGVWWjIwUENuTkdVT1A1TWtITzNfZlFhakY4NUNPZGpnLVdqOHcxNWNFSnpKbUhlRTdTNEZXLWpGMm9Xb2JUMTR5TWZoMGFFQ0JEbFJqb1NRZjZqVkFOdEVLbFhBWmJlY3FVQXhQeWdMU1F0a013R21DcTBTNWc?oc=5",
-"o": "TeslaNorth.com",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-04T22:51:59+00:00",
-"seen": "2026-12-06T01:47:20+00:00",
-"status": "unverified headline"
-},
-{
-"id": "928e42c32596",
-"t": "PJM’s most awkward capacity auction yet - Latitude Media",
-"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YSkN1Y0hSaFJyLU1YR0JQV2tKbnNHc3pXMmFQWmhYaWVxbklyVmJpNHRkbkIzcXEzNzRGWFU3TzJ2Y1B3N3JXY0VxWjQ4QnVSaUo2R24yWlhueEptdEFYakVQQzJxR1dYMmtMT2xwTUR0VmdWNzA5QnFxZXZhTlU?oc=5",
-"o": "Latitude Media",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-12-04T22:48:54+00:00",
-"seen": "2026-12-05T03:09:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "4b997b2fe498",
-"t": "Rep. Barragán Wants the EPA to Publish Annual Data on AI Data Center Pollution and Water Use - Broadband Breakfast",
-"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM182MXBMRFFZU1ljNWt4MDZFbVc1Nlo5a19palNvblBac0N4bTVRRE5rbFY1TExZaTh6a3pKOFltYkU2OElrUFB3cmsyUlJwbVdOQ09HeDdtLVBaMXR5bkhfX0Z6bC1HYWVCRXRUQzhNOGVIS29uM0djcmhYc1ZUcmhzMnI5T294dWRxcmRoU3l1eE1ZVWRNclhzN3hHTVBSZEdSNWJRX0NMZlhBVnIzSFJldV9lVWZlRWpjUEVTM3A?oc=5",
-"o": "Broadband Breakfast",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-04T22:44:36+00:00",
 "seen": "2026-12-05T03:09:51+00:00",
 "status": "unverified headline"
 }
