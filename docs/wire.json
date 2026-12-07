@@ -1,8 +1,28 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-07T00:15:40+00:00",
+"updated": "2026-12-07T08:34:31+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "b94ab2131fb4",
+"t": "Musk says SpaceX shares could reach Trump Accounts within a week",
+"u": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-07T02:20:00+00:00",
+"seen": "2026-12-07T08:34:31+00:00",
+"status": "unverified headline"
+},
+{
+"id": "86c09723bdea",
+"t": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+"u": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+"o": "The Verge",
+"lane": "news",
+"at": "2026-12-07T01:05:21+00:00",
+"seen": "2026-12-07T08:34:31+00:00",
+"status": "unverified headline"
+},
 {
 "id": "2a38e38936a2",
 "t": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
@@ -42,6 +62,16 @@
 "lane": "news",
 "at": "2026-12-06T14:00:07+00:00",
 "seen": "2026-12-06T18:10:35+00:00",
+"status": "unverified headline"
+},
+{
+"id": "65791ad1f480",
+"t": "Bedfordshire datacentre plan faces legal challenge over carbon emissions",
+"u": "https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-12-06T13:00:55+00:00",
+"seen": "2026-12-07T08:34:31+00:00",
 "status": "unverified headline"
 },
 {
@@ -2149,39 +2179,6 @@
 "lane": "search",
 "at": "2026-12-04T23:13:32+00:00",
 "seen": "2026-12-05T03:09:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "d5a10df7c336",
-"t": "Data center moratorium proposal announced for Huron - KELOLAND.com",
-"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWmVNWnpPdExYWVFMaVJsZDNUX3JPbGpGV2dOUHVSdFIwaFd4UnpUTXhoekU0Z1BUTm9YeVdUNU10VjFMaTN5S2lQZjBGYkh0ekVlenFkM3J2cnFUcXVCdXpmaFc1N0ZhblF1eTNRcF9JVE52NXduNldOajdyQWluLTBXemZUaUk5MjVpdUJ2NGV0eUpSSnI1TNIBngFBVV95cUxPLWoyNlpRZjV1QmtTbWV4WWlxeE5kNXdqdDYzWm9tMF9DRGNfYm9iSFJVWG0wLXdrSVVhTTl6LVlzZWRtVVZ3SEUwSVg4dTlWYTl5TENrS1hUZi1lM2NuUEhsejFZcWlrYkNyRGJwSFdhWHVsVEVxY0Jad05jbXU4R1o4STdLR192Nlkyd0VlMDJaQnRLUEVRZlljeUhzQQ?oc=5",
-"o": "KELOLAND.com",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-04T23:12:12+00:00",
-"seen": "2026-12-05T03:09:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "7a9f35dfb973",
-"t": "Virginia Data Center Boom Pushes Dominion Deeper Into Costly Power Market - EnergyNow.com",
-"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRFEzUXZtUGhodmdqUjlEa0xOUjFQcktiVFB6RVlVU0J3U0czZzExRG5Ial9YMU5MbTJIdEVVS0RkX1B5UzA4UzFuWHNJU0loSl9TUHB6NDR0SFkzemc3dFUxaVlsSnZEbDl4bEdVdGNmY1MtZ3dfb3FDQXZ1ZmlDWF8wY2NYalRmVjRIZDBZeUJtc1V4NW5VWUJZMXd5dlZMcTlrMGNjMA?oc=5",
-"o": "EnergyNow.com",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-12-04T23:00:04+00:00",
-"seen": "2026-12-05T03:09:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "c079e07fedaa",
-"t": "Democrats File Bills on Data Centers, Social Media - Wisevoter",
-"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYUJpamVub0NmUzZmamo2S0RZX1RWLWdWNm93ZHN0OXUtclBtaTBsSlEzV0NvQUNZSFlDQzhrU2dySlA4ZnQ0blNYSjlLb1dFYlBvdS1fZWpmWlM1VlFydzJtMlVKV3ZlRFROOXJaYU5tYVVzSENaY28zdTIwc0Z2WEtZeFNzLW0zN2xISk9QLUJCQ0Y1TVZxX1ZxX016RVpzYmc?oc=5",
-"o": "Wisevoter",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-04T23:00:00+00:00",
-"seen": "2026-12-06T01:47:20+00:00",
 "status": "unverified headline"
 }
 ]
