@@ -1,8 +1,81 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-07T22:06:29+00:00",
+"updated": "2026-12-08T07:39:17+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "a9f5bd27e684",
+"t": "FCC Proposes $5.47 Million Fine for Lifeline Program Fraud",
+"u": "https://www.fcc.gov/edoc/427711",
+"o": "FCC",
+"lane": "agency",
+"at": "2026-12-08T07:39:17+00:00",
+"seen": "2026-12-08T07:39:17+00:00",
+"status": "unverified headline"
+},
+{
+"id": "3869e30eec5c",
+"t": "India markets regulator partners with WhatsApp on investment scam alerts - Reuters",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRzBXQ1VheEZjT1JWY21pRUV0a3hlR09hMWZTZUpxckVKSkJjYm91WmFQS2haTWJ0RjF3aUw1RjJlcTRWa3lLZjl1d0FLcS1RdjZlajR1d0ZLVVQ3ZHdtelBfbFpFblotRDVyRnl5SFZQelowd3NWUGRxV1ZYOGdKVHNEQUlRN1lWM0RwbHZLbWdNSk1rV1ZrRWpnWHJ0TTFzLXBJR2dwQmw?oc=5",
+"o": "Reuters",
+"via": "Google News: reuters.com/technology",
+"lane": "search",
+"at": "2026-12-08T06:46:48+00:00",
+"seen": "2026-12-08T07:39:17+00:00",
+"status": "unverified headline"
+},
+{
+"id": "7e498653eb9e",
+"t": "Nvidia’s top lawyer appeared to contradict Jensen Huang in congressional interview - The Washington Post",
+"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObEZYb2ZobzUwRDUtb2pwSGhuOGNocXNJUWVkZVBSZF9tNFhWajZaUzNfUXJsbUJ2amgzWlFBaXRQd1ZXcEpORVpvQkpYZ2FWbEJZWnE1d1hMeDBBRi1wbEwzNHJkcEpZNXZRaVF2Z0FBYWZsb3JGeHBEYnZvcUZsZm55M21pTDY5cjBGM3RkR3VBNnNVRzl6VDVEdUNUYTlIbWNhbE5wcUQ0LTUzcWs0QnBlMG9fWEQtMFFZUG5UWi0xX1E0ZlFaOQ?oc=5",
+"o": "The Washington Post",
+"via": "Google News: washingtonpost.com/technology",
+"lane": "search",
+"at": "2026-12-08T03:38:00+00:00",
+"seen": "2026-12-08T07:39:17+00:00",
+"status": "unverified headline"
+},
+{
+"id": "eaafbc5de73e",
+"t": "EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition",
+"u": "https://www.eff.org/deeplinks/2026/12/eff-supreme-court-apple-cant-evade-court-orders-meant-protect-competition",
+"o": "EFF",
+"lane": "news",
+"at": "2026-12-08T02:58:45+00:00",
+"seen": "2026-12-08T07:39:17+00:00",
+"status": "unverified headline"
+},
+{
+"id": "7a4b7f6128dc",
+"t": "Vance says US told Nvidia's Jensen Huang he is not under investigation - Reuters",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcS03ZXV6eEgwdXNUQ0ZvUWdmM3Eza0RJTlhsWTM0cVZPdV9zdnZmNW9lOWF6TjZCN21OVXB1aGVzVk9WZUhDZzdwQ0RIaTdkTGFSUWdHd0J5V1lPeXRfX1MzcTZxRnF5WnZRdVV1Q1o0eGd1MHhnc2hkWGNpcFlUMmVtel9IbU9VMlRrbUZsem5Kc1ZBdnRHOE1LMWQwaENQMlA0YzI5eC1oanl3OUNBSA?oc=5",
+"o": "Reuters",
+"via": "Google News: reuters.com/technology",
+"lane": "search",
+"at": "2026-12-08T00:44:32+00:00",
+"seen": "2026-12-08T07:39:17+00:00",
+"status": "unverified headline"
+},
+{
+"id": "55391ef11d77",
+"t": "Existentially Threatened by a Data Center, This Colorful Fish Moves One Step Closer to Federal Protection",
+"u": "https://insideclimatenews.org/news/07122026/birmingham-darter-closer-to-endangered-species-status/",
+"o": "Inside Climate News",
+"lane": "news",
+"at": "2026-12-08T00:30:22+00:00",
+"seen": "2026-12-08T07:39:17+00:00",
+"status": "unverified headline"
+},
+{
+"id": "cbf04e30c1d2",
+"t": "Seven key questions about the UK's social media ban for under-16s",
+"u": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+"o": "BBC",
+"lane": "news",
+"at": "2026-12-07T22:30:14+00:00",
+"seen": "2026-12-08T07:39:17+00:00",
+"status": "unverified headline"
+},
 {
 "id": "55e9ee335006",
 "t": "How many states will enforce data center bans in 2027? - Blockspace Media",
@@ -2114,82 +2187,6 @@
 "o": "DatacenterDynamics",
 "lane": "news",
 "at": "2026-12-07T15:50:33+00:00",
-"seen": "2026-12-07T22:06:29+00:00",
-"status": "unverified headline"
-},
-{
-"id": "dde32f4c696f",
-"t": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-"u": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-"o": "TechCrunch",
-"lane": "news",
-"at": "2026-12-07T15:47:33+00:00",
-"seen": "2026-12-07T22:06:29+00:00",
-"status": "unverified headline"
-},
-{
-"id": "f3ef14aa532b",
-"t": "JC Griffin takes step toward 50-story tower, data center development in Bronzeville - The Real Deal",
-"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcUxMRnFlN2hEMVpFQjdoNmhKN1dRV1dEcUxsa2NwajA3RXduM3Uyc2ZXNDhKcDRsY0g5SDNSZDJveExkTXU1d3NGWHEtUmN6RnNuOTV2TDF1WmV4T2h4aUFvUGkyQi14ajB5eUhFQ1ZOZ2ZROW5VekdHSzlCWndaS0lfR2lSX2xfd3pOVzZOTE9iNjE2TXBqcEhMckxNanBWclg2Tg?oc=5",
-"o": "The Real Deal",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-07T15:45:00+00:00",
-"seen": "2026-12-07T22:06:29+00:00",
-"status": "unverified headline"
-},
-{
-"id": "fde5f53e5dbd",
-"t": "2026 Game Industry Report: Salaries, Job Security & AI Adoption - 80 Level",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcU9vRUlsR0Yta3pMeXNPZHNwZzNMMkpLNnR4Q1ZuOElnd1FCN2kxdVB3cUV1ME11YnN1YnVqalQweDNTY1RiQkxvTjZzeWxoN01kWTVLMGstcmNnV0NuWFlzOF81NWQycFJwWjlJQVpHMDVBcklya2kwWkRXUms3anE4UmxpUUZ2R1N2Z0pnNVpscjRs?oc=5",
-"o": "80 Level",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-12-07T15:43:17+00:00",
-"seen": "2026-12-07T22:06:29+00:00",
-"status": "unverified headline"
-},
-{
-"id": "6a6139cfd74b",
-"t": "African Ministers Urge Faster Digital Infrastructure Projects - Wisevoter",
-"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObkNSNERpQmpydFdJbGpWNzh2TWwyUGJwemJLNHUwWWhUTzhZNTV3N2p4ZjNsTVdlSW10Zld2dXhydGxCei1WZWJOcjY2UkdKN21kbWN6cXhyU0JrMWI5Slc2TENZeF9pQUh3bk9CallvR3VIbU04VE5ZS3dsQjZ4UGJtc0YxT0R1bTFzd0VjdzhfOGxGN3c?oc=5",
-"o": "Wisevoter",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-12-07T15:43:00+00:00",
-"seen": "2026-12-07T22:06:29+00:00",
-"status": "unverified headline"
-},
-{
-"id": "2b8c47394866",
-"t": "180+ Groups to Congress: Reject Egregious Data Center Loophole Amendment to BAAJA - Food & Water Watch",
-"u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcTJ3aHFMTkl4c3ZieEFRaV8wSS1XTzhfX3JxMkFicDF1dmFTUndDbURkSDc0VXFHWEFHWjhkTndtQzZaQXU1elJZWnAzV0paT1RnMHZ2TXZZWGYxemY1dlg3MmNiTUw5SHRIQUdBVllZVktYT1pZVFNWa3hwVFZGRjA4eU11X28xSURGTDlBS0F0REpEX3ZjdnlDaGZycGxjMzZlSE16TVlCMXQxNVpzY0pBcFRFSlNJMGxMSEw3bTR3ZDdXYUNkXzRmbw?oc=5",
-"o": "Food & Water Watch",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-07T15:42:37+00:00",
-"seen": "2026-12-07T22:06:29+00:00",
-"status": "unverified headline"
-},
-{
-"id": "858581612440",
-"t": "Advanced AI Models Raise New Security and Oversight Concerns - Legis1",
-"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHN3RGdUkzNXlyZXFkaXZBQXV5bG44Q3hnbVhPV3hQODd4a0NQQjF3Z1A0MlExZkJITWk1dU10cGszQnhVMDVlTER6cTRBXzRySXhycnVSWGRCYVo4M1pzTm1BTV9tWWVGZkU5WUJ3ekg5cWNEejFV?oc=5",
-"o": "Legis1",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-12-07T15:42:31+00:00",
-"seen": "2026-12-07T22:06:29+00:00",
-"status": "unverified headline"
-},
-{
-"id": "abe9dd20c524",
-"t": "Lowndes County commissioners to vote Dec. 8 on data center ordinance - WALB.com",
-"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTlA2MVBEbFJrWmY0QXVNWnNhYXl4eFBqOE1SQUdqRnJEVDJtSXdOS3JpY1d1eUctc3BOZ2xzcl9nX3lMNEpDSVdjV0VER0pmLW1lbVUwTDBRS1FYWVd4ckFPSC16SzRNN1JCUkxHamhnSXFNN1hnYk1pUTBiV3pwWE50OGYzVkhRTV8wS0xvSS0tX3owUmJCekVR0gGuAUFVX3lxTE5nYlJ6T1F4QVhLMS1NVHdJbDcxTF81cXRCX1p1ejN2LWlmNmVqMERoOF9ucUtFeDQ1RjZpdzZZV2pCcFFNS1N1NUNLdms0SFZoVkNFR2VCSGF1QkItVko4eUhyOTVYTUtFdUhDS1pRb3NKcUpNdHZwdEhiZ0ZIR3JobzhRRXN4Ukk1NVRnN0I1NUYxNzcydklnWTdNZGxEazY3aW5jQXhHSEFIc28xQQ?oc=5",
-"o": "WALB.com",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-07T15:41:00+00:00",
 "seen": "2026-12-07T22:06:29+00:00",
 "status": "unverified headline"
 }
