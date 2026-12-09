@@ -1,8 +1,230 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-09T04:21:54+00:00",
+"updated": "2026-12-09T18:10:36+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "ff7bd0f0a1bc",
+"t": "What Stakeholders are Saying about the 6G NOW Initiative",
+"u": "https://www.fcc.gov/edoc/428068",
+"o": "FCC",
+"lane": "agency",
+"at": "2026-12-09T18:10:36+00:00",
+"seen": "2026-12-09T18:10:36+00:00",
+"status": "unverified headline"
+},
+{
+"id": "2cef3bf55aaa",
+"t": "Commissioner Trusty Launches the FCC's 6G NOW Innovation Series",
+"u": "https://www.fcc.gov/edoc/428064",
+"o": "FCC",
+"lane": "agency",
+"at": "2026-12-09T18:10:36+00:00",
+"seen": "2026-12-09T18:10:36+00:00",
+"status": "unverified headline"
+},
+{
+"id": "71c2e8e58f8f",
+"t": "New setback for Google as Belgium data center permit rejected",
+"u": "https://www.courthousenews.com/new-setback-for-google-as-belgium-data-center-permit-rejected/",
+"o": "Courthouse News Service",
+"lane": "news",
+"at": "2026-12-09T18:07:54+00:00",
+"seen": "2026-12-09T18:10:36+00:00",
+"status": "unverified headline"
+},
+{
+"id": "64b7957f506d",
+"t": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
+"u": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-09T17:40:51+00:00",
+"seen": "2026-12-09T18:10:36+00:00",
+"status": "unverified headline"
+},
+{
+"id": "179fa880fb8c",
+"t": "Justices let internet privacy suit move forward under Blockbuster-era law",
+"u": "https://www.courthousenews.com/justices-let-internet-privacy-suit-move-forward-under-blockbuster-era-law/",
+"o": "Courthouse News Service",
+"lane": "news",
+"at": "2026-12-09T17:15:02+00:00",
+"seen": "2026-12-09T18:10:36+00:00",
+"status": "unverified headline"
+},
+{
+"id": "0975ec5b4708",
+"t": "Megaspeed denies it directed man to smuggle Nvidia chips to China - The Washington Post",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbnZ5M1k4TzZYYUo5bndobUxoelFEWXF6YnBrS0RNQU9BcFVDeVhxVHRYSGpTZUhXc0loSm0xamRPUUNBQ3FWam9kRmcyOXNhTUFmWGx5SUVLdEFYRk1OY2tNS2NXZDRRMXlOckFJelRfNXZIYjF0aHBORFNoYlJoZ21hUTMtbFdqSjZ5a2NCOWl1TjVIeGVXVmhQOFhtVnZvNlBVQ2lJeklDdkFlZVdST0ppOA?oc=5",
+"o": "The Washington Post",
+"via": "Google News: washingtonpost.com/technology",
+"lane": "search",
+"at": "2026-12-09T17:09:55+00:00",
+"seen": "2026-12-09T18:10:36+00:00",
+"status": "unverified headline"
+},
+{
+"id": "83d4180f7165",
+"t": "Data Center Coalition adds community conditions for membership",
+"u": "https://www.datacenterdynamics.com/en/news/data-center-coalition-adds-community-conditions-for-membership/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-09T17:00:40+00:00",
+"seen": "2026-12-09T18:10:36+00:00",
+"status": "unverified headline"
+},
+{
+"id": "a8cee5870c0f",
+"t": "Most Americans call Trump’s push to reinstate Nvidia CEO inappropriate - The Washington Post",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaFdoR2R4Rms0eVNaVFhlbU1sSnBDQmxHN2QxMmN1eVRTTlQyb2czdlJZMzA5MHBINUdiR1VybEZBeFliY0FuX29IYXJKQzRZX3ZxZnJzR1FtMVAxV0hNSjFCdUZLbldlUUpKX1B4bTNUbVpGdl95Wk56M1U5aWk4REltU2RiZ3NsX1BJbTA4WU9IbmpheFBtZzIwRW5NSnFwcmMtb0t2RW8zdjR5NFhRMTJVQVkyNDlS?oc=5",
+"o": "The Washington Post",
+"via": "Google News: washingtonpost.com/technology",
+"lane": "search",
+"at": "2026-12-09T16:47:39+00:00",
+"seen": "2026-12-09T18:10:36+00:00",
+"status": "unverified headline"
+},
+{
+"id": "42cb771a01bc",
+"t": "Bulk Infrastructure selected as data center provider for Norwegian Tax Administration",
+"u": "https://www.datacenterdynamics.com/en/news/bulk-infrastructure-selected-as-data-center-provider-for-norwegian-tax-administration/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-09T16:43:18+00:00",
+"seen": "2026-12-09T18:10:36+00:00",
+"status": "unverified headline"
+},
+{
+"id": "839ab3447bb1",
+"t": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+"u": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+"o": "TechCrunch",
+"lane": "news",
+"at": "2026-12-09T16:30:00+00:00",
+"seen": "2026-12-09T18:10:36+00:00",
+"status": "unverified headline"
+},
+{
+"id": "ecae3ebb7222",
+"t": "Meta loses EU fight over mining personal data for targeted ads",
+"u": "https://www.courthousenews.com/meta-loses-eu-fight-over-mining-personal-data-for-targeted-ads/",
+"o": "Courthouse News Service",
+"lane": "news",
+"at": "2026-12-09T15:51:28+00:00",
+"seen": "2026-12-09T18:10:36+00:00",
+"status": "unverified headline"
+},
+{
+"id": "6a41da00341f",
+"t": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+"u": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-09T14:35:28+00:00",
+"seen": "2026-12-09T18:10:36+00:00",
+"status": "unverified headline"
+},
+{
+"id": "c3184c86bff8",
+"t": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
+"u": "https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-12-09T14:32:40+00:00",
+"seen": "2026-12-09T18:10:36+00:00",
+"status": "unverified headline"
+},
+{
+"id": "1db8ea321cad",
+"t": "One year into Australia’s ‘world-leading’ social media ban, what has changed? It depends who you ask",
+"u": "https://www.theguardian.com/australia-news/2026/dec/10/one-year-into-australias-world-leading-social-media-ban-what-has-changed-it-depends-who-you-ask",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-12-09T14:00:42+00:00",
+"seen": "2026-12-09T18:10:36+00:00",
+"status": "unverified headline"
+},
+{
+"id": "9fe289e1310f",
+"t": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
+"u": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-09T13:25:39+00:00",
+"seen": "2026-12-09T18:10:36+00:00",
+"status": "unverified headline"
+},
+{
+"id": "c47bd8b024c9",
+"t": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+"u": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+"o": "Wired",
+"lane": "news",
+"at": "2026-12-09T13:00:00+00:00",
+"seen": "2026-12-09T18:10:36+00:00",
+"status": "unverified headline"
+},
+{
+"id": "9bd4b0fe98de",
+"t": "How Elon Musk and Starlink Hired Lobbyists to Pressure South Africa to Change Its Black Economic Empowerment Laws",
+"u": "https://www.404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws/",
+"o": "404 Media",
+"lane": "news",
+"at": "2026-12-09T12:00:00+00:00",
+"seen": "2026-12-09T18:10:36+00:00",
+"status": "unverified headline"
+},
+{
+"id": "ca84d92f295b",
+"t": "AOC's Senate bid leaves Big Tech in limbo",
+"u": "https://www.politico.com/news/2026/12/09/aocs-senate-bid-leaves-big-tech-in-limbo-01200940",
+"o": "Politico",
+"lane": "news",
+"at": "2026-12-09T11:56:00+00:00",
+"seen": "2026-12-09T18:10:36+00:00",
+"status": "unverified headline"
+},
+{
+"id": "6de4709edc95",
+"t": "New York governor says she made ‘over 500’ reforms with the help of AI",
+"u": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+"o": "The Verge",
+"lane": "news",
+"at": "2026-12-09T11:21:14+00:00",
+"seen": "2026-12-09T18:10:36+00:00",
+"status": "unverified headline"
+},
+{
+"id": "cdfadfa9bcde",
+"t": "TikTok first company to be fined under Australia's social media ban",
+"u": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+"o": "BBC",
+"lane": "news",
+"at": "2026-12-09T11:01:36+00:00",
+"seen": "2026-12-09T18:10:36+00:00",
+"status": "unverified headline"
+},
+{
+"id": "3aeb8ce9a352",
+"t": "Exclusive: The Trump administration is recruiting AI engineers to defend federal systems",
+"u": "https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers",
+"o": "Axios",
+"lane": "news",
+"at": "2026-12-09T10:00:06+00:00",
+"seen": "2026-12-09T18:10:36+00:00",
+"status": "unverified headline"
+},
+{
+"id": "53922b003b30",
+"t": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
+"u": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-12-09T06:00:05+00:00",
+"seen": "2026-12-09T18:10:36+00:00",
+"status": "unverified headline"
+},
 {
 "id": "027d71338530",
 "t": "Commissioner Trusty Announces Staff Changes",
@@ -1051,6 +1273,16 @@
 "status": "unverified headline"
 },
 {
+"id": "b9dbf73b5056",
+"t": "Anthropic bans using Claude chatbot to crack encryption systems",
+"u": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-12-08T22:37:46+00:00",
+"seen": "2026-12-09T18:10:36+00:00",
+"status": "unverified headline"
+},
+{
 "id": "a7159d1c4edf",
 "t": "Huron City Commission Agrees To 62-day Moratorium For Data Center Permits - Aberdeen Insider",
 "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc1UyTDA5alFxdjNKb2tDYUxlRGlMLURkSlJGMDJidWRBYXVsZVBHM2plaTdLaHhLMFNLTXMyMkhfRWdocEpCR1V0LVROTFlFc2VnZlZFN2RnNVdFSnNjUDA4dUNDaXlxdDRzNTYzRi1zTWlJdVRNejV3NDVqb1lsWlVwenBYMWNmY2cxa25QdGtjYlFSSlRHVjFkQ2c5eE9Eb3NFaQ?oc=5",
@@ -1693,6 +1925,17 @@
 "status": "unverified headline"
 },
 {
+"id": "3869e30eec5c",
+"t": "India markets regulator partners with WhatsApp on investment scam alerts - Reuters",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRzBXQ1VheEZjT1JWY21pRUV0a3hlR09hMWZTZUpxckVKSkJjYm91WmFQS2haTWJ0RjF3aUw1RjJlcTRWa3lLZjl1d0FLcS1RdjZlajR1d0ZLVVQ3ZHdtelBfbFpFblotRDVyRnl5SFZQelowd3NWUGRxV1ZYOGdKVHNEQUlRN1lWM0RwbHZLbWdNSk1rV1ZrRWpnWHJ0TTFzLXBJR2dwQmw?oc=5",
+"o": "Reuters",
+"via": "Google News: reuters.com/technology",
+"lane": "search",
+"at": "2026-12-08T19:27:09+00:00",
+"seen": "2026-12-09T18:10:36+00:00",
+"status": "unverified headline"
+},
+{
 "id": "28bacd4f14c7",
 "t": "Kentucky Power outlines projected customer savings, data center power plans in PSC presentation - Mountain Top Media",
 "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM2dTc0NCTVlOTXBUeUZXbFV4ZnZ0bzlqd0xYSmd3X2M0dG9jMzdvbFBta0l5ZEhMeVBETEZKSnFmdmFRRHpfZjhEM1YyTFhuTDJ1SG44eENZLTNsaklMQmwxR3U3ZzFVZDBmYWJER0txeDlDeTVPQmpZQW16aVZwN09ndEsxOHRFMnlaTWprSVNDaFZubEh6SGdiMHNTMmFxaFZDZmpGMUNQdkFCZ1VjNXh5MkhMSE50cEs1eS1XVHBKMm8?oc=5",
@@ -1919,265 +2162,6 @@
 "o": "Courthouse News Service",
 "lane": "news",
 "at": "2026-12-08T18:55:00+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "ea163a90c407",
-"t": "Pullman to Reset Pine Street Bridge on Dec. 9 - Wisevoter",
-"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWHluSVRNQkJPTXJQbVl1ZDhzeHlaYk9EUjlwYXQxYnExWTN4dHVobktlZEEtXzdBRE03NkFIR3BUSlNsNzU1QWhBcnAwSU5KdHNEeDlxblVaODBKQm43dkhBNDBKWUQyVGhBS3pJS1FzVEtnTnl1elNGZ2dzcHB1Y3R4bzVTQlA3TnVhUHdn?oc=5",
-"o": "Wisevoter",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-12-08T18:49:00+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "21e46bc44c89",
-"t": "A data center trade group set new standards for companies",
-"u": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
-"o": "The Verge",
-"lane": "news",
-"at": "2026-12-08T18:46:52+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "0785a43ffa3f",
-"t": "Tech giant’s AI move after mass layoffs - News.com.au",
-"u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQemk1bXRWaERUVDVvWWJuRjU4QlRWYnViUl9YR0VMTm5nVVVwMlU4b2p2MkhNRXJtQURoNHJWRFpUYzBITmZiZTRJOXhpZDU5X0ZheGNZQUd0SDRxbkE4TzE4S3BMN3Rzd2poOHJfNGxoNHlTU2Y5SlNHSmZQc3l0S3JxZWlBWkE1QUZzLWlKcTdXbHBuanlnc0RVZ21qeUhpVWdLcnBOUXlhdGVkZ2JydFp3VFdtbEcwajVFalBRVlNXaDh3NVczaC1Nb2VoVUNrb2Y4dl9DYUU0R2Nuc0HSAeMBQVVfeXFMTTM2dXpoSDBFVllpRGlUdEp5eXJzTWhWYjIycnN4TFJJVVd2dDl6ajNIME55RzJXSFBSWlN5YlRTTDhJc2hSN1NRUG5ib3R0cnJnSXJ0dFgtbVZ1Tl95TGttZVFkWFpZSlN1dXBKSTZhVW4zeWxRSjcwcG1JVWFFRnAxWWJXTEQyMVRaNWNCWVliOWliTGwxTy11YjhUQzJhYUFLSWNjQ2c5dFJhRXRnbUtSU3RYRzdtRF9JYWNwQk12U0NDamxMc2NJdU9sMHBlLXNhRHlUVl9WX3FxU01CMHBqOUE?oc=5",
-"o": "News.com.au",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-12-08T18:31:07+00:00",
-"seen": "2026-12-09T04:21:54+00:00",
-"status": "unverified headline"
-},
-{
-"id": "3d3d3ad6384a",
-"t": "Judge rules no data center moratorium exists in Salix - Sioux City Journal",
-"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQblVZdnNoS0RiM1Z2NnE5MEZBeVNyUi1qWEo3aGNYWGtXYlJHVk9lTUdhN1Jnb05qczJmc1l0ZUhsUDdLNi1laWdIVFdYeTZOSnRKVzQyTnpZX3kwU2NJdGpFdjBfT250b0xSbThscTVCaGZOQ3IwNjFxbnB4cmJxNXlGbmZBUWtxdmF2b3VOdUFaanJ5dlJEYktncTlKV0lYN3dQOA?oc=5",
-"o": "Sioux City Journal",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-08T18:30:00+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "455bfabaf8b2",
-"t": "Sutton, Massachusetts weighs data center pause after controversial Kraft Group proposal - CBS News",
-"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWFE0aWdYcjBBOW0wa3JuR1V5c0VHQy1pY1dVMWxsR3FPTWdzc2l6SndpNHNfMFJkZ3dleUk1anV1M3E1OVJZUTQyakRoM1hIOE81dHZsMlVUWk1qTjlKamJyeHRueXlUaGhHbk9acmFhYW1xSFk0VXdDVnhqc3RVbmpOLUtDLW9tc2RTN0JB?oc=5",
-"o": "CBS News",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-08T18:20:55+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "d4a4cbc0b15f",
-"t": "Canada Deepens Antitrust Probe Into GFL’s $4.5 Billion Secure Waste Deal - PYMNTS.com",
-"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDFGVFpuWnlRRTR3ZXY0akdqRGV0djllamJraFhsUmhFaHRlZC1mZWNGTU9JdmVzNXNGQzZaN2JPUnJGU1NjUVgtS04zaDNIM0tGb3VaQThJUER1Z09XZmlIYWx1X1ZfUmFlRDZFcUxpSlRMb2pHRlZsTzJuZHFGSjhjejQyNFJNSzJkY0xnSDUzM0JRTXB4eWk0RlpkQTI1R21jMmc4Zw?oc=5",
-"o": "PYMNTS.com",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-08T18:20:37+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "9165f1f35629",
-"t": "Timetable set for data center-related lawsuit - Glasgow News 1",
-"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWEZENXZDc1o4OE5lZEZVZjlsNW1XVFZnNTlxUHhLSVk4WExxTEN5dEhreWVtc3MyVkVleWZVd1BLN2hveWN3cFVieW8zdWh5TlZOSEpsSmRYRjEyOEdld2ZJYzhhUlZwaGgwbzliSXpIbjB0Vk1CRTA5QjkxcXZWc0dkRWJxekJFbkE?oc=5",
-"o": "Glasgow News 1",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-08T18:20:34+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "45ff9e905c85",
-"t": "Canva launches Cora, a new AI assistant, after layoffs and a growth forecast cut - Crypto Briefing",
-"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0U01oQ201SFdHVnZFUjEtN1Qxd0tmNXNWVHY3UElBUWlwUW9wbHpwTzJMLWdYeWJUN3ZkdWc5ZEpQeTIyeXJXWDdjenplUTQzakR5VEgyWS16ZW1rYkJuTjdleUtaM2VidzM2REtYbTd5X3MwRVBR?oc=5",
-"o": "Crypto Briefing",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-12-08T18:19:01+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "7353260904ff",
-"t": "St. Cloud City Council agrees to hearing on data center moratorium - Miami Herald",
-"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSEpadlFVVGpTampMVlBjc2FEVlBjV0FLMEs0ZHpVeFo5Zk9zODdGSUROS0VTN1Z3OVZIME5YbmtWQjNSWVNjOThCemdNT2o4MDZ2anZHY0RnZHI5eUljVzZuQzFPbGpmci1weUFORVFKT1ctVUtuOW5TY2c3cjl1emNn?oc=5",
-"o": "Miami Herald",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-08T18:19:00+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "3f8bb24620e4",
-"t": "Beyond Tech: The Hidden Story of America’s Layoffs! - GreatAndhra",
-"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaFQ0ejAtYnpqZFFiZzFyMm9xOUgySnBTNXFjaURUc05DM3ZTOTZzQV9qTjNycXM4QW93Rl8xcHNSdks1UFZjQUxvWEplRG1ENDhvNkNJRWpHNzI3ZUVtYWprZEpTNDAzVWFMWVFibTU0VEpGSjN4MXZwdFBXY21kbFJXa3VScXhyYnRpRW4tSlRSclFHLXFPN2kzV1NBVHlVY1Q5OHN3?oc=5",
-"o": "GreatAndhra",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-12-08T18:17:58+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "eea7c5e3e1ff",
-"t": "AI data center builders turn to MISO as grid connections tighten - RuntimeWire",
-"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaHV5YXdGa3JsczQwTm9VUFQxTGJaclQ4Ti01QVY5Yk96N2Yxc0djcWtpdmUyc3NOU3NBMWxPSlVadjJ6SjZoY2hWOWVEcDBjSzY2ZFF3Z20wd19tYUYxYTBVVlQ2Vktnb1hXSHRUay1Kc0kzTlptWjdQelZ2bng0WUlkX2YzaXRtMmNhSmJpWHNRRkN1QjlFZWRaRHY?oc=5",
-"o": "RuntimeWire",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-12-08T18:15:30+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "9855dd56207d",
-"t": "Divided Fayetteville council approves long-sought data center pause - The Fayetteville Observer",
-"u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ05zOXpvS1Fham55eFY3TWN0WDJvUGVMdl9udUpBZGdHQmFGNndWLWxuVzlBT2l0c2VkcmZSTlRhYTV5RkN6OVhuMkctWWlFYUZCUXNMNUEzRk5LRGcwN01GdllfTGo2WDRUVndlaWFwNExpTEIxaktMSkJNQVBXTVZKbmJmOWtVTk9uOHV0ZXNRcC1xVUg0ejRkN2hyZFM2cFJRbzlndVh0WlFyWGl2UXNMbzdMdDAxbVhmWEhxZ1A0bmRUYlE?oc=5",
-"o": "The Fayetteville Observer",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-08T18:07:00+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "dfa93a77bd12",
-"t": "Raleigh weighs new rules for data centers as moratorium expiration looms - WRAL",
-"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb0czWkItQVdYdldFLWdBWWVKbVNkMGh0QXk0OTBXMWMzNVdGeUJVcXBGaGlPRzhFYmg0ZDlld3VBWkNZcy1teFpnM1FrU3NjdkI4ellYWllvZHRPN0JiVnpET0J3NTRZNFZPaGVKWkFLMDdyVFlpOENGYV8wY0FrQmNrNDE1clk5QkFiSlZmdnowWGczQWc?oc=5",
-"o": "WRAL",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-08T18:06:58+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "ad28c6aeb050",
-"t": "Data Center Developers Shift Toward MISO Grid - Wisevoter",
-"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMEY4dmJpVzFWbDc0WEE1SWM2azRwOUoxbUdBUVk0UEplTjNvZTEycXF2THVuYzNlSmcxcTFSaXFRNWRUbWQ2TnF4YmFDSkxSS3NRYmw0bUxfejVPbnM5RVNIUmNsREVlMzY4WFR2dV9ZX3pjME5TbXBFLTc5QUhOTS14VjVTcnM?oc=5",
-"o": "Wisevoter",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-12-08T18:05:00+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "46185c6149e7",
-"t": "Damon data center still awaiting drainage plans as residents press for answers - The Facts",
-"u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaVRRZV80RnBoSGdzbkdtR21GR2hBbXQzTjZUQ0lHUkMxUlhZSzFGTm51YXFNMTlTcXlrWkJfOHhGdDhiTzRZRDlBM09HM29DTDFRaV9rQUV5QS1jbTRFNTV4ZTBmNjVLcmszUzJKMUZTLUhERkhtMTVCUWxlUUR6OVF6c3MycjhlTlRBT3I3anU3RTFjVEdDU1R0SlNqaXNqR1pjQVJOT0d0U0NRMzA2VkVQRVQ0WVI1VFphSldjZUtwLW1Pdnp2TWVIT1JuRG9RV1JWZWhMd1kwc3pBbVlvbXpIR1ZhZ3JsdFE?oc=5",
-"o": "The Facts",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-08T18:01:00+00:00",
-"seen": "2026-12-09T04:21:54+00:00",
-"status": "unverified headline"
-},
-{
-"id": "58019c7e2bac",
-"t": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-"u": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-"o": "TechCrunch",
-"lane": "news",
-"at": "2026-12-08T18:00:00+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "848b79bbde02",
-"t": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
-"u": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
-"o": "TechCrunch",
-"lane": "news",
-"at": "2026-12-08T18:00:00+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "456dfe148468",
-"t": "Verizon to buy Fidium for $6.5 billion. What it means for Sacramento-area customers - Sacramento Bee",
-"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0NnFoVjlLc2ZKSEhjVnBTUl9TYUlwR1RGaWhleEROZm85WGFTM1hxZDg1U2lHUXlSRlhxYTF5N1BXV3dSSW5KN1FfQlIxY3VHaWJDSFZ2SHJKU1ZHZFVlSlo2TDNRZ0tjakHSAWpBVV95cUxQZ0ZpbzlTM1BSWjVtam0yXzZOem9xVEt4akdkTjFXLTVDOHp4Q2lLa1JFLVJlNUFWU25MMEVBTkRyMjlkc1pIVWRkUXVJMldjajhqeHpFVm5QalAyRkVmSk9PLUZrR01xdlN3?oc=5",
-"o": "Sacramento Bee",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-12-08T17:58:38+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "4025b5395746",
-"t": "ICE's Social Media Surveillance Plan: What's Legal and What Isn't - FindLaw",
-"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZWtKWUc4U1Q1dWxrYzJCZ0RYQXVyODZDWUxDdEZkam5qdmhwbjdZa09VZnJRUmtmeXN3Z3JnRTVLenl6LU83ZjY1OTJkNndKcjBhclJPX0NDc3AyN1h3RXlCanhmSVFGa3RLSlZRSlJXbmgzajhIRFV2a0lFcHhQODNhaHVFRHN2VGxlTHdjODNCNE9FMGdubG5nZUt3YzRibW9sODJqb0tJTGo4TGJz?oc=5",
-"o": "FindLaw",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-08T17:56:59+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "9445f8f07464",
-"t": "World on borrowed time with AI safety, Microsoft warns",
-"u": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-"o": "BBC",
-"lane": "news",
-"at": "2026-12-08T17:47:05+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "81546dbd6b3e",
-"t": "Data Center Industry Standards: DCC's Six Pledges - NeoTeo",
-"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdGlMOW1YQmNKSW5Yam41OEN3NGlodTRjTzVjYzRiTUhJcDdfVzdWZXNYQ3dRVDFhWE0wNFc3R3FVeV9nWDdiTXpONExnNGMyaW8wdE94VFlJdHdrTG5Ga05HZFl0cmctcUVLcXFkUlc5ZXp3OHU0bDEwSEVuZ0Z5LTdEanZ1QkRidDhCYmRfbE5hM1hKNzNwWU5HNXplajVGeGgxRlJB?oc=5",
-"o": "NeoTeo",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-12-08T17:43:32+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "25479e24b7de",
-"t": "Kai Cenat signs Amazon deal that spans Twitch and Prime Video",
-"u": "https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal",
-"o": "The Verge",
-"lane": "news",
-"at": "2026-12-08T17:36:25+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "54bf4aae6516",
-"t": "US data center builders lured by Midwest land and speed to power - Reuters",
-"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ3hOM0s3N1l0dnNwRXQ2VkJhR1ZIYjNlWWpxdGFQNmh2eG5NZGV5eWh1a0VvVFNyNXBJbmxhSXl1T1pLX1otSVV3T1o4ZTFBX0dqa3J2WjNGX3lob2lzQV9kWjNNY2VuN2JZV1doN0cyZmJnSGlpM2dsakt3c285U3p3Z2Z6SC1Sd2VGakF2dy1jT2RaaG5RSnpRZGlROVlFdzNPdnJBZ2IzMWxVTE1fQ0gyNWNYbzQ?oc=5",
-"o": "Reuters",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-12-08T17:33:02+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "5dd4fc1898a2",
-"t": "Rapid City council rejects data center moratorium, advances reading on interim rules - KOTA Territory News",
-"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS2FuMDUzRFpSOFBjRVBQSGNsQUNJSXJzVnJQMWczUURiR2Q3aXd6Q3cyV1R2dFFESmV2WXZINDd4aHZWRFlLOXNpSGhLeGJ3OHhsMWM5MUFtVnZhek5XVmZtSDliQjEyQlkxQWFQdzJ0blFyYm9QaXhSdkVUX2VUMG4wY2tJbHAxeU1aWnd0WHNTa0ZaRVJ5djVoVVRzR0xDUEtGTlZvQWZ3TEtRRl9IOWg0dHNib2tRbWVDU293?oc=5",
-"o": "KOTA Territory News",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-08T17:29:00+00:00",
 "seen": "2026-12-08T19:47:52+00:00",
 "status": "unverified headline"
 }
