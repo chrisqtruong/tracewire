@@ -1,8 +1,210 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-09T18:10:36+00:00",
+"updated": "2026-12-10T07:38:16+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "c797fc7f4a93",
+"t": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+"u": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-10T07:18:01+00:00",
+"seen": "2026-12-10T07:38:16+00:00",
+"status": "unverified headline"
+},
+{
+"id": "108bef2313c2",
+"t": "Nvidia says it may owe large fines as it reviews chip shipments in Taiwan - The Washington Post",
+"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNlVoNy1hbVdZU2NELTRhTG4zeGFVSGdWeUdhWEtOVi1OdHRtZXlfSWV0S3VKN3puSVJjQ293MVBjRldoYzYwQVZVRkNzcUNlazkxdnh6RWtwcy1yQmJRbkcxTG56TV9LbEdwX3Z6OHEzZXVfREhnRTc5U0dST0h1b3hiX1JJX2NnV2NQMl9RZmZTN0NNb1BBblJRdWlabGhRdHhELTh3b0MyOVY1Y2VjVmxIZk84b2lNSXZzX3l3?oc=5",
+"o": "The Washington Post",
+"via": "Google News: washingtonpost.com/technology",
+"lane": "search",
+"at": "2026-12-10T06:13:13+00:00",
+"seen": "2026-12-10T07:38:16+00:00",
+"status": "unverified headline"
+},
+{
+"id": "2743c3e61f19",
+"t": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
+"u": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-10T05:47:09+00:00",
+"seen": "2026-12-10T07:38:16+00:00",
+"status": "unverified headline"
+},
+{
+"id": "7cd768f9859a",
+"t": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+"u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+"o": "BBC",
+"lane": "news",
+"at": "2026-12-10T03:59:52+00:00",
+"seen": "2026-12-10T07:38:16+00:00",
+"status": "unverified headline"
+},
+{
+"id": "cbc6a7c4c60f",
+"t": "AI attacks targeted at least 17 US states’ unemployment systems",
+"u": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-12-10T02:11:31+00:00",
+"seen": "2026-12-10T07:38:16+00:00",
+"status": "unverified headline"
+},
+{
+"id": "666bc02d0d03",
+"t": "Anthropic bans Claude from being used to crack encryption - The Washington Post",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdklnNUhnMzVDZTYzSnZlNnQ0QWE0cW5sSGRweUFKRFJGRHFrX29XQllMS0lOckdsdnFiYzViUnlYTjFnMnZaQkVETDJIVkU4bGxCZnVvbGVWS2JQNFFRbzJwakpUZTVhSTRKWWNpVVRDWXBZdlY3UXhUSWMyNzVyS08xbnJocy0wYm40a05rUjNxVnpRZFluTXpzN2w3Y2VOeF9xRzFzam9MZ1k3eVg0RnNWSVRULWJiUGdN?oc=5",
+"o": "The Washington Post",
+"via": "Google News: washingtonpost.com/technology",
+"lane": "search",
+"at": "2026-12-10T01:26:41+00:00",
+"seen": "2026-12-10T07:38:16+00:00",
+"status": "unverified headline"
+},
+{
+"id": "78b452a6125b",
+"t": "Solicitation of Nominations for Appointment to the Advisory Committee to the Director",
+"u": "https://www.federalregister.gov/documents/2026/12/10/2026-25059/solicitation-of-nominations-for-appointment-to-the-advisory-committee-to-the-director",
+"o": "Federal Register",
+"lane": "agency",
+"at": "2026-12-10T00:00:00+00:00",
+"seen": "2026-12-10T07:38:16+00:00",
+"status": "unverified headline"
+},
+{
+"id": "e35a23af2265",
+"t": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+"u": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-09T23:53:13+00:00",
+"seen": "2026-12-10T07:38:16+00:00",
+"status": "unverified headline"
+},
+{
+"id": "1b94d8b2449b",
+"t": "OpenAI’s Energy Use Follows a Surprising Pattern",
+"u": "https://heatmap.news/daily/openais-energy-use-follows-a-bizarre-pattern",
+"o": "Heatmap",
+"lane": "news",
+"at": "2026-12-09T23:38:19+00:00",
+"seen": "2026-12-10T07:38:16+00:00",
+"status": "unverified headline"
+},
+{
+"id": "1dd42bad266e",
+"t": "‘A gun to our head’: Dutch Minister warns Congress not to steamroll Europe on chip controls",
+"u": "https://www.politico.com/news/2026/12/09/a-gun-to-our-head-dutch-minister-warns-congress-not-to-steamroll-europe-on-chip-controls-01203209",
+"o": "Politico",
+"lane": "news",
+"at": "2026-12-09T23:32:21+00:00",
+"seen": "2026-12-10T07:38:16+00:00",
+"status": "unverified headline"
+},
+{
+"id": "386249681c5e",
+"t": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+"u": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+"o": "TechCrunch",
+"lane": "news",
+"at": "2026-12-09T22:19:32+00:00",
+"seen": "2026-12-10T07:38:16+00:00",
+"status": "unverified headline"
+},
+{
+"id": "632d89193a91",
+"t": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+"u": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+"o": "Ars Technica",
+"lane": "news",
+"at": "2026-12-09T21:15:28+00:00",
+"seen": "2026-12-10T07:38:16+00:00",
+"status": "unverified headline"
+},
+{
+"id": "3156e57c18bd",
+"t": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+"u": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+"o": "Wired",
+"lane": "news",
+"at": "2026-12-09T21:00:00+00:00",
+"seen": "2026-12-10T07:38:16+00:00",
+"status": "unverified headline"
+},
+{
+"id": "dfabe622bb0a",
+"t": "Just how shady is Trump’s Nvidia stock?",
+"u": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+"o": "The Verge",
+"lane": "news",
+"at": "2026-12-09T20:54:12+00:00",
+"seen": "2026-12-10T07:38:16+00:00",
+"status": "unverified headline"
+},
+{
+"id": "1eb0fd16f6a8",
+"t": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+"u": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+"o": "TechCrunch",
+"lane": "news",
+"at": "2026-12-09T20:53:13+00:00",
+"seen": "2026-12-10T07:38:16+00:00",
+"status": "unverified headline"
+},
+{
+"id": "63ba732fc166",
+"t": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
+"u": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
+"o": "Ars Technica",
+"lane": "news",
+"at": "2026-12-09T20:25:04+00:00",
+"seen": "2026-12-10T07:38:16+00:00",
+"status": "unverified headline"
+},
+{
+"id": "cb3cdd53f4b4",
+"t": "Hawley introduces AI data center moratorium bill",
+"u": "https://www.politico.com/live-updates/2026/12/09/congress/hawley-ai-data-center-moratorium-bill-01202146",
+"o": "Politico",
+"lane": "news",
+"at": "2026-12-09T20:01:31+00:00",
+"seen": "2026-12-10T07:38:16+00:00",
+"status": "unverified headline"
+},
+{
+"id": "04e613035d9a",
+"t": "Abuse of women and girls through tech is increasing, UK attorney general says",
+"u": "https://www.theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-12-09T19:30:06+00:00",
+"seen": "2026-12-10T07:38:16+00:00",
+"status": "unverified headline"
+},
+{
+"id": "d111cd9a995e",
+"t": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+"u": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+"o": "TechCrunch",
+"lane": "news",
+"at": "2026-12-09T19:11:23+00:00",
+"seen": "2026-12-10T07:38:16+00:00",
+"status": "unverified headline"
+},
+{
+"id": "710b9a5f164c",
+"t": "Hot Bricks Could Unlock Clean Data Center Power",
+"u": "https://www.datacenterknowledge.com/energy-power-supply/hot-bricks-could-unlock-clean-data-center-power",
+"o": "Data Center Knowledge",
+"lane": "news",
+"at": "2026-12-09T18:36:57+00:00",
+"seen": "2026-12-10T07:38:16+00:00",
+"status": "unverified headline"
+},
 {
 "id": "ff7bd0f0a1bc",
 "t": "What Stakeholders are Saying about the 6G NOW Initiative",
@@ -116,6 +318,16 @@
 "status": "unverified headline"
 },
 {
+"id": "8556109b8089",
+"t": "Companies Can’t Afford to Wait for Congress to Get it Right on AI Regulation",
+"u": "https://techpolicy.press/companies-cant-afford-to-wait-for-congress-to-get-it-right-on-ai-regulation",
+"o": "Tech Policy Press",
+"lane": "news",
+"at": "2026-12-09T14:52:19+00:00",
+"seen": "2026-12-10T07:38:16+00:00",
+"status": "unverified headline"
+},
+{
 "id": "6a41da00341f",
 "t": "Jamie Dimon, David Solomon to attend White House AI security meeting",
 "u": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
@@ -213,6 +425,16 @@
 "lane": "news",
 "at": "2026-12-09T10:00:06+00:00",
 "seen": "2026-12-09T18:10:36+00:00",
+"status": "unverified headline"
+},
+{
+"id": "c451b75eeccc",
+"t": "Data Center Referenda Expose Rift Between Local Voters and Federal Policy",
+"u": "https://techpolicy.press/data-center-referenda-expose-rift-between-local-voters-and-federal-policy",
+"o": "Tech Policy Press",
+"lane": "news",
+"at": "2026-12-09T09:22:17+00:00",
+"seen": "2026-12-10T07:38:16+00:00",
 "status": "unverified headline"
 },
 {
@@ -975,6 +1197,36 @@
 "lane": "news",
 "at": "2026-12-09T00:04:32+00:00",
 "seen": "2026-12-09T04:21:54+00:00",
+"status": "unverified headline"
+},
+{
+"id": "db352ec58b19",
+"t": "Prediction Markets; Public Interest Determinations",
+"u": "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations",
+"o": "Federal Register",
+"lane": "agency",
+"at": "2026-12-09T00:00:00+00:00",
+"seen": "2026-12-10T07:38:16+00:00",
+"status": "unverified headline"
+},
+{
+"id": "47b59a6330e3",
+"t": "Uniform Financial Institutions Rating System",
+"u": "https://www.federalregister.gov/documents/2026/12/09/2026-24969/uniform-financial-institutions-rating-system",
+"o": "Federal Register",
+"lane": "agency",
+"at": "2026-12-09T00:00:00+00:00",
+"seen": "2026-12-10T07:38:16+00:00",
+"status": "unverified headline"
+},
+{
+"id": "37b5cb627872",
+"t": "Phasedown of Hydrofluorocarbons: Excluding Road and Intermodal Container Transport Refrigeration Units From the Hydrofluorocarbon Leak Repair Requirements",
+"u": "https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration",
+"o": "Federal Register",
+"lane": "agency",
+"at": "2026-12-09T00:00:00+00:00",
+"seen": "2026-12-10T07:38:16+00:00",
 "status": "unverified headline"
 },
 {
@@ -1888,280 +2140,6 @@
 "via": "Google News: dc-incent",
 "lane": "search",
 "at": "2026-12-08T19:35:00+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "f22b2e4cf2ff",
-"t": "MIT Study Finds Data Center Pollution Detectable From Space - Mirage News",
-"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kLU84ZzlBR0dQNkpuSDMxSkRXMHJma09YbVJYUnM0SnNIempfaXZvUmxPY01BWEsyeWNaem02enBDUS1QeWdyNHE1elFPMVY5MExaVnltZGJYS21WSE1yMmo3VG9tWmtVSWNuR0FDUkgxalJreEpEQzlZWlVndw?oc=5",
-"o": "Mirage News",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-08T19:30:00+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "fb8325147b1a",
-"t": "Pending Louisiana Runoff Could Send GOP Data Center Crony To House - National Memo",
-"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83RlZJNHZDNHNhNTF0S2hTSEJYLTh1NjdyZEhORUV6dXBIUFh3a0duUDZjcVRaQzg3OWRrLTFoRnJsRGg0bG1lRkJzZEEwZGtTVTItMkJjQ3JUZw?oc=5",
-"o": "National Memo",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-08T19:30:00+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "14cabef94a91",
-"t": "MD Sen Washington Announces Intent to File 3-Year Ban on Data Centers - Food & Water Watch",
-"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZFZtelF5c243SWVoaXJDMVFOSVk1a3p1SG9UTHRuOXhFc1U4RFZab3A1ZTR0aUZrS1dGY0Y5ZFZQcVR3T1prajlrb2oyNWRtNVJkWV9iSS1GVzdZblV4SXNqSi13bWRCN3pTYmh6ejRTbDlVYU1lX0JlTzFtc1hTTmhSMDBKRGhZaEQxd1RMLXg5TDhJYU1KZk5PR1ZYdkFOelFVN0gzTzQ2MDFtVTc4d0txZDhLV0xzeWowbDln?oc=5",
-"o": "Food & Water Watch",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-08T19:28:50+00:00",
-"seen": "2026-12-09T04:21:54+00:00",
-"status": "unverified headline"
-},
-{
-"id": "3869e30eec5c",
-"t": "India markets regulator partners with WhatsApp on investment scam alerts - Reuters",
-"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRzBXQ1VheEZjT1JWY21pRUV0a3hlR09hMWZTZUpxckVKSkJjYm91WmFQS2haTWJ0RjF3aUw1RjJlcTRWa3lLZjl1d0FLcS1RdjZlajR1d0ZLVVQ3ZHdtelBfbFpFblotRDVyRnl5SFZQelowd3NWUGRxV1ZYOGdKVHNEQUlRN1lWM0RwbHZLbWdNSk1rV1ZrRWpnWHJ0TTFzLXBJR2dwQmw?oc=5",
-"o": "Reuters",
-"via": "Google News: reuters.com/technology",
-"lane": "search",
-"at": "2026-12-08T19:27:09+00:00",
-"seen": "2026-12-09T18:10:36+00:00",
-"status": "unverified headline"
-},
-{
-"id": "28bacd4f14c7",
-"t": "Kentucky Power outlines projected customer savings, data center power plans in PSC presentation - Mountain Top Media",
-"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM2dTc0NCTVlOTXBUeUZXbFV4ZnZ0bzlqd0xYSmd3X2M0dG9jMzdvbFBta0l5ZEhMeVBETEZKSnFmdmFRRHpfZjhEM1YyTFhuTDJ1SG44eENZLTNsaklMQmwxR3U3ZzFVZDBmYWJER0txeDlDeTVPQmpZQW16aVZwN09ndEsxOHRFMnlaTWprSVNDaFZubEh6SGdiMHNTMmFxaFZDZmpGMUNQdkFCZ1VjNXh5MkhMSE50cEs1eS1XVHBKMm8?oc=5",
-"o": "Mountain Top Media",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-12-08T19:26:50+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "c52e239bd1e1",
-"t": "Albuquerque data center pause stalls on tie vote - Albuquerque Journal",
-"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRzdTczVLZlRadEtydm9yVk1PblIwR0lpY3QtMnBMN1ZwREl3RUdvYmxCM211YXJsM3JaNDYwYjc3MkpESmZmNk01OE1CaUREbUNlMFVpQnhscmtCQmlfTjZsRHUxckxHbU5RY3oweHhxNFZjS1R4bHBCZlV4NlVFMGVCZTNEdmNjNUxwdHFWU3ZzNEhNOHlLM2RHNl9KclZ3SWdBRndpa3BvTTVCWmhKQkhSQUNYeWRwcGFjXw?oc=5",
-"o": "Albuquerque Journal",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-08T19:26:48+00:00",
-"seen": "2026-12-09T04:21:54+00:00",
-"status": "unverified headline"
-},
-{
-"id": "f7201c72ebe4",
-"t": "Albuquerque data center moratorium fails on tie vote - Albuquerque Journal",
-"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUnA4OVZzV0JSbWpsXzdSd1IwYUdpRkFmc3dtdWJyYXA2SWhpNV9ZR25uUjg0US1kQzNkQlJXcVFfN0w3dFFXZWZSaDhnSmtFVG1OMHB0Y1NqMXJfUC0yQjBQMWV5LUhvbFNNTGpfTTRJaG9EM0hjTWRUSnFiVW9zbzRwU1BjbFFRTmxCOFFJdi0xQ0ttbDU4WWpWZXBxVlZCY0h5RjlrVmp6aHJD?oc=5",
-"o": "Albuquerque Journal",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-08T19:26:48+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "fa46200d8285",
-"t": "Illinois Lawmakers Stall On Data Center Moratorium Opposed By Elk Grove Village Mayor - Journal & Topics",
-"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWnhSWS1tYXhVNElObzVqYWlXcDhuMzAtY0g2M3dfTkxEeE5QOE9DOE42V3N5amd0ajU5clRhMXlGNGZ1RURLdnJEVVB1dHJMQV9ZWDQ3NkE4V3NrT1FLRGp1T3RsY0Mzd2lxUEJDU3B5NzkwMlI1YW9vWXVRWktkanpMSWNZZzBCOENBcHFrZGQ3dDVsbElYS2RaNGtCcHRMY2RpZVNsV3JyS0pieVhIUWUwQ1pta1VpZ0ptT1NlRkl0Q0Zm?oc=5",
-"o": "Journal & Topics",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-08T19:22:38+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "e718048395ff",
-"t": "Ukrainian AI interceptor drone downs enemy drone head-on - Around Prague",
-"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeFVEZlFZa2p3dTVCSms2UVo5MjNzdnBLd0pINnMwYnM0c0c3ZFUwV0pTMXpSOVVFZmJ2S1RDVTdSRFBSNFJ1bC1fNW94aTBOc3diMzhqRkZWU3hNYXAyNHN3bDJSVE8wOWF0ODVOdVg1cERFdE1EZGVuQktOYWgtNDZKZXNjU2ZHbVMyNmZtNVJ5QXdOZlRoLVEwdE9MdW5LMERWN1c4THNCd0R4WXljWlRhUWNwQkE?oc=5",
-"o": "Around Prague",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-08T19:22:21+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "e3384864a148",
-"t": "Meta Abandons NDAs for AI Data Center Construction as Secretive Projects Face Growing Community Backlash - Gadget Review",
-"u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNXNHTnBVZjFmWU5NTzNfQ185TU1SQUs1bW9KZ2hSSXZuM25fbjVIdjY1a2xfZGdDNFBWem9ZUUtvZHRLRnFVNkxEWTlFWEF3YkJNUHRyRXVjSTlOVGk2dGdQeGtEdjQ0NmJMN3EyM3IxbERpT21IS2dDOHpfOUNpMVc3WlV3MzRGMkhUeWplWHNZRTRyWHVMY0dDWEtRVU1XQ1BSY0s1eTFvcXpNUUQ3NmRnT3VSQzhuR1NMNWc0Mm9LbmJmNldUdlVBZmN6QQ?oc=5",
-"o": "Gadget Review",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-12-08T19:18:43+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "c2ac701cf1d0",
-"t": "Data center moratorium extended in Dickson, Tennessee - WSMV",
-"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV3dORUFBT2VITjJLQms3OWpTSFhjYVdpUjVDTUVKUkhHdUFYMXRHMGlMR3V1clJyZHdUZ2JYMmF2MHBxeS1BNlFfNWFCRkdxN3N2M2lVcXNTUDNXVGRuU2V3VUV4QUY5TjhHdjhoVGRxSmpmZElLOVBfb2IzWGpJdXdSejBFNU9qc2c?oc=5",
-"o": "WSMV",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-08T19:17:00+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "81abd357904c",
-"t": "Sutton eyes moratorium on data centers after Kraft Group proposal for campus of 10 - MassLive",
-"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdlR6czFDN2gyU04wY00yMFhuVjRucFZxLUpWMlk3ckstUXR1MkUybGZvU0ZWSnZPTFRFX0JCX2hBVDRRNkNNamgxeVhDLVpkbzZMR3BZNno0RHI4al9YdTB4cl8tQldFQW1PQ0JZMlZjQ3hqeUJFMFVwUldxMUlhbHVSdXVXWlY4ajdOb2dkNlU3ZkN2RmtlMUJZVm92RDAtblJmcDVTLXo1S2JNekNvMkNMM01pUVVnVkZ6Y01HWmo3ZDZRWDNaOHM1NVQ?oc=5",
-"o": "MassLive",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-08T19:17:00+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "2ba608a8f2a1",
-"t": "New Data Center Report Draws Questions of Accuracy, Independence - The Daily Signal",
-"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OYzEwVThLdzYyQThUamgxc2w0d1NWdVo4VEd4SDVpNkVUTmJxeE9GQnBtVkE4U3UtbHdNUGg5SnNwTlhhTHczMUkxemc1Y3Q4aDZydHptY2R2aDV4eEhRVnc1MWRneVh4TUE?oc=5",
-"o": "The Daily Signal",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-08T19:16:41+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "a3d7857135cb",
-"t": "EU antitrust investigation concludes Microsoft and Amazon are \"gatekeepers\" - Data Center Dynamics",
-"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNWhWVnliLXhWODNHUnJvQmhxTHdaQ2U0Y1hfNWl0Vlg5YzB2SEZ1R1A5QUc1dVRDVTY5WThaOGdCMHJFS2ViU25pR3QzVzN3Y180Ujk2ckNZNm5iaExpczVmQTk5Ukt0QU5wR3RVNi1DVWN3VFBJQ24xLXRNbmozWVp4N1JNeUdFMTJGWVRvS2Ztd1V6dmFkaHk1TXRaSFMzY09qUUlLLUd4engycWxLcnRnRldESUhZ?oc=5",
-"o": "Data Center Dynamics",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-08T19:16:11+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "388b7e99c93d",
-"t": "Egg Harbor Township planning to extend data center moratorium - Press of Atlantic City",
-"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYVJvTG85Q2RfRG1FZ2JFSjZhOXV6UkJ3d0x1aXpzZFdSZjUwNlBQZjNYWkd0ZkV3clp6R2pvTHNSSTlEcHlrMG9peG04aGdpYS1ua2NycWRLcHYxYkhhLUd4ZHZtUVVKRzB5TGRLRVZUNnpOY05Lb21qTm5FdkZxOWtTdXRNMGlJV05leWItQk5GV0wybzhBSkwzUTZtWEF4T2oxbC1tQkUzeDZ0c2kwLW53?oc=5",
-"o": "Press of Atlantic City",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-08T19:15:00+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "512653fe84a7",
-"t": "Data Center Moratorium Proposed - Elk Grove Citizen |",
-"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQXzhWOE1RSDUyZG5HN3hKOWhPUURDUmg3RTZHVFBJeFFZaGFERkxpdllfdTVDcnJzRlFQLWhGdkFncUlfSHRKaDhUdktsQ0xGM3ExaVNRWkNWeEhhRWhWUnBhem1MdS01TkZHcFNnbUtDdFNrdURtWFV0VUxqZnN5cw?oc=5",
-"o": "Elk Grove Citizen |",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-08T19:13:35+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "50fcdf8578f8",
-"t": "Raleigh considers stricter data center rules - ABC11 News",
-"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVm1uNU0tOEloZ0JGZTlqM20yUXlCVTRRQm82dTR2YlNzWjlBaTFJeDNfNFF1aUR2TEtkRG1MRjVlLVY5bjUyT2JBbkNIOVEybHBLSEZTMUx5aWRRV2I3d3BYQnhNaFJPWHk1RERPTGJjNEVPczJ0MmNXZHpGeFZlYmROQdIBiAFBVV95cUxQMW55Y2RQc0J2SnRHbVpMTkw1dzhHRTBCU0F5eE9oUFhrd3BiN2ZvaEc5ODhXeDJ2QW9ieEQxZVJWMnEtWUwxdGlCVmdNT3ZBUVJ3THBCWTI0b2NqbUFCTXJYZjdrWko5ejRCaE9uQTk0MHktY3NIU2VQVkJUWjJYcW1vSlE4aUJf?oc=5",
-"o": "ABC11 News",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-08T19:13:04+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "fbed74acbe38",
-"t": "Everett Councilmember Judy Tuohy Won't Seek Reelection - Wisevoter",
-"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcHd6YnJBUTA4SERWaE41NTBFNW1Eck9VYU0xRVRNM2k1eEp2cUdCY3daMTJfQVIwOFFIazFnM0hWeU54bVFmbDBiaGIwaHlDWlU1bk1IVmFWTUotS24tOFV5Wk5aY3JZb3VsbFJ4RVNFQzBoQ3p2QVNHazhtbkp0Q1A0cW5ERTFxeXE5Z1VaTmc4STJOVkM0?oc=5",
-"o": "Wisevoter",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-12-08T19:13:00+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "ad2a5cfae6f3",
-"t": "Point Edward marina developer pursued data-centre funding as province moved to block housing - The Sarnia Journal",
-"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaERuand6emNleDl2Vm9Ua2YzU0Z2VmlsSzh4RWV3a2I2MkczdFRBZ0tQRmc4MENSQk1QV3pieHZQQmZTdXdObHZwZHJ0X3pRQmxJWWF3YVBfVEJxSmUxdFNBdWVVUzlIaVVINDhuZHAxbzliUjdkd1M5Wmk4V3lSN3FWaFZnYllFSzVFeVRBcjdwTUQ2NW85XzNhN3ZsVWE2c0RwZUY1b20zRWNjS0VFMzFFeTZCRTRuSEQ4V19PY1FoVGVuYWdkNw?oc=5",
-"o": "The Sarnia Journal",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-12-08T19:07:47+00:00",
-"seen": "2026-12-09T04:21:54+00:00",
-"status": "unverified headline"
-},
-{
-"id": "187c4eac85e9",
-"t": "‘We’re at their mercy’: Property owners speak out about proposed West Valley City data center - ABC4 Utah",
-"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMHgxY0ZFTUo3eDVkS1Izb1pTQnZrX0tINmdSb284Z05WNkxJc2ZoV3NJT2hkSGh2NmlCU3RoRzRvbWMwaWdzbHpQazlKbGh0cE10U29GcnVGeTVPMVhHbUZrenowWUd2bGx4V0FLb1RIYjlJNUxabFVBQ0ZQdWotdW9hR21RcHcyeVlWZ2lNaURndFHSAZMBQVVfeXFMTTB4MWNGRU1KN3g1ZEtSM29aU0J2a19LSDZnUm9vOGdOVjZMSXNmaFdzSU9oZEhodjZpQlN0aEc0b21jMGlnc2x6UGs5SmxodHBNdFNvRnJ1Rnk1TzFYR21Ga3p6MFlHdmxseFdBS29USGI5STVMWmxVQUNGUHVqLXVvYUdtUXB3MnlZVmdpTWlEZ3RR?oc=5",
-"o": "ABC4 Utah",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-08T19:06:47+00:00",
-"seen": "2026-12-09T04:21:54+00:00",
-"status": "unverified headline"
-},
-{
-"id": "73ce802a6914",
-"t": "Nexus Strategies Launches NS Advocates Lobbying Firm - Wisevoter",
-"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNUpzZGVsTmUzakNhak5oYlhHZXJlMV8wd2o4bUN1S2hVbm9Ha0Z1VEQySXNOOFZNMndkWVI5NmZZT25oelRTQU5WdGFqTlpheDNEczV4OTVINzIwam5xN0pscE02cW02X3pTYmMzRXg2dEVfWlphbU5jbi1YLVFGSURia0FISHFMU05sSzJCckRZUFRyMXI0?oc=5",
-"o": "Wisevoter",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-12-08T19:06:00+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "1203b97cbc9a",
-"t": "Southeast Washington Coalitions Sweep Top Three Prevention Spots - Wisevoter",
-"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNVFXbDBSS3d0dmxNRkNJdjhUNTlFaUtQU2tNVTZUUDdZWHd4N1ZTeVNxT2s0eF9JZURqUnU1c1BZdU5lNUQ4ZnhJcDZqaFdYNXFBdGpYeTdEbmhUT1p6cnFXeDd3OFlSQVV6NUIzbGRRWE9OVlUyYXFBSXZnbHRNZThFNEJYSmVqN0lUQ2RtRUM1V3BkV1RpVGxDaUVqM2Vl?oc=5",
-"o": "Wisevoter",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-12-08T19:04:00+00:00",
-"seen": "2026-12-08T19:47:52+00:00",
-"status": "unverified headline"
-},
-{
-"id": "07a5dbbd713c",
-"t": "IIT Delhi records over 1,270 placement offers for 2026-27 season - TechGig",
-"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmZlZzBxSkFJcDhqOTlYLTJtXzVYRVhxX3ViR0luRmlYV2R6U0NvN0FfQ2x5U0FfZVExeENLNlZ5anJPN3BMWTlhMkZTemgxMEh1VVpxWEpJdmlpb05ieUE3Um5pajFBZ3RrNG5kQ1gwVlk5SS00Y2JrRlN5akpWWHFoc3ZzZW9IbWhST3Eyekw2cTItVjhIN0ZtQTBmN29NbHNEbW9QdkhvYUFIV2pHM9IBtgFBVV95cUxNVnlqMzllaVplSk9RbVU5SlE5Nkk4akg5U1ctWmJTNXNiV2NEZkdzeDZCbUpwQUFOT19FMWM3Z0lGdERQQXFfeEV3ZElaUW9hX2s1OThNcFQzbzc0REYza2ZHdG54NlMzS0NRSEVwVDYwR0JCSXlhVzVMX3ZlTGxHSXY3ekFVckhhT2s2SFN2R1NhT1NuQnFkU1lzYTZKN25Mbkp0NmFlR3dTN0l5aGZCT05rY193dw?oc=5",
-"o": "TechGig",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-12-08T19:02:24+00:00",
-"seen": "2026-12-09T04:21:54+00:00",
-"status": "unverified headline"
-},
-{
-"id": "6f4c7db9233d",
-"t": "What BAAJA Means for Developers, Lenders, Local Governments - Armstrong Teasdale",
-"u": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPM0VXb1NqaHNjQU05YVZ6SU1Rc2trQUdEZ1owME9pbEFwUEFpb1FfNzBZMFQ4OE90N3l5Uk41aW9ZT1MtOU1YWmt5Zk1uTzI5c09jYmtoSjhLU0czMEJoZlhNV1ZzVzdVSTQ5NlZuelNOUS16TWhxYV9ydGItTlJUMGxkVmd0THVkczdlMnp0Wmt1ZkEwcmwwQzJhLUhISXVfWlZyWTZrNnR1NklEZXRlX2JjRlB0Q3Z1Wm9NelNreXRjcFRWbXdRamdXRm8tem8ta1EtSlFpVWJtRUpabVN3TjhtOXRwOFE0dnJPWXVKNVdRUkdPLXltbU80dVFTMTk1X0swalEwRzNaY21xT2NlX0g2d0Z1dw?oc=5",
-"o": "Armstrong Teasdale",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-12-08T19:00:54+00:00",
-"seen": "2026-12-09T04:21:54+00:00",
-"status": "unverified headline"
-},
-{
-"id": "7fde83769916",
-"t": "AI-based antitrust suit filed against nation’s largest health insurers",
-"u": "https://www.courthousenews.com/ai-based-antitrust-suit-filed-against-nations-largest-health-insurers/",
-"o": "Courthouse News Service",
-"lane": "news",
-"at": "2026-12-08T18:55:00+00:00",
 "seen": "2026-12-08T19:47:52+00:00",
 "status": "unverified headline"
 }
