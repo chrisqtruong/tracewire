@@ -1,8 +1,118 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-11T00:41:23+00:00",
+"updated": "2026-12-11T15:51:09+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "7fb75e28a80f",
+"t": "After the grid date, who reads the first fault?",
+"u": "https://www.datacenterdynamics.com/en/opinions/after-the-grid-date-who-reads-the-first-fault/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-11T15:29:30+00:00",
+"seen": "2026-12-11T15:51:09+00:00",
+"status": "unverified headline"
+},
+{
+"id": "dcdad7fd8886",
+"t": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+"u": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-11T15:29:07+00:00",
+"seen": "2026-12-11T15:51:09+00:00",
+"status": "unverified headline"
+},
+{
+"id": "987da1eb301c",
+"t": "Transcript: Permitting Reform’s Next Big Step Is an Unprecedented FERC-athon",
+"u": "https://heatmap.news/podcast/shift-key-165-gretchen-kershaw-ferc-baaja-transcript",
+"o": "Heatmap",
+"lane": "news",
+"at": "2026-12-11T15:05:38+00:00",
+"seen": "2026-12-11T15:51:09+00:00",
+"status": "unverified headline"
+},
+{
+"id": "05e33a811896",
+"t": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+"u": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-11T12:42:27+00:00",
+"seen": "2026-12-11T15:51:09+00:00",
+"status": "unverified headline"
+},
+{
+"id": "9cc874b699a5",
+"t": "I Squared-backed LCI reaches FID on 400MW Google-linked gas and CCS plant in Illinois",
+"u": "https://www.datacenterdynamics.com/en/news/i-squared-backed-lci-reaches-fid-on-400mw-google-linked-gas-and-ccs-plant-in-illinois/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-11T12:41:01+00:00",
+"seen": "2026-12-11T15:51:09+00:00",
+"status": "unverified headline"
+},
+{
+"id": "6f780222b9c4",
+"t": "Science & Tech Spotlight: AI Agent Harness",
+"u": "https://www.gao.gov/products/gao-27-109526",
+"o": "GAO",
+"lane": "agency",
+"at": "2026-12-11T12:32:38+00:00",
+"seen": "2026-12-11T15:51:09+00:00",
+"status": "unverified headline"
+},
+{
+"id": "c9d045da766f",
+"t": "We can’t let billionaire tech CEOs set the rules",
+"u": "https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-12-11T12:00:06+00:00",
+"seen": "2026-12-11T15:51:09+00:00",
+"status": "unverified headline"
+},
+{
+"id": "dea3b94a126c",
+"t": "State medical boards push for AI oversight",
+"u": "https://www.axios.com/2026/12/11/clinical-ai-state-guardrails-medical-boards",
+"o": "Axios",
+"lane": "news",
+"at": "2026-12-11T10:30:03+00:00",
+"seen": "2026-12-11T15:51:09+00:00",
+"status": "unverified headline"
+},
+{
+"id": "deb206b705ba",
+"t": "Australia's social media ban shows modest effects",
+"u": "https://www.npr.org/2026/12/11/nx-s1-6068028/australias-social-media-ban-shows-modest-effects",
+"o": "NPR",
+"lane": "news",
+"at": "2026-12-11T09:39:15+00:00",
+"seen": "2026-12-11T15:51:09+00:00",
+"status": "unverified headline"
+},
+{
+"id": "0fa035177b0a",
+"t": "Ireland has the most expensive household electricity in Europe. Experts blame datacentres",
+"u": "https://www.theguardian.com/world/2026/dec/11/ireland-expensive-household-electricity-europe-datacentres",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-12-11T07:00:50+00:00",
+"seen": "2026-12-11T15:51:09+00:00",
+"status": "unverified headline"
+},
+{
+"id": "c797fc7f4a93",
+"t": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+"u": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-11T02:39:55+00:00",
+"seen": "2026-12-11T15:51:09+00:00",
+"status": "unverified headline"
+},
 {
 "id": "dc389fb5d4df",
 "t": "Chairman Carr Welcomes Win in Media Ownership Case",
@@ -1780,6 +1890,16 @@
 "status": "unverified headline"
 },
 {
+"id": "e35a23af2265",
+"t": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+"u": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-10T15:54:28+00:00",
+"seen": "2026-12-11T15:51:09+00:00",
+"status": "unverified headline"
+},
+{
 "id": "db5525ddbc1a",
 "t": "Elk Grove Backs 6B Tax Incentive For $588M Stream Data Center Campus - Journal & Topics",
 "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQWVjYkxZMVRmeTFza0hKVndfSmpMRmVWb0c4QVpuMjhTeU9XbEEwbE9EUVVDaTA5NENPLTVEVlJiQWw3T2UxYUZsdm01UE9EMEhEZFNsRHoxdUhFRU8wa1JIbEswVFhzSHhYVG5lSjlPRnBBTUNkQXhKdHQwRXdBelVLNTlLSTBkUXdVNFcwWFhjeUhGeFZ2OVFqV1hqWm9NblRNQ25rU0pibGV1?oc=5",
@@ -2047,138 +2167,6 @@
 "via": "Google News: dc-utility",
 "lane": "search",
 "at": "2026-12-10T14:00:00+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "707f72939660",
-"t": "Bay Alarm to pay $1.7 million for illegal disposal of waste, client records - SiliconValley.com",
-"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa3pPV0c5dDBRYld2VU9oSFlFMkVMWFVlTC1nWmtXY2lxLUpaeEQtZDlxQzhhWkdiN192dkZfcDhTelp4bVU5RnNVa3BacEpvMmR6SEVzU2JTZVRjTkpwZFNjQ3M0dTg1WnRWZnlLLS13ZkZUR3lobnFDSzhmM2JqN2E3bkl6Vll5SDVVUDFJYVdaYXVlS29HYUlVcEVUWTlpRnB3MEZhTUg3aHhOMmVFaG93RDhWZ9IBuwFBVV95cUxNUkozaXlZOVp5V1FrUjFzMWIwVlNFT2RlZ2dLMFhrODBLdkZnUzRXeWE0dk83QUl5VmZNdElFS2pZQ0JoUlE0M2t4ZGNPLWg4UTM2d2FmUk5SamVYMWZJY01UbFg2cS1Ldm1na1B2UDhneGRUQmlCemphRFlYZzZJQkdCWTNlQmUzXy1Keml4eE9ianU0aTNwaHZZbnV6YjQtNTlaR05DaHpWWURTTWpyTnpaOXk2VE9HWXRv?oc=5",
-"o": "SiliconValley.com",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-12-10T13:58:28+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "1cfd402a06dd",
-"t": "Evgeny Kuznetsov's Contract With Sibir Novosibirsk Reportedly Terminated, Citing Family Reasons, Report Says - Wisevoter",
-"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUHhldWxSS2xiQTZFaWltRkcyQXMyN1FLeXBHeTJjV2xMWkdGbndMMGctSlFGMTdMeHkwdVpUNlo3ZmJkTnBUWGh6c3V1TlROcVlPYWdLNE15d3gtNVNscld4TUdEdHFrSjBJUTdSTFk1YS1vQ2dNRDJfM1cxTFpWVm1hVGwxMjZvZUVOZDNkRQ?oc=5",
-"o": "Wisevoter",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-10T13:52:00+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "4faaa6e9a66a",
-"t": "What data centers really do to the environment | The Vergecast｜The Verge - finance.biggo.com",
-"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VZVVUSGNDWUhDTGtJU0RlaFY4bnE2eVJHSUVkZHZpb2FJN3FhbWFsMzg2UVlPTmNSMXc5M251dXcxUm1UOUZzbXRDZTRSOVo0cXl4MEZ0VVNYemlMeGZ3?oc=5",
-"o": "finance.biggo.com",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-10T13:51:13+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "410007aca7d8",
-"t": "BWF World Tour Finals: Lakshya continues fine run with another win; Sindhu out of semis contention - ANI News",
-"u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYzBKTGtFUC00UDAySTVXeXNTSEpWSzZJNmtoc0pjbGVVWk9qMWdVZV95Q2p3bFJxSkN5em1CUFJWN0lhTFNoVHA4ZEdxb2tBcW1wTHlHeGpmRFl6cXVWN01veUJtRE9mVjhRekFkMlBIMGRNV29lTWY1dEJyeHJsM1VvOF8tdjJJME5oM0VQVjl4NFNJUWM3c21Ec25jOUdJVjNXcjE1OEVyb01PclRwcGw4MktYNEtCMF9feXNFNlhnMUlKS28tbjg4QkVZcVUzaGhqamJ1V1BETXdyblRvd01wOEdFUDVF?oc=5",
-"o": "ANI News",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-12-10T13:45:00+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "e64e12311ad4",
-"t": "Australia’s AI and copyright reforms: Can you believe what you read? - Wolters Kluwer",
-"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMEZwU2hreGdJWEdRZUxndVZYWlkxc1VGYkpubkphU0d1S3o0ZkZFdnYzX2UzUFFTdUFMWW5mRllZTUxvLXpGZkpIOHpJNVJ5cWdldldwaWwxZWxRajNLbm5qbThsZnBycVZNT3FsT2FDZlJ6Um1iVFo2b09iN0l0alp4dHlCclVOM3pSTHVWQW9JaUpseWxLNDJFTlZPVE11cWZ3Tk5NWVUzRVo1MW44REVVUFo1RkRNOUE?oc=5",
-"o": "Wolters Kluwer",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-12-10T13:43:53+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "01f303457879",
-"t": "SpaceX wins first zoning vote for $50 billion Arizona data center - Quartz",
-"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05Zl9zQzdFcy1weUlFSEd2WlQ2SVB0b0FHblVTX3FaYTA5ak9TS2Z4bndrZ1RGallONldhVm9XV0xheERtbzZ2dS0zUVBvXzZ6clBCSWoxRTJFSndNTmx6MHpwbmR2bjBZdlBlYlRPdFNTcGlQOXIweA?oc=5",
-"o": "Quartz",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-10T13:40:32+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "e672db32d91f",
-"t": "Apple Challenges EU’s $2 Billion Antitrust Fine Over Spotify Complaint - The Mac Observer",
-"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZi1kZENVZUhhRlJKSkxQQVM2cDJaaXc5SnR5aUw1eGd0RHdUT3FQbVVTc1hlTFhmUmtTVFQzcHk3OHNxa3FtdEFOdk0ydnRfSUdvTDQwS0xwNi1WdUFrcUxMZUFLTDk1UW9GbG01MVNkcHJmUndxLTA5MHlDWlowSW1DWWpnN2t0UDgyLVBJYzhXVFphamxxc2N1WklXbjc3Z0xYNg?oc=5",
-"o": "The Mac Observer",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-10T13:39:10+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "d13131779ca5",
-"t": "Aurora lawmakers near final vote on data center setbacks, noise rules other restrictions - Sentinel Colorado",
-"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQjAyMVYyeTdxWHlKMmotY081V0JXMVZKU09VRXVYdms5cVNvWmV0c3JzR1czZ2ItT0lyZTVuLUtVaE5SaWE2dk50Sk1ZUUtOT0JmVEdDVmNMYk90YmZnQUwxLTFNR1BJWGxWVU1qNDFmYU92RlJtV1BGbFJjT0l4cGJIN3MxNnhGYVVzUGlHQllxX3ZDSnBrdC04ci1nWi1UUHBJMWtRdVpTTzBZdTJpQWlQelE4NTllQ1NUTkR0NmM?oc=5",
-"o": "Sentinel Colorado",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-12-10T13:39:08+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "e8ba46d0d330",
-"t": "Pentagon Awards BAE Systems $1.68 Million to Begin Overhaul of USS John P. Murtha - Wisevoter",
-"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUzhTeVYxanRVS05tMkd3LVdrWUtsNkYzMHB2djV3dzgyRGdMZnhTQlJ5aEc5U0M1bGNkSEtTNE9SOFhjUGZUa29xLXFyRm1CbFV5M1IwT19QWUMwUnhkMUFlWUtrcEN1Z0wyR0tlWk1sb0l2UE1kMUFBQmhtWFhaMkFOWFNlYnFTU0t3WmZfczQza2ctRWlGbThPZzhFQUlUQy1Uc3ZR?oc=5",
-"o": "Wisevoter",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-10T13:37:00+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "203b0c7788f7",
-"t": "Arizona SpaceX AI data center: Zoning approved for $50B project - FOX 10 Phoenix",
-"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb0IyR3FkSjBzaHI4MXR5d3lhajZIU3hTVXFKUUMwMFYyVC1FTFJ0TXZERnU4bm9IQkhlb0swdE1SVFRYV0c5cnFqUWpOT1VYdkVHMWxBZW1XN3lJbVdHN2pNQndwYkVIRU0zQk1LR0JSX1JnWUY1TFNzdjZhV0llRUF1NThMUjlJdlByallvVDZseHhyX2fSAZsBQVVfeXFMTkhkMTdPY3hkYkNSV1VvTjlsMVBpOE9UdUNkZEkyZm9wV0Y1UVUzT3h2SGJqUGpGNGNfV0xCNDcwbTFDQnV6dEE1UHFyZ0dmUWxDQUpxSGh6THotcXZDRlRPV3Ayak9Hdnllc2xrd3ZDWlFHX0pBNTNXR1QwV2xYd2VicThoQWJsb2FNU3lYdVlwTUw2eklWR0paSzg?oc=5",
-"o": "FOX 10 Phoenix",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-10T13:35:04+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "b92d15fea89b",
-"t": "Williamson County Approves 10-Year Tax Break for Compal’s Planned 900-Job Electronics Plant in Taylor - The Texas Dispatch",
-"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORFJuNzI0MUMyRUw5QjJQM2ZLWnl3eGx2LUdCOHBwZjY1VXhqTkhXNGtyZWxqMlFYX0RMNGRPd1RaQnFDTVdjQUIydW45UE45ZTNneTlvUXVldDAwSHMtWlVKbDMwTTdOYXJVa21jcXlOSHFBMnByNGJ5Mm8zZlpBTXhab0ZzRG9KVTBBUA?oc=5",
-"o": "The Texas Dispatch",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-12-10T13:26:49+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "0a7fef4137e3",
-"t": "RGV Broadband Coalition, LRGVDC Aim to Turn AI Data Center Boom into Shared Prosperity - Rio Grande Guardian",
-"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcjVzdWl5bnh4TnFCX2doWjlWMXZIamdib1QzeXl6ZHVPRjNwME1GTzVvVGN4ZWMtTlhMejhCNkV4dFVPZDR0TUVsanlXRU9LUldJWGc5TWVrYmhsaWg2WkxQWG9EaEhLMjIwQzdURHpzSU4wNGQ4LXgzN0thSXJ3YVY4TzBwLWtMbFQ5d0k1RUZUN0Rhc1JhVE9Hblo3cld3QWhJbXNpaTN6MGlkazdXZW9WVm4tNXFDSW9kWmY0RmdlS2hpTGxHRw?oc=5",
-"o": "Rio Grande Guardian",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-10T13:25:00+00:00",
 "seen": "2026-12-11T00:41:23+00:00",
 "status": "unverified headline"
 }
