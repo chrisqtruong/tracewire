@@ -1,8 +1,159 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-11T15:51:09+00:00",
+"updated": "2026-12-12T07:56:37+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "e55af5d7507d",
+"t": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+"u": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-11T22:29:18+00:00",
+"seen": "2026-12-12T07:56:37+00:00",
+"status": "unverified headline"
+},
+{
+"id": "770cb38b9d08",
+"t": "US to require export licenses for quantum-related tech amid encryption fears - Reuters",
+"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNFp6WHRQUVpHU0Fxb3p5NmtnbWFIZzV4amUwZmVZWWxHa0g0dE51ZEhjT1gyamdwazNtT1Z1dmJTOWR1emxRa3FBczB2cU15bEFsaG43ZEltX2ZualU3Y2NZUTVjNmtmQlRyQ0ZVWmxYSTl0M2RUR01PMXpacXh6TDE0dDlUX2pQRkZLUzFJVEF4RWlfbHlqTlh1ME9FeTgyMUNXSm9BZFlQRGJzdWlrdG4tNFhQLTdSeXljWFYwbWE?oc=5",
+"o": "Reuters",
+"via": "Google News: reuters.com/technology",
+"lane": "search",
+"at": "2026-12-11T22:13:32+00:00",
+"seen": "2026-12-12T07:56:37+00:00",
+"status": "unverified headline"
+},
+{
+"id": "3e6302f57c08",
+"t": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+"u": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+"o": "TechCrunch",
+"lane": "news",
+"at": "2026-12-11T20:57:05+00:00",
+"seen": "2026-12-12T07:56:37+00:00",
+"status": "unverified headline"
+},
+{
+"id": "5a54df0b74d0",
+"t": "White House weighs new industry-backed AI safety group",
+"u": "https://www.politico.com/news/2026/12/11/white-house-weighs-ai-safety-01207240",
+"o": "Politico",
+"lane": "news",
+"at": "2026-12-11T20:47:14+00:00",
+"seen": "2026-12-12T07:56:37+00:00",
+"status": "unverified headline"
+},
+{
+"id": "d61d0fa452b8",
+"t": "Bipartisan AI safeguards jammed by Congress",
+"u": "https://www.axios.com/2026/12/11/bipartisan-ai-safeguards-jammed-by-congress",
+"o": "Axios",
+"lane": "news",
+"at": "2026-12-11T20:37:21+00:00",
+"seen": "2026-12-12T07:56:37+00:00",
+"status": "unverified headline"
+},
+{
+"id": "e820765d9c62",
+"t": "These Communities Fought Data Centers. They Might Get Them Anyway.",
+"u": "https://heatmap.news/plus/the-fight/spotlight/army-data-centers",
+"o": "Heatmap",
+"lane": "news",
+"at": "2026-12-11T18:57:13+00:00",
+"seen": "2026-12-12T07:56:37+00:00",
+"status": "unverified headline"
+},
+{
+"id": "ef327b24fcab",
+"t": "The Fish Standing in the Way of an Alabama Data Center",
+"u": "https://heatmap.news/plus/the-fight/hotspots/project-marvel-qts",
+"o": "Heatmap",
+"lane": "news",
+"at": "2026-12-11T18:13:44+00:00",
+"seen": "2026-12-12T07:56:37+00:00",
+"status": "unverified headline"
+},
+{
+"id": "e11b820973d2",
+"t": "What If Data Centers Were Smaller?",
+"u": "https://heatmap.news/plus/the-fight/qa/karl-andersen-lektra",
+"o": "Heatmap",
+"lane": "news",
+"at": "2026-12-11T18:12:55+00:00",
+"seen": "2026-12-12T07:56:37+00:00",
+"status": "unverified headline"
+},
+{
+"id": "7e66a0f036d3",
+"t": "Arizona County Approved Elon Musk’s $50 Billion Data Center After 9 Hour Meeting",
+"u": "https://www.404media.co/arizona-county-approved-elon-musks-50-billion-data-center-after-9-hour-meeting/",
+"o": "404 Media",
+"lane": "news",
+"at": "2026-12-11T17:58:09+00:00",
+"seen": "2026-12-12T07:56:37+00:00",
+"status": "unverified headline"
+},
+{
+"id": "a50ccfc2906a",
+"t": "Data Center Expansion Outpaces Monitoring, Survey Finds",
+"u": "https://www.datacenterknowledge.com/cooling/data-center-expansion-outpaces-monitoring-survey-finds",
+"o": "Data Center Knowledge",
+"lane": "news",
+"at": "2026-12-11T17:30:39+00:00",
+"seen": "2026-12-12T07:56:37+00:00",
+"status": "unverified headline"
+},
+{
+"id": "27edf9a96a69",
+"t": "Sea gets approval for 40MW data center in Singapore",
+"u": "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-11T17:23:37+00:00",
+"seen": "2026-12-12T07:56:37+00:00",
+"status": "unverified headline"
+},
+{
+"id": "1658d99e3141",
+"t": "Data center project in Reșița, Romania, canceled",
+"u": "https://www.datacenterdynamics.com/en/news/data-center-project-in-re%C8%99i%C8%9Ba-romania-canceled/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-11T16:44:38+00:00",
+"seen": "2026-12-12T07:56:37+00:00",
+"status": "unverified headline"
+},
+{
+"id": "1311b962f651",
+"t": "ERCOT projects Texas power demand could double by 2032, driven by data centers",
+"u": "https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-11T16:37:24+00:00",
+"seen": "2026-12-12T07:56:37+00:00",
+"status": "unverified headline"
+},
+{
+"id": "5263ad0c38bb",
+"t": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+"u": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+"o": "TechCrunch",
+"lane": "news",
+"at": "2026-12-11T16:10:27+00:00",
+"seen": "2026-12-12T07:56:37+00:00",
+"status": "unverified headline"
+},
+{
+"id": "0678083552b1",
+"t": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+"u": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-12-11T16:07:57+00:00",
+"seen": "2026-12-12T07:56:37+00:00",
+"status": "unverified headline"
+},
 {
 "id": "7fb75e28a80f",
 "t": "After the grid date, who reads the first fault?",
@@ -31,6 +182,16 @@
 "lane": "news",
 "at": "2026-12-11T15:05:38+00:00",
 "seen": "2026-12-11T15:51:09+00:00",
+"status": "unverified headline"
+},
+{
+"id": "a3477766d787",
+"t": "Most data centers planned in Texas ‘have no end-use customer under contract’",
+"u": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
+"o": "Utility Dive",
+"lane": "news",
+"at": "2026-12-11T14:07:04+00:00",
+"seen": "2026-12-12T07:56:37+00:00",
 "status": "unverified headline"
 },
 {
@@ -1994,179 +2155,6 @@
 "o": "The Guardian",
 "lane": "news",
 "at": "2026-12-10T15:14:45+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "b6030c6d70d9",
-"t": "Analysis: Lobbying, legislative improvisation shape fiscal package - Valor International",
-"u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVWtJVFRBNllLTlJ2OXhmeU13eWttV2dleFdxTkJYRGl1WHc0RExIdXhXODZCUkw1OHdpdUFaX3VLbThKZGI5OTJSRkUtY2M2Vnp5MlozaG91b3NEVjZrM3hIWVRLcGlDMTlPcmllZmpfMnhTZlZUWkQ3d05MS3RQT1RXR0ZBRXRmTGhRSElOVloza09vcVVvcUR6UEtTNUJfLVBSQzFmT3B3SEJ5SVBGMzlzcEEyZWpBRXZOWUJ3MGlVZGJEajBwT25KTkMwR0pOd3Jva0FIZWhLT2fSAdsBQVVfeXFMTlVrSVRUQTZZS05Sdjl4ZnlNd3lrbVdnZXhXcU5CWERpdVh3NERMSHV4Vzg2QlJMNTh3aXVBWl91S204SmRiOTkyUkZFLWNjNlZ6eTJaM2hvdW9zRFY2azN4SFlUS3BpQzE5T3JpZWZqXzJ4U2ZWVFpEN3dOTEt0UE9UV0dGQUV0ZkxoUUhJTlZaM2tPb3FVb3FEelBLUzVCXy1QUkMxZk9wd0hCeUlQRjM5c3BBMmVqQUV2TllCdzBpVWRiRGowcE9uSk5DMEdKTndyb2tBSGVoS09n?oc=5",
-"o": "Valor International",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-12-10T15:13:35+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "dc1eb93b6c98",
-"t": "Here's why Harry can't rejoin The Firm as a working member of his family - HELLO!",
-"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTWZxcnd4S3hVcFlwdXFfUlRFdWRWajVLSW45NkdudS1vX2R1Zmp6WE1hNWZFNWVWdDNlUjBEcnZVYWpidnlwaGFvSWZUWVFKb21hcndjWHNPVnJVZmdGbnozaXZ6Y2pCV3ZIZEVScHBqenNVbVZQcWx3cVQzTkdySkNiZ2dSNEdHbElmUzVBVWFzUWhWSEFQOFFneEZIZmdtTnBUeGMzVlJHYXRWYlRr?oc=5",
-"o": "HELLO!",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-12-10T15:07:45+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "77e51cc4a09c",
-"t": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-"u": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-"o": "TechCrunch",
-"lane": "news",
-"at": "2026-12-10T14:58:02+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "2dfd4f648525",
-"t": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
-"u": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
-"o": "SEC",
-"lane": "agency",
-"at": "2026-12-10T14:57:00+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "a45628e9d010",
-"t": "'Ask us anything': Developers of proposed data center in Jay to host open house - WMTW",
-"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU3dGSHRQNHZRdUN2aUNaY2VxUkRyd0N1ZUU3VkQyMm5SclBIYWdIaHBoTFFqVXZCWHlQQTlpbjBsZlR5YTN4ekRSZWpYV2llSkJzSndBNThHQmdZZkduSXBZY3V6NnVLaDc1aVJleE1fZjRJSUJUN0pvbmpiYmpmeFYyY2RXSVFaUzgwdnlkUWpvcThacEd4dS1XX2ljeWZsbEZOZnJHd3hNWEM4TDhMbHY1ZFY?oc=5",
-"o": "WMTW",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-10T14:53:00+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "48a286fe7364",
-"t": "Meta loses EU data fight; UK probes WhatsApp AI access - internationalfinance.com",
-"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNjZ0UmFnRE5QY2Q2WFgwczd0bE9sOE11dlpPMWwzcFVRcXVtaERkREN4cFlFdmhtdnZadkFWTGpuYXBuc0RRMy13OV9VdmU2b1VjLVZwWmJONzlseHR6OHVoVXpGWUdycmhFMThPM3VPcXlROWUya0tsMTVTcHlKNjJaaE1pSzR4RmE4N0lvZEUxWHVRQVk5RDhReVo?oc=5",
-"o": "internationalfinance.com",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-10T14:49:47+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "c566148ab6f1",
-"t": "Trump Orders Review of Pardon Industry He Helped Create - The New York Times",
-"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEZ2ViMHpVYzBuc2FZT296ejF4SFk4bjNZZGdITlNIZlFFTHBtd2xUUXJKOThjN0RZQWEwYXlwOXl4cHd5NG1tWkFweXVVSFhrOHpDXy1odkJ1b2pRalZDeDNRWmZzMk9CMDZidml5ZWhYX1E4Nm5HblQ1TXZkMVk?oc=5",
-"o": "The New York Times",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-12-10T14:31:00+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "ce79c7d893ff",
-"t": "Meta loses EU top court fight over antitrust data demands - The Next Web",
-"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41TndFaWRpTEJNbXZvREttSzVWXzY2VDNwZHp5NHZvZV9fNWFLR3UxRWdEXzNUQmVITkVMZGY4aUFYZ0JJN3lIYWlVdnpuTGVIOUd2UTBCZjNGZ1VPS3BsWEJMTUFESmVoN2gwTUNadnZCTUh0REFn?oc=5",
-"o": "The Next Web",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-10T14:28:42+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "d4cac0f58a23",
-"t": "Amazon Data Centers Draw Tax Break Scrutiny in 21 States - Yahoo Finance",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTUZXM21wSzVSZXBQUWlMNVR5M0pGb3ZpM0lQeXlXUVlEY2FFeVNscnlVZkdfUjk5LXA1cUhjNnhfYlM0OGgtTmY1dk54RC04ZWlGR1MwcmQ3UTBabDZQX3B4aHkybTNoMFVFYklsRW5VLVMwdEVyTXVKNUd3SGRkT3VIaXA0NzNYaENsVmloOF93aHlY?oc=5",
-"o": "Yahoo Finance",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-12-10T14:27:30+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "b797fe6a47d8",
-"t": "BYD Company stock: Judge signals possible US lobbying ban injunction - ad-hoc-news.de",
-"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRzU1anVleHZkbXdkcW9VdjJPZGZ6aEJEN3c2RWxDTHFsNkFSSVFISW94SVVuTWR0TTlDV2F6Z3lFdDA3MmIxT3FvenhFMERHaWpoVEhWRVQ2ZFpNcXZZTGRja1NjamRNM0VFTzZUQlpCbjB2dnVTSXB5VDRqLWhEamNUVjhLamp5UF9lVGY4SHBiT05mWm9WR01aN3NKY2JqM0FuM3BnbVhYSnZRWXRrTzIwTk4zZE1rUWdrZjE5MFFRcmxNQWNpNlp3?oc=5",
-"o": "ad-hoc-news.de",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-12-10T14:22:51+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "5572f8d9a059",
-"t": "NYC strikes deal to regulate Amazon deliveries after multimillion-dollar lobbying fight - Crain's New York Business",
-"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUFNTNGdWSUR4bFFyUk13S0FMOG4ySnRTdnRIeGlXVk5PZUpieGFTYnlGVE41U1RMVlZURkxyZ1VpV2lXMUJOTUZhaXFxLVMwSmVqRDZycFF3RVNQYktmbVBiblRxZTBTQXduYmk0SkFvVktpS0E2VDB6Q2wwdUNkWWFYcnk0RzkwU2FIVA?oc=5",
-"o": "Crain's New York Business",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-12-10T14:18:00+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "d6a2c9a150a8",
-"t": "How Nvidia has tried to influence congressional regulation - NPR",
-"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWk0zQVJTQmotaVBnM0RlTVphYWgycVB6Zjk5aWdMSV9pR1VaZHNKOHAwTWZPcnVFcU5uejZfZ0s2ZHZTUHZrbDNNeGlaQ3ZRRmFORlhYWld5elVSRFEwV1NkWXkwNEIwZ3Q4eG1ISEQteUtSbXUtYW5pZWVpcUM1UnNzaktpcDJxRjlUMWZn?oc=5",
-"o": "NPR",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-12-10T14:13:46+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "fe359ae04396",
-"t": "Utility Commission to Take Up Amazon’s Bid to Draw Power Straight from Comanche Peak - The Texas Dispatch",
-"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVTNQVVpZZDBCXzd6TFlSVEZtZExuR001T1ZKVkY2ZVktcXdncERkaFJhTnFtYVRSVXVJYUNhR21JMDBIOVpzUHBfWUx4eFVMZElNbEk5NXJoNUYyQ0FEcVJlMktBYW5EdjlWTFdDek5CWXdaTnBQRnJDc1B6M3NDaEVOT00yZHByb05jOW0tR1ZJM082N3hyYl9LWTNXRXU1M0FlUDZsQzVNUQ?oc=5",
-"o": "The Texas Dispatch",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-12-10T14:05:28+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "fa2fce400988",
-"t": "How much power do WA data centers use? How much water? The state doesn’t know, report finds - Washington State Standard",
-"u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUlQzYTRERGZqVFFLbkVUWS1hTGFqT1hkUHNBQ1gweTE0Yzd2NjVFZUtEX011ZXRaajRzZm1CT3ozSlgybDZhSjQxbTBQSHk2ZHVIb3dDTEZITlJHUVdqazI3YmFVbS1BTG9uNFhJN191R3FacFRhWU9mZmNNZWVIcE5lUzdWblk3TmlFWHNnNFhRZFdVaFI2ZnR5NFBpU0Zmc3pqa1VMZjI5M0hXNDFUMUZQRjZaVmt2REpKRTg1U1hlY1FIektFbUgwZWUteXdl?oc=5",
-"o": "Washington State Standard",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-10T14:04:26+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "c93b8049900f",
-"t": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
-"u": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
-"o": "TechCrunch",
-"lane": "news",
-"at": "2026-12-10T14:00:00+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "b91fce0c8952",
-"t": "ERCOT wants data centers to publicly disclose project details - Hill Country News",
-"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNFoyRGhvQ1UxQmJzNDBlT1U0c2FOb01OaGtDaTh6Qmp0MHk5RTdyT3VkSnhreTM2OFlSdi1ST2lER0dVQklwYmo0VGd2eXhBeDloUTdiTnV0MGNCZkNwUHF4QzloYndDUElOLTNJelkyRk45eldyTnd2VmVpWGR3UTQ1elpyY2RMblFIV1BJRnRqVHAxOVpTeHlzS183aWdPOUthNEJn?oc=5",
-"o": "Hill Country News",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-12-10T14:00:00+00:00",
 "seen": "2026-12-11T00:41:23+00:00",
 "status": "unverified headline"
 }
