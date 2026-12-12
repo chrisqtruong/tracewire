@@ -1,8 +1,48 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-12T07:56:37+00:00",
+"updated": "2026-12-12T23:53:42+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "65d4aee7d96a",
+"t": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+"u": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+"o": "TechCrunch",
+"lane": "news",
+"at": "2026-12-12T22:10:44+00:00",
+"seen": "2026-12-12T23:53:42+00:00",
+"status": "unverified headline"
+},
+{
+"id": "be3cd8a1227f",
+"t": "OpenAI’s new water and power numbers are missing the big picture",
+"u": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+"o": "The Verge",
+"lane": "news",
+"at": "2026-12-12T17:24:57+00:00",
+"seen": "2026-12-12T23:53:42+00:00",
+"status": "unverified headline"
+},
+{
+"id": "7e2566ae2b54",
+"t": "Hackers target state services like payroll and unemployment as AI exposes flaws",
+"u": "https://www.npr.org/2026/12/12/nx-s1-6073189/hackers-target-state-services-like-payroll-and-unemployment-as-ai-exposes-flaws",
+"o": "NPR",
+"lane": "news",
+"at": "2026-12-12T12:40:39+00:00",
+"seen": "2026-12-12T23:53:42+00:00",
+"status": "unverified headline"
+},
+{
+"id": "6b94bd8a6656",
+"t": "Data centers are eyesores. Better design could help more than just their looks",
+"u": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
+"o": "NPR",
+"lane": "news",
+"at": "2026-12-12T12:00:00+00:00",
+"seen": "2026-12-12T23:53:42+00:00",
+"status": "unverified headline"
+},
 {
 "id": "e55af5d7507d",
 "t": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
@@ -2112,49 +2152,6 @@
 "via": "Google News: antitrust",
 "lane": "search",
 "at": "2026-12-10T15:23:35+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "ebcb72968c7f",
-"t": "Data center expansion puts power related air pollution in focus - Yahoo",
-"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVUhBbDEyQ1JoNjBCQmRIV3NFYmpvUlhlQ25mb2V6Q1ZQblpEcEdFdnlpcVo3ZWl2RkZfNkJ1TkJrSlZtOXRIVUVyZkt5UFBTR0RzT0xaanZQWTJGekhCU2FSRWxzbXZqcEZYM1VXdlJUbXFXZmRiSWdvckNCYkpieGh5QUtReU9PU2N1azZaTQ?oc=5",
-"o": "Yahoo",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-10T15:20:00+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "2a90e7693642",
-"t": "OpenAI discloses remarkably candid data about energy and water use - Trellis Group",
-"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXJxX3FJTVV0b0RZcWZPc2JBWG9LYk1mbFIzVDNPV2VEbFhUOC05YWF0b1h3LWZOZVIxbElWeUlmUnJLNHRPMXNUeHpLNndqVWJoamZ0WnZ0MUszaU11SUd4YnFOT2RkNTE1U0NzOHpTNURzZjZ3RkVCSWlBUW1TS0dxYXU3OHlYT2F4U2wzNWtqX2RZd2tuWkVUNA?oc=5",
-"o": "Trellis Group",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-10T15:16:55+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "c90a98c5bd79",
-"t": "Malaysia touts palm oil-derived coolant that could help data centers cut water use - news - Mongabay",
-"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT2JiQ3RLMUFIVWlxQmZyNDVMY2hheXFhbXppSVcyUmhhZHVfLU4tVTczbTVJZVMzYU0yLWxKaGlVVVVfT0JVbEdYSjdFRThHdFo3ZDd4bGNmR1YwbXRiUUlXYVUwNERZcEFjOVhzY1Z5WlJTX3R6UkVjbkw1MEJaNWtvLVliUm0yX3NKTTVKSTQ4M0hHVjQ5Q0Z5SEVHOHZSeFNmVXlTeW1MR1JfOWlQYkJWcEt3U1p30gG-AUFVX3lxTE5PczVoTm1sVkhfLUNLb1VuTWhSWG9RNDJTbzhmZzBuQTVZRENvV0NHQWNud2pBelA4dG5IeGJ2cGh4SGNrZWVIX1BVU2dVWGItYnJoVXBPSTkwQm52Y2hiZUNIdDNma002eTVBb3czUE1zUTFlaW8weUJJX1BlYVM3VEc1OENXSFFYRzBMeFpfYVU4X2swNVV2ZExfRHBfRTdGTk1RM0dGSXhDRlFVNE9QWFFkZGY5U0lPTGhCNXc?oc=5",
-"o": "news - Mongabay",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-10T15:15:08+00:00",
-"seen": "2026-12-11T00:41:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "45bc32881a88",
-"t": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
-"u": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
-"o": "The Guardian",
-"lane": "news",
-"at": "2026-12-10T15:14:45+00:00",
 "seen": "2026-12-11T00:41:23+00:00",
 "status": "unverified headline"
 }
