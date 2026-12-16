@@ -1,8 +1,210 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-15T13:50:26+00:00",
+"updated": "2026-12-16T06:50:14+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "03e6bc3efa0e",
+"t": "FCC Begins Implementation of Bipartisan Permitting Reform Law",
+"u": "https://www.fcc.gov/edoc/428365",
+"o": "FCC",
+"lane": "agency",
+"at": "2026-12-16T06:50:14+00:00",
+"seen": "2026-12-16T06:50:14+00:00",
+"status": "unverified headline"
+},
+{
+"id": "85dc8c04b203",
+"t": "FCC Approves RL Space's $8 Billion Acquisition of Iridium",
+"u": "https://www.fcc.gov/edoc/428394",
+"o": "FCC",
+"lane": "agency",
+"at": "2026-12-16T06:50:14+00:00",
+"seen": "2026-12-16T06:50:14+00:00",
+"status": "unverified headline"
+},
+{
+"id": "64d7cc75ade9",
+"t": "FCC Implements Lulu's Law, Advancing Public Safety",
+"u": "https://www.fcc.gov/edoc/428353",
+"o": "FCC",
+"lane": "agency",
+"at": "2026-12-16T06:50:14+00:00",
+"seen": "2026-12-16T06:50:14+00:00",
+"status": "unverified headline"
+},
+{
+"id": "7124128f8580",
+"t": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+"u": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-12-16T05:06:20+00:00",
+"seen": "2026-12-16T06:50:14+00:00",
+"status": "unverified headline"
+},
+{
+"id": "b8187c09a79f",
+"t": "New York AG probes Nvidia board's knowledge of Huang affairs, customer dealings, WSJ reports - Reuters",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUUdabUtqMkh2d25Gam02X3oyX2pjaDhBdlNjYkhzM0JuenN6MHRRdXpwdkxUZ2E5alJkbkRzV2lxODNWYkcwOTgwN3lZNnhRRW1zUUFnYXgzaGdfY1k5ekxQaTVHNkRaOE9Mb3pIOEd3bmt5M1BvYVNQNU5TVzA4WU1EUlR0VTFyWkNNdm5PalY2cmpJbVhINElFODlEZE5Na3RJX3NDeHd5bnVRUjVqd0drdE5kYllTdGd5WDhBSm5jcmc?oc=5",
+"o": "Reuters",
+"via": "Google News: reuters.com/technology",
+"lane": "search",
+"at": "2026-12-16T04:10:49+00:00",
+"seen": "2026-12-16T06:50:14+00:00",
+"status": "unverified headline"
+},
+{
+"id": "8a7f7aee2279",
+"t": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+"u": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-16T02:54:29+00:00",
+"seen": "2026-12-16T06:50:14+00:00",
+"status": "unverified headline"
+},
+{
+"id": "02ec432064a6",
+"t": "Uber asks judge to toss jury verdict finding company liable for sexual assault",
+"u": "https://www.courthousenews.com/uber-asks-judge-to-toss-jury-verdict-finding-company-liable-for-sexual-assault/",
+"o": "Courthouse News Service",
+"lane": "news",
+"at": "2026-12-16T02:06:08+00:00",
+"seen": "2026-12-16T06:50:14+00:00",
+"status": "unverified headline"
+},
+{
+"id": "9b9e06449362",
+"t": "\"Gazillion dollar question\": Inside Dems' messy fight over who will write the rules on AI",
+"u": "https://www.axios.com/2026/12/16/ai-house-democrats-select-committee-jeffries",
+"o": "Axios",
+"lane": "news",
+"at": "2026-12-16T00:54:01+00:00",
+"seen": "2026-12-16T06:50:14+00:00",
+"status": "unverified headline"
+},
+{
+"id": "99c3abb2f933",
+"t": "Trump campaign, Colorado YouTuber settle election defamation claims with ex-Dominion employee",
+"u": "https://www.courthousenews.com/trump-campaign-colorado-youtuber-settle-election-defamation-claims-with-ex-dominion-employee/",
+"o": "Courthouse News Service",
+"lane": "news",
+"at": "2026-12-16T00:12:50+00:00",
+"seen": "2026-12-16T06:50:14+00:00",
+"status": "unverified headline"
+},
+{
+"id": "673031899e5a",
+"t": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+"u": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-15T23:41:39+00:00",
+"seen": "2026-12-16T06:50:14+00:00",
+"status": "unverified headline"
+},
+{
+"id": "8d295b7ed0b6",
+"t": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+"u": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+"o": "TechCrunch",
+"lane": "news",
+"at": "2026-12-15T23:35:00+00:00",
+"seen": "2026-12-16T06:50:14+00:00",
+"status": "unverified headline"
+},
+{
+"id": "4c8e7aa07bec",
+"t": "The New York Times reaches AI licensing deal with Google",
+"u": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+"o": "The Verge",
+"lane": "news",
+"at": "2026-12-15T22:54:44+00:00",
+"seen": "2026-12-16T06:50:14+00:00",
+"status": "unverified headline"
+},
+{
+"id": "d389ce50d0b8",
+"t": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
+"u": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-12-15T21:42:25+00:00",
+"seen": "2026-12-16T06:50:14+00:00",
+"status": "unverified headline"
+},
+{
+"id": "1c697d912e85",
+"t": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say - Reuters",
+"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOU5kejlzdENSdlZWRFlKUVFVS2R2dnRGNG5EVU8tek5leEhONnRHaEZCWUp3V0thOTlmZzBMOElwQkRzbDREZ0tOZnRsVDBleWtiejhXNVhUeHdiUG1fLUI0bkxWMDUyelFVRlBxSDlReUVpQkhQWHNQSEJoMVk2RVZ5NDMwN0R0d0tnQ0hOR2FsVUhjdnp1RW5OU3p0YjdndExQRHJUMlpBWWRYZmJRc1JTYlgtZw?oc=5",
+"o": "Reuters",
+"via": "Google News: reuters.com/technology",
+"lane": "search",
+"at": "2026-12-15T18:08:35+00:00",
+"seen": "2026-12-16T06:50:14+00:00",
+"status": "unverified headline"
+},
+{
+"id": "6b194fc497b7",
+"t": "Altman wants safety rules to follow AI models from the start",
+"u": "https://www.politico.com/news/2026/12/15/sam-altman-says-federal-ai-safety-plan-should-target-model-development-01211674",
+"o": "Politico",
+"lane": "news",
+"at": "2026-12-15T17:54:04+00:00",
+"seen": "2026-12-16T06:50:14+00:00",
+"status": "unverified headline"
+},
+{
+"id": "6f62b09bb57b",
+"t": "Sponsored: Grid or on-site? The AI infrastructure decision",
+"u": "https://www.datacenterdynamics.com/en/opinions/grid-or-on-site-the-ai-infrastructure-decision/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-15T16:00:00+00:00",
+"seen": "2026-12-16T06:50:14+00:00",
+"status": "unverified headline"
+},
+{
+"id": "cca536ecdcf6",
+"t": "New York orders utilities to improve encryption, develop manual operation plans",
+"u": "https://www.utilitydive.com/news/new-york-orders-utilities-to-improve-encryption-develop-manual-operation-p/877366/",
+"o": "Utility Dive",
+"lane": "news",
+"at": "2026-12-15T15:13:57+00:00",
+"seen": "2026-12-16T06:50:14+00:00",
+"status": "unverified headline"
+},
+{
+"id": "a56352917bac",
+"t": "Impact: Apple Delays AI Always Listening Features",
+"u": "https://www.404media.co/impact-apple-delays-ai-always-listening-features/",
+"o": "404 Media",
+"lane": "news",
+"at": "2026-12-15T14:47:00+00:00",
+"seen": "2026-12-16T06:50:14+00:00",
+"status": "unverified headline"
+},
+{
+"id": "b959083f4a4c",
+"t": "Data Center NDAs Lose Ground as Cities Push Back",
+"u": "https://www.datacenterknowledge.com/regulations/data-center-ndas-lose-ground-as-cities-push-back",
+"o": "Data Center Knowledge",
+"lane": "news",
+"at": "2026-12-15T14:30:00+00:00",
+"seen": "2026-12-16T06:50:14+00:00",
+"status": "unverified headline"
+},
+{
+"id": "e47e7093e73d",
+"t": "CoreWeave secures further $4.3 billion credit facility for GPU purchases",
+"u": "https://www.datacenterdynamics.com/en/news/coreweave-secures-further-43-billion-credit-facility-for-gpu-purchases/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-15T14:20:37+00:00",
+"seen": "2026-12-16T06:50:14+00:00",
+"status": "unverified headline"
+},
 {
 "id": "dc389fb5d4df",
 "t": "Chairman Carr Welcomes Win in Media Ownership Case",
@@ -93,6 +295,16 @@
 "lane": "news",
 "at": "2026-12-15T12:00:11+00:00",
 "seen": "2026-12-15T13:50:26+00:00",
+"status": "unverified headline"
+},
+{
+"id": "a578fbfbbb39",
+"t": "GAOverview: Online Fraud-Promoting Activities",
+"u": "https://www.gao.gov/products/gao-27-109489",
+"o": "GAO",
+"lane": "agency",
+"at": "2026-12-15T11:53:23+00:00",
+"seen": "2026-12-16T06:50:14+00:00",
 "status": "unverified headline"
 },
 {
@@ -1937,234 +2149,6 @@
 "via": "Google News: antitrust",
 "lane": "search",
 "at": "2026-12-14T10:47:41+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "59dd3e21ae83",
-"t": "Data Center Water Treatment Solution Market to Hit USD 5,910 Million by 2032, Expanding at 11.9% CAGR - openPR.com",
-"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUG9wRDFLeU9Zd2c2R2ZjdFNLTGZOOVRlSUVhdjB5NkpQNDlXaDl3bENCNDFDNmY4ckpBOTRGX2o1U0MxQnJVR0NVZUxjTVJ0ZGEwR2R0UE9NVTU1RlFkZHNhZE5SRktCSnF0WVRPaDBkbDZEQUdzNmJFNDU0RTlyeVNMYktpeXpNNXo5WWlUc2t2OXQ4dGNJRmM0Q3c?oc=5",
-"o": "openPR.com",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-14T10:38:08+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "2b4108ef53b8",
-"t": "Minimum Administrative Fine Under Competition Law Increased For 2027 - Legal 500",
-"u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQUZYQk94LU4wd0xqSm5uUUNYdHQtMXR5WTlpYUZFVFhCWGE1RWZiS1VqVGdvVTNWdHhDOGdBOWRFbG1rdVRXMVJNa2pGV2JiN0NITXY4eFVwa3U2RGtacU12Tk51UVR2cUE1TTU3RVNhcGppN2oySlNudzJPSU1XdVRvM291RTE5Y0w3dGYwOGFVQnFwNjBVV3pXUGw4R0Mxdkd6MV9FY1JzVVA5TFQ5T3hTUnBMWExyNDJkQU1jM200cnBTVGRXcUV1UV93TFMtTll5R3hR?oc=5",
-"o": "Legal 500",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-14T10:34:08+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "595d84ff8edb",
-"t": "Two-Minute Recap Competition Law Matters Around The Globe - Legal 500",
-"u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMjBaRFFocWNncEpjVWRfNi1VOVdKc184VlUxdEhyTkN0NW9zTGFWcll1RC1FYmY5a1ZKZTdOQTFvaWNDU0FtTlluNElIX2VNdnJvdHhmMk5QZ0dORmg5a3QwSnpEdXRsSzMwR0NINVhseTRSVTRHRVJ5SUNsanRiY0U0Y0s0a0E1V0J2ZmwwQ0hIcWFXMnZwZm1FT3U1WGlYcnplUHhNdTg5bWxnZzBiVlA3QlJiZ200R25qbENmQ05GajdzNlRSR1pJYmVKVG81eE04OTAwWlJpOHBITWVFdTlB?oc=5",
-"o": "Legal 500",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-14T10:34:08+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "3565c5487ca2",
-"t": "Two-Minute Recap Competition Law Matters In Türkiye - Legal 500",
-"u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSDZ1U2c0ZkNjdk9NVE92dmpobnZEYnIteS00eVJRV01IY0EwVGNONFNoMl9NUEJSRlJZLUcybGtidUYzZ0tLUWVVSzFMaWFWLVppbEJYRTdPLXExd25FLTByV2oyd0tadXdJMUZ2MTBHU1JOa2pWTWNldlNvT19uQUlXc3FIYXRGbUFyOUFWUW1DT2ppQVJiT1JhQjBYb2piWkxJTDYtdlRTT2pYVGo5dVJxM0tBT0JWaU1JS0NRSnEyazlHV1pSQmo3UGdKemQwbERObHdaVXR1R1NNVUxiWg?oc=5",
-"o": "Legal 500",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-14T10:34:08+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "1777425aa909",
-"t": "Two For The Price Of One: International Fragrance Producers Fined By The European Commission And UK Competition And Markets Authority Following Parallel Cartel Investigations - Legal 500",
-"u": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNMjBLU1Rhb2k3WkFMY0tDbUVMeVl3Skp3TDAwUTgtLUVrdzdzU1VxTkJ1blQ1b2lkZWFmYVoxTU9samNXOTNYRURWSXJyblVKUUh0Q3NqU1ZYSEduWFRQR0poNFhaLUNMTGIyTUpuY25HN3RkS01OLWliUjh1bDZLcVFvTWxVa1Nld09XRFV3SmY5OTFPS2JHTTE1di11RTZ3X3dFYzR3NUltaHpSVmF2YkNhVWRBRTNhb3BVeVN6OS1LelhJOGxrUnBOR0dvSlB0UmxCcWpvbElRbnZrV2VWS2dTZjAyUjF3NGFBM3JOaXBzNFNOT3k2LVpVWWRlZGNWaDVNOWNxRjNjU1RXNUFqTGNxWXRUeUNDZjRzWkxESXo2cnRCLVhXZXVKeDNxQTBJY0dpV0N0Tm11SlZ5QnZQeEU1b195Vmg5WmdxUXgxSm9kWnRNZ0dLcm1XWjBMMGpyNlE?oc=5",
-"o": "Legal 500",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-14T10:34:08+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "302f701a2e9e",
-"t": "Data Center Coalition promises environmental protections; lawmakers, advocacy groups don't buy it. - Virginia Mercury",
-"u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZHA5Q0dpUzI5S1FJYm5ERjVMM0lvRV8zLXAyRjh6ak12RXpjZVF6Slp6cjUwS1V3YWoya0otWkRhckRZNWRhWkhudzAwMVVkRUdUeEZ4blBOQWQ3cWFGN1MxdUNHck0yV3B2YzJSbWdsbjJaUDYwekx1cC1OZF93M3pGT3RxdEFqSEdNU0Y5SEh2dVVwUzNvcHZlTllfUUpESzVtWU10RVVtcFBlZVZUcDdWLXU0RFROVktQc1pBVFFIUkVqd1Q3RWVzcmRlUVZROVRoUA?oc=5",
-"o": "Virginia Mercury",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-14T10:30:50+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "b77f9861a0e9",
-"t": "‘Vested interest’ and how data centers in Raleigh and elsewhere beat local regulators - Raleigh News & Observer",
-"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDlTdVQ0T1FKcVdEM0Qyd0UwYjlmcTJJVDNva0JRd1pyaHVxTEhKeG84am1VV1Nnbkx0ak9XRXVkb2xVdXZxamVHRzVDc1o4V2dLQ2dTazdFdmFoZWJVMXNpanV1ME1OZ2ttOHh1UndkMDhYOXdOWmVzSHp6N01IZ3B0UWdxazYtc2fSAYoBQVVfeXFMT2dhZkswajh1MmhmQ2hRV1A4emZ2MTVpVU51VGJlRnVRc1RxN1JIeGoyaUd4OGhkTUlXUkFiNnBsem5sRlJFaEM1NEs0a2dUOUhFM2xpTzFMNm8zWklueGMtN1hkR0Zua3hhVDlNbjhJeXNRZmE0OUNmSC0zZEh1WWZFdUN6VE1GbzlB?oc=5",
-"o": "Raleigh News & Observer",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-14T10:28:00+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "db2b83398ea5",
-"t": "OpenAI: A typical ChatGPT query uses 0.33 watt-hours of power - Small Business Trends",
-"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMnhfRlp5TTg5S1REbjZ3ekVwMDg0SzUxVTNFREtNby1DLVNIM2o3WVYybUN0YzJpNXNSX2lNNElpdVU1emsyVG0wVHAyejczZHpxX3B3Qy0yd0ZuZkhqWmdOdmswaEo3M3BqcDJaNndCMlpBZVo4RDBVMmxUZV9jbWRvZ1E5MDYwVVBIVlZnbjladw?oc=5",
-"o": "Small Business Trends",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-14T10:28:00+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "7729d489a324",
-"t": "New EU Merger Guidelines - A Once In A Generation Change For A Geopolitical World Or Business As Usual? - Legal 500",
-"u": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQc0dvQ0hxVTFrRDhRRGtyR09OWU5xS3ZadEZzcE55TExONElYZVp2bnhSb0JtN01RQ3FmeUkxZTYzdzlTcWp4N1pqQkZBdy1Gd2tkN0FWbzRkNkVOX0hqdzdZc2xFN2EzZ1NqdVg4dW4yMnNWSDJvajNBNmY1RUR3b1JkVUZqN1FxeGJCWXg3WjFtMTgwc2UxcmhHYjBIYWZYdE5mLUg4MHY1bThiTTU2UnVCS29FbE9fLWduVzlpY3V2Y1RwOTR2U05fMko5bXRTLWszMFFPbXh2Z0JVMHBSaDZGSmEyQWZNdmdmZ1haRURHMVBfZmI4bTNNRDRjejRIakdwM0lYTkpEeEE?oc=5",
-"o": "Legal 500",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-14T10:25:54+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "14a81b22af0f",
-"t": "AI safety group targets incoming House Democrats with ads urging an AI freeze - Crypto Briefing",
-"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxUmhqSjJNQmdBYzE1SGJueTZ2MHgwNzRDb2lvZWxmQVdMVzRXV1IwNWEtS2RJVGUzWjdhdTZWVnhja3VWZjJNS0p1bVQ4cGFZOXhIYzNDbkRKVUpOYVVLM1ZvN3daWVprdDkySWZSdjk0RWhv?oc=5",
-"o": "Crypto Briefing",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-12-14T10:10:35+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "95bb8dc2345b",
-"t": "F5 CEO says Zenity gives it a way to stop AI agents from taking the wrong actions - CTech",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PcGZEOWFrNTZpTzUzVWg3MEJXTUhCMmJhOWh5RDBjS2p1SWpCb3Jsd3JsWFRwLUxaTndvbUVTM2xxcHlHeDNLa183aGU4cHRqd3NGbE1jeTRtaTl6MDliUlU2M01Jbmc?oc=5",
-"o": "CTech",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-12-14T10:08:00+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "82b632ac3592",
-"t": "PJM power auction proceeds, despite delay pleas from Maryland, others - The Herald-Mail",
-"u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxON2gzVnJ5d3FGQzM1ZzVRTmJVVUhGdVhMVnNDS2duNDRVQ0l0V3ZYNjdYSDhPQWp0QmxLbDd1TUdaMlh1ajItYUwyTkNOQmdYMTN6ZFlLM3h0bWd5dDVEQ2RJQUpKc1drZ3VoUzRQSUNubzlFREFQczhYWmVCak5aYzB1dVJtQXpZYlN1NC1aYnVlckY1bE1LdTR3WmpWNjJjX2YyS3JTOXU4SkVRcnhRMWh5U0J4MHduYUY0ZHhkVmY1bGJEYmMtbnFfNGZObmtPTmhTblBOaw?oc=5",
-"o": "The Herald-Mail",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-12-14T10:05:00+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "ee7ce21ad35b",
-"t": "HD Hyundai Heavy Becomes First Korean Shipbuilder to Earn Pentagon Cyber Certification - The Defense Post",
-"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQnhYVV9zRFVPQkNPYWZZLWhEeUs2UERyaWVSUzFXUEdIZml0UDFGam5BUjhRTDFzWXRxLVZaRUplelhzUklERVljTVV4QzMtd1lSS2NBZDl5QndWVHMycnBwSVYxal8zUkF4ZnpXaWlEb0NiMUhQRjlIcXMwdEhyNU91UGg?oc=5",
-"o": "The Defense Post",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-14T10:02:50+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "b0fae62c19c1",
-"t": "Cumberland County holds public input meeting on data center future - WRAL",
-"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRXU2Q21wbWNIVUkxMFZzSFpvX2xRUTlsbjVUanA2cGRmVGdBZWpCTlZkWVRuY1J4RERrdGxyZGxxTTMwdXJaQkpLVHh4aVZMcU5jM3hDTmFacGVZXzZ2ZXljZ3F5d3J6cVVYVlZIZjMtNnQ1T2FDMDd4dXp5MUhWUXBoRWRoQnY5bEFwcVVsYUJXRlk?oc=5",
-"o": "WRAL",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-14T10:02:40+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "f9e69d8b8cc2",
-"t": "Opinion: Towns have more power in battling data centers than they realize - Hartford Courant",
-"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc0JPNkZjcXRmbzItVlJMYUUtQWxfMDIwRXliTmNnXy1aandRcW1oY2V5eWlON250TVNhd0QtQnU0ank5OXY5ZHhUcDY3VUE3WE9Za1lBNThqLTV1U1hsNDRtZGk2aVRWdFc1Vkp6NXBNeWpMWDh4WWZUdzFXVzBqZWVrOXlTc3FsOGp5N29PcEZfQTM4S0pGcjJpSTZuT3pROWZQNjcySF9taWph?oc=5",
-"o": "Hartford Courant",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-14T10:01:17+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "9531cc9ae768",
-"t": "Scoop: House Dems hit with early pressure for AI crackdown",
-"u": "https://www.axios.com/2026/12/14/ai-democrats-congress-guardrails-ad-safety-freeze",
-"o": "Axios",
-"lane": "news",
-"at": "2026-12-14T10:00:04+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "e18af9ae8ef3",
-"t": "Why 2026 Became a Turning Point for Data Center Public Opinion",
-"u": "https://www.datacenterknowledge.com/data-center-construction/why-2026-became-a-turning-point-for-data-center-public-opinion",
-"o": "Data Center Knowledge",
-"lane": "news",
-"at": "2026-12-14T10:00:00+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "dd94f8227ac1",
-"t": "Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against",
-"u": "https://www.wired.com/story/axon-taser-drone-face-recognition-investigation/",
-"o": "Wired",
-"lane": "news",
-"at": "2026-12-14T10:00:00+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "30ef5722f964",
-"t": "AIB vs NorthMark: How the smaller data centers would differ from the massive project in Spartanburg - Post and Courier",
-"u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNT0x0eXNTMXNhcGVXbi0yRFVvR0pJdHhLX21aaGNNZFhNMnlEMkRUempwWmFWcEpCVDh5ZFp1QU9TV2JPNEdxSWFQWHZPZll2NS0yRUNKM0RRblRWODRDdUhSeFVlVVNXR2hjV1lwUmN0YnhsMTQ4dXhQX0xfZzdTVzlqWmxFSUFjLTdGUE5RMVp1b3hKdFZIRkk1OXBCLWhESkJ0cG0zNFRIUTNyRmltWFo2OEJjQnQtcUMzWGZtdGxYQjdZZkxsbHN1bi1wVEdxalg1eHpoSVlsdw?oc=5",
-"o": "Post and Courier",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-14T10:00:00+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "a002195f4e41",
-"t": "Brazil's antitrust watchdog launches probe into WhatsApp third-party AI restrictions - Telecompaper",
-"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ2M0X3M4dmtpeWlrd1FsakxrTHc2cEpBZXBIbEFhLVVaRUQtWkY5QkRtMm9yQzRETXVDZ0V3el93ZnUwbG92Vk9hVEQycGlNWE1MQkZ6OW93TzNDeUROOVE5Wi1XVHBlbGMweW1BTFVYV1lBWmZ4NjVkQ0kzNkVEOUg1Nlp3OGZwNFpmdm56RTZOVHNJVlBRV0FaQk05ZE5lM3RJaGRtVl9zM1h4OHNSa3FLZ1JqcXU0OXpvVjQtcnRTUzNW?oc=5",
-"o": "Telecompaper",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-14T09:58:44+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "bff91afa88bd",
-"t": "Don't take loans, layoffs are coming in 2027: Techie pleads employees to avoid needless spending and brace - The Economic Times",
-"u": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQT0hFVDlQcXNDdVNib0lpdVdnSkhfcGhUTkxhN25jR0VTWlNwanRJbFBmWkFvYUxKN0JPSzM1TkJpTTN2Q0dOSEtUaGJIWFBYWlVsMkJ0X3JQY2h4UGFXSkZnTDlveGJseTZsMVlSc0k0cEhjbkdKSjhPcHhGdjVXRWZGcjRnUVo2T2RKeUI5cmlsUXFhV3R0NUhVYnVrUzRWZHdVc0MtWnlYZjdwYXZtcmRRelpEUDJybTFfejN1WXoxRGhfMjNNN3N6US05QkxXZFRSaC1rT3d3X285R2NDcDZLd3FSX2xkV1NaV2pnamJ2di1JUW84cUlhc2hKNHNBWmtwU2FJQ2l2eGxPemZhTFM0QmFlZnFlbUZhVFJlOVJ3Z9IBpwJBVV95cUxQVHZXVk9FcVdUZmpKSXpoQ0tOYXdMdVpqMGI2YWNJOVozSk9aZ0Z6TzlnOVU5cFRsMEZPNFd5TDlvTWFaNlFhRFI2aEVQeUQ2YVBaR3VrV2RVNGREa1hldGc1eEJjUjR1anpDZzJTcTBfaDRMS0xJS2J0TWxFR3V5WU5Sb3ZTVWFGNTBYZFZ6aFVzNUNELXRuRmRJVVdhSERHY2FXek1EUUgyR2NuZTFpcllwSk1iSkZyazc5NG1oSnZlZjVVejlvZ1Z6ZjlFVWkyS1FoR3g4eWpTcFFIQ2JIQ0Z6RDNwQl9MZnprbzZ2dXlGRWdjdzR6RFR4cFU4VC1oeWxjVWhGVWxUT09wUUQzQTd1RFhoMkJHWmlFdG1jQzZBY0t4eWlR?oc=5",
-"o": "The Economic Times",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-12-14T09:55:14+00:00",
 "seen": "2026-12-14T18:00:26+00:00",
 "status": "unverified headline"
 }
