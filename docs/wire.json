@@ -1,8 +1,150 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-16T17:39:18+00:00",
+"updated": "2026-12-16T23:35:10+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "5b72f64f6fa6",
+"t": "What Stakeholders Are Saying About Modernizing Local Ownership Rules",
+"u": "https://www.fcc.gov/edoc/428410",
+"o": "FCC",
+"lane": "agency",
+"at": "2026-12-16T23:35:10+00:00",
+"seen": "2026-12-16T23:35:10+00:00",
+"status": "unverified headline"
+},
+{
+"id": "b346186e49cd",
+"t": "Google will let parents, schools turn off AI in Search as part of $1 billion FTC deal",
+"u": "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal",
+"o": "NPR",
+"lane": "news",
+"at": "2026-12-16T23:19:17+00:00",
+"seen": "2026-12-16T23:35:10+00:00",
+"status": "unverified headline"
+},
+{
+"id": "4c09fade040a",
+"t": "Brazil Passes Tax Law to Make Big Tech Pay for Digital Harms",
+"u": "https://techpolicy.press/brazil-passes-tax-law-to-make-big-tech-pay-for-digital-harms",
+"o": "Tech Policy Press",
+"lane": "news",
+"at": "2026-12-16T23:05:35+00:00",
+"seen": "2026-12-16T23:35:10+00:00",
+"status": "unverified headline"
+},
+{
+"id": "6ffa92ed0195",
+"t": "Google says it will let schools turn off its AI features following a $1B settlement",
+"u": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+"o": "NPR",
+"lane": "news",
+"at": "2026-12-16T22:01:42+00:00",
+"seen": "2026-12-16T23:35:10+00:00",
+"status": "unverified headline"
+},
+{
+"id": "b9ffefa1688d",
+"t": "Meta bringing AI token budgets in January to rein in costs, the Information reports - Reuters",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZTFsNjNHQmtUeF80YXR2OTJ4YkdKSXdXSlFKOHNaMWhLZDhKVVRxcGpGNHQzRnhtOE1pa0lUdnZ2Z0NYMnVXb2VYaVNCc0VyVC13QWVlU21IamxRLVVNTTJSaDRYc29pZzN4TXM3VHRqZm15ckdwOWFyNWZzbDJYRjk5azlTTlJuM2gtOXB3MUxmRFZldnpabkNfTVYwQ2NUSjkxeWY4M3pKbzNadW5xRXltNDV1b2s?oc=5",
+"o": "Reuters",
+"via": "Google News: reuters.com/technology",
+"lane": "search",
+"at": "2026-12-16T22:01:41+00:00",
+"seen": "2026-12-16T23:35:10+00:00",
+"status": "unverified headline"
+},
+{
+"id": "57e55e4fa5c8",
+"t": "State AGs say they don’t need new laws to rein in frontier AI",
+"u": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+"o": "TechCrunch",
+"lane": "news",
+"at": "2026-12-16T20:48:54+00:00",
+"seen": "2026-12-16T23:35:10+00:00",
+"status": "unverified headline"
+},
+{
+"id": "7bb8044e0335",
+"t": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer",
+"u": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer",
+"o": "EFF",
+"lane": "news",
+"at": "2026-12-16T20:20:49+00:00",
+"seen": "2026-12-16T23:35:10+00:00",
+"status": "unverified headline"
+},
+{
+"id": "28ee932ba25c",
+"t": "Google to allow schools to turn off AI tools in $1B FTC settlement",
+"u": "https://www.politico.com/news/2026/12/16/google-artificial-intelligence-01215677",
+"o": "Politico",
+"lane": "news",
+"at": "2026-12-16T20:08:45+00:00",
+"seen": "2026-12-16T23:35:10+00:00",
+"status": "unverified headline"
+},
+{
+"id": "1c03da83e585",
+"t": "Amazon escapes some labor violations but can’t challenge rule banning captive audience meetings",
+"u": "https://www.courthousenews.com/amazon-escapes-some-labor-violations-but-cant-challenge-rule-banning-captive-audience-meetings/",
+"o": "Courthouse News Service",
+"lane": "news",
+"at": "2026-12-16T19:52:43+00:00",
+"seen": "2026-12-16T23:35:10+00:00",
+"status": "unverified headline"
+},
+{
+"id": "61928550e0d7",
+"t": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+"u": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-16T19:46:38+00:00",
+"seen": "2026-12-16T23:35:10+00:00",
+"status": "unverified headline"
+},
+{
+"id": "ad56a59a277b",
+"t": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
+"u": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-16T19:42:05+00:00",
+"seen": "2026-12-16T23:35:10+00:00",
+"status": "unverified headline"
+},
+{
+"id": "ce6c1796eb61",
+"t": "Ramp's valuation soars to $78 billion as investors bet big on AI fintech - Reuters",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUR3Nk5SQ1Q0eXFJR1RmMEl5c1FxcFp3d2VLZFFIcEhzeGg0LU1ibElXb0s5UFEtLVVMRDBWT3lkR3RJcXdYaFhLUFV5MXU2eHI2bld3bGNRa3IxM2NGdW1tQXI0MUJiTVRLWUdlc3Y5WmNtN09hTjRVM21hTFFxMHItSXVRZXY3TzV5MHluWTQyelBpYkZIc1NBWWFqcmJiLXd1ZlkxeUtHZFBH?oc=5",
+"o": "Reuters",
+"via": "Google News: reuters.com/technology",
+"lane": "search",
+"at": "2026-12-16T18:51:27+00:00",
+"seen": "2026-12-16T23:35:10+00:00",
+"status": "unverified headline"
+},
+{
+"id": "0418693892c9",
+"t": "Google’s hard stance on AI search in schools just cost it $1 billion",
+"u": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+"o": "Ars Technica",
+"lane": "news",
+"at": "2026-12-16T17:49:10+00:00",
+"seen": "2026-12-16T23:35:10+00:00",
+"status": "unverified headline"
+},
+{
+"id": "7df2261b845a",
+"t": "Google will let schools switch off AI in Search after $1B FTC settlement",
+"u": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+"o": "TechCrunch",
+"lane": "news",
+"at": "2026-12-16T17:39:53+00:00",
+"seen": "2026-12-16T23:35:10+00:00",
+"status": "unverified headline"
+},
 {
 "id": "882359a306eb",
 "t": "Chairman Carr Highlights Wins Delivered in 2026",
@@ -11,6 +153,16 @@
 "lane": "agency",
 "at": "2026-12-16T17:39:18+00:00",
 "seen": "2026-12-16T17:39:18+00:00",
+"status": "unverified headline"
+},
+{
+"id": "ef4efad93c9c",
+"t": "Rivian’s Play to Dominate Robocars",
+"u": "https://heatmap.news/electric-vehicles/rivian-d2-robotaxi",
+"o": "Heatmap",
+"lane": "news",
+"at": "2026-12-16T17:37:39+00:00",
+"seen": "2026-12-16T23:35:10+00:00",
 "status": "unverified headline"
 },
 {
@@ -132,6 +284,16 @@
 "lane": "news",
 "at": "2026-12-16T16:16:38+00:00",
 "seen": "2026-12-16T17:39:18+00:00",
+"status": "unverified headline"
+},
+{
+"id": "b82c11f99d0f",
+"t": "Georgia PSC orders large load customers to cover additional fuel costs",
+"u": "https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040/",
+"o": "Utility Dive",
+"lane": "news",
+"at": "2026-12-16T16:14:20+00:00",
+"seen": "2026-12-16T23:35:10+00:00",
 "status": "unverified headline"
 },
 {
@@ -1938,181 +2100,6 @@
 "via": "Google News: ai-deals",
 "lane": "search",
 "at": "2026-12-14T12:51:35+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "075fd6e5c8a9",
-"t": "Year in review 2026: Beauty’s top stories included AI dominance, billion-dollar deals and longevity’s evolution - Cosmetics Business",
-"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9oMWVET2ZxQ2QwQW95RE5nX1lrNHBxYmRzd0xoSk9DcHctUGhmbjFxcnhkU1JEVXJfak9HTGRpLUtPMlIzOU9Ybmtyb2ZVQ1hTcDQ3bHhLX3dVUTBMLUctUlh2bFV4VzMzS1RjWUl6QV9pa1lxa2tF?oc=5",
-"o": "Cosmetics Business",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-12-14T12:50:18+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "704df6eabd0a",
-"t": "Here’s how the Mid-South is handling the rapid rise of data centers - Daily Memphian",
-"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY1YxWHRaMTJpaHdKX3l3MFZOa3NhU1NGdnVpTjVtTDY1YktnUGZtSU5jY0RaLVo1ZndfaVdYcUZEcUw4NjJEaHN5cWZRM09Nd3FYR2RKTVMza2xQYU4yeElqN3JVd0dmbDJsUEU3ZnVhWXpWUkt3YmdTbTJfcWZRY3kyOHdHaTg?oc=5",
-"o": "Daily Memphian",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-14T12:39:00+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "08b884993cb8",
-"t": "Evercore Slashes Nvidia Target to $151, Warns Neocloud Funding Woes Threaten 2028 Sales - BigGo Finance",
-"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4S3FBa0ExRWpKQURXMWdvZ1Eyc2tlclVwWUlTMXljY25vb3lQVXlhZ0dTcm9nLS1mYWpTYkIzMTBkYUwwR0pleU96UW1IWGRKYzRrUmFqbnNZSUFkR1doWDBLTjhFTzVGWkxmb2U5R20tSkpFbEE?oc=5",
-"o": "BigGo Finance",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-14T12:35:00+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "eedcb9672a43",
-"t": "US States Pass 181 AI Laws Across 40 Jurisdictions in 2026 Defying Trump Threats and Big Tech Lobbying - AI Weekly",
-"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSGd0UkEyb2VWZmVIazFKOU1Gc29kMkJYQUpCVExLZjhlQnFXVkJmeklxSG9naXRuRFlpZElvdV9WbnNtZGdYMHdYMC0zV0h2MWZsMklZbmc4THFuT3Z2ZVNja2pzTE5FV19TN1dQcXlfV19GbGpiU05WWFhCWkhrUTZkOHozRDRKNHl4cTVuWmJSdHNoQWxod29EYk1zODVQ?oc=5",
-"o": "AI Weekly",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-12-14T12:29:43+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "82fd73ab1852",
-"t": "A Book That Says Forget Tech Regulation, Dismantle Capitalism",
-"u": "https://techpolicy.press/a-book-that-says-forget-tech-regulation-dismantle-capitalism",
-"o": "Tech Policy Press",
-"lane": "news",
-"at": "2026-12-14T12:24:42+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "3c4f727e6ce8",
-"t": "BizLex Daily Brief — Monday, Dec. 14, 2026 - Smiley Pete Publishing",
-"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Od0pGWWFlZXVpWFBTSkJEaXNjZTRuZWdaR0JBSGl0cE1VYzhwNURuZWp6WTBZSllURmw5UEdEUTE2akx3ZnlZbUNudmdRREpPNzlacTlfcC1GSHpkVEJvOVVVeFlWR3JwTUV1Yk4xbFJnYmVMYXR4WWRUOA?oc=5",
-"o": "Smiley Pete Publishing",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-12-14T12:23:38+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "cc52eaeb232c",
-"t": "Silicom Director Sold Shares Worth Over $1.1M - TradingView",
-"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdm1BcFVaZVNhbm1NWFFqano1UktHckNrZlU2VUc2Y2NOSEQ1Q0tDLXJnT2lCbVRVQzFzRXpVajVOSG4yREVsZWZ3ckZHaXRzX0h5THF5emdoeTdLVjRDX2FkZFlVb0hTYUFNTFc0WTVKZDBwSGJrZEs5UDd0QXRkeEhHWERxOTZtWXRBU1FpX1YxOUt2MEJlU213aF94RjByRC03WDljTHRtUQ?oc=5",
-"o": "TradingView",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-12-14T12:20:00+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "89c6f7ce9eac",
-"t": "Factbox-Top cases on the US Supreme Court’s docket By Reuters - Investing.com Australia",
-"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTkN1S3ZPTkFlY3RZaVhYTTRFNS1MdzhHTjI5QzRzUFd6T1JROGFtUzVVSWRjM1RFTHloN204WTR6MEhfMDlLakswaW9EZEc0QnVFTWhnM2hlNVhjNVhreXpBVGJNN0xLajgwdk9KR1FNX0VzTmhaRHR2ZG5qVXRFSk5FMEZraFBnUzZYaHkzN1hHdExmZ052WWdVLW9sSlB6dHJDa1BpWQ?oc=5",
-"o": "Investing.com Australia",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-14T12:18:30+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "202dd9d3d89e",
-"t": "IndiGo Cancels 12% of Flights After Worldwide Microsoft Azure Disruption - homeland411.com",
-"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMjlOemllVXIzbzF4aWFfdjRnam8zT05JVkFGbk5wWXNROWlaOGM3WGFEYVFPSldKYUF1SEh4NzgyaHZhNklZaS1vX2pnc3lCZTh4UFBrQ19NUHJjeXhjX1Ywc3Zxa3JNNXRUdlhmYVQwaTF0YzN1bFZFM2ZiWTFsaGRPeTRzbVJFcUt6Rzg3NUptUVVHRHFOWmVCNVY?oc=5",
-"o": "homeland411.com",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-14T12:17:53+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "54b212e8f04a",
-"t": "Serica to Become a Top-3 UK Oil Producer After BP Deal, CEO Says - Bloomberg",
-"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWHg2a2lQS1gtRjdNRUFvRzNlYV83UElTSUJtallzd0xKSTd0UFR2TEZPVWFjSmdQa0dIR3Zaa2p2WWFFejJUbFQ1NUhzNFU2TUVBemo5Q0ZseF9iX0NhWU5DcUFOX19TbGNwNnZjUWt5Z1hYWVVxamk3ZUo3bEZSdzUzSXJtRk5ibThDbkh2M2VFTlFzei1hRzRfSTQ2RkFnU2NrS24yWkZIR0VmMnJpbmFjTmU?oc=5",
-"o": "Bloomberg",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-12-14T12:16:25+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "c55fb5ebb7d2",
-"t": "Kroger faces federal probe over foreign hiring after layoffs - HR Executive",
-"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbXRENzZvNk1BVGJobFc3RjhabUt0Y1JJOVc1RzNDc1ZhY1ZOMUVWRnJlYlh3bUtzakR4eXVTLXBnSzBPQ2Z5VkpiRDFxVU1XbWxpU0pKOHBfbmhhRG9JQXBfcU5sRGRTVGNiZmRJRldVLVoxSGgtTUNJSVozQ3pMaEJ2VEVhMFRmTmluT2dn?oc=5",
-"o": "HR Executive",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-12-14T12:14:22+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "2cb4b34d7ebb",
-"t": "AI and automation take center stage at Viet Nam Defense Expo 2026 - en.qdnd.vn",
-"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcEV4UDlhLWwtQjZDQnlFYTRTWEZpR1NBQjAyQ1MwTW91dHhUR1JMaE84NEdBUWJQVmJaTGRsZ1ozZ05oU1FrZ2xNb21KSGk3bHdJUElLN1hMNE1FcW9CWV82QUJEQTRiQklqRzU2MnliT0Q1XzNjeVZOclhuVlI5TllzWmdIX0RqREpjWU5ONmhhSHRtVndDbUdCVVMxd0JfSHdFNWFELVg?oc=5",
-"o": "en.qdnd.vn",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-14T12:13:00+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "20a0c0998bfa",
-"t": "Butte County Changes Data Center Ban Approved by Voters to Five-Year Moratorium - Dakota Free Press",
-"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMWtTQUUyNUk4cTFMZW8yempsTDFCOXl2QVFrSGdLN19ZU3dfM2NuVnNUNDhpZXdOcXZway01Z2NqdThxR2U0bWlnVjNDbllScmktc1RTeUVaLWczMERkQjZYUW1JY1BydjVtWlFuZVdObGZaSnBvOGNXbWZ4d0lZRV9QTlBNRGlZQmJFRVBMUWpqc3k1TFRzLWZkWHYxNlpIbWtQbC03UWRhT2huLUZETGpPV1MxLUlKZTl3?oc=5",
-"o": "Dakota Free Press",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-14T12:12:23+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "47503b2fe1d3",
-"t": "The people who really write the rules on AI - tovima.com",
-"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdEs2YldtN3pDMENPRGQtVWRjeHhPbVAxU0Nwa294MExSczB3QkdUNnFkR2JaczZ6T0oyMklaV3EwZ191UW12eE1ndkZPdXZ2U2ZQU09PXzB4VlNTVEdJMFFMNWVMcGVvQXNlY2ltWU92aGRNdTFUdC0xTjF6am9fbGlrWkY3Rm95eVIw?oc=5",
-"o": "tovima.com",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-12-14T12:11:23+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "e89075f55d9a",
-"t": "Push for Data Center Moratorium at Home Conflicts With Crackdown on AI Chips Abroad - Bloomberg",
-"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSVJIZTlIN21LTm5vaFA2ckQ0Q0piSlQtbEZHam5RdHc5aVpENGlUUjlQQzdOUFNGc3B5R3JOYmxzRU5ldElHWDl2QVkwWUEzLTFTNm9RcFljTWhlbjZ5Ti12YXY5NlIyeFNveDJ3X3pDX1B2dUQ3d3FkRzVLTEtyRjRjLWcxZHVYNUdCajQ3YjhjOGVVa2FMejN5LTdjTGdYalFHVWR0cHk?oc=5",
-"o": "Bloomberg",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-14T12:02:00+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "0348dc772cce",
-"t": "AI vultures devour remains of bankrupt companies and feast on employee data - Ars Technica",
-"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ2hRX0I4SWFNd2ZsNXV0eWxxcVhWd01wUHNxeW5VdVhqTVVrNXZCamdwc1laOGNXX1B6M0FFN2lULTNqWEpVRmVwODhxdl9SNE53NFZtZG1RMXpzSkJQSXBWN043c1RrWER1VkVlNFRxQWZHaG5jWWtqX0lPdklwQmlsQUFBTlFJSkpDTjNZMGJ4R2g1UzB0NWczMzlQOHNOUlhRcjVsU3BPYl8zZGg5YVlrRHBzWkQwRGtoag?oc=5",
-"o": "Ars Technica",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-12-14T12:00:59+00:00",
 "seen": "2026-12-14T18:00:26+00:00",
 "status": "unverified headline"
 }
