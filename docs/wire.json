@@ -1,8 +1,199 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-17T10:27:51+00:00",
+"updated": "2026-12-17T16:51:46+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "d2fcccd3b539",
+"t": "FCC Launches Proceeding to Prepare 7 GHz Band for Auction",
+"u": "https://www.fcc.gov/edoc/428422",
+"o": "FCC",
+"lane": "agency",
+"at": "2026-12-17T16:51:46+00:00",
+"seen": "2026-12-17T16:51:46+00:00",
+"status": "unverified headline"
+},
+{
+"id": "8a67eea511ec",
+"t": "FCC Reviews Framework for Foreign Satellite Systems Operating in America",
+"u": "https://www.fcc.gov/edoc/428424",
+"o": "FCC",
+"lane": "agency",
+"at": "2026-12-17T16:51:46+00:00",
+"seen": "2026-12-17T16:51:46+00:00",
+"status": "unverified headline"
+},
+{
+"id": "129bf9ecb85e",
+"t": "FCC Establishes 'Light Licensing' Framework for Spectrum Sharing",
+"u": "https://www.fcc.gov/edoc/428426",
+"o": "FCC",
+"lane": "agency",
+"at": "2026-12-17T16:51:46+00:00",
+"seen": "2026-12-17T16:51:46+00:00",
+"status": "unverified headline"
+},
+{
+"id": "a064ca5beecd",
+"t": "FCC to Modernize Radio and TV Broadcast Ownership Rules",
+"u": "https://www.fcc.gov/edoc/428428",
+"o": "FCC",
+"lane": "agency",
+"at": "2026-12-17T16:51:46+00:00",
+"seen": "2026-12-17T16:51:46+00:00",
+"status": "unverified headline"
+},
+{
+"id": "a4e4fbe32740",
+"t": "QuantumCT purchases $15m gate-model quantum computer from D-Wave",
+"u": "https://www.datacenterdynamics.com/en/news/quantumct-purchases-15m-gate-model-quantum-computer-from-d-wave/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-17T15:57:38+00:00",
+"seen": "2026-12-17T16:51:46+00:00",
+"status": "unverified headline"
+},
+{
+"id": "8a7f7aee2279",
+"t": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+"u": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-17T15:15:08+00:00",
+"seen": "2026-12-17T16:51:46+00:00",
+"status": "unverified headline"
+},
+{
+"id": "695fec034297",
+"t": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
+"u": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+"o": "TechCrunch",
+"lane": "news",
+"at": "2026-12-17T15:14:50+00:00",
+"seen": "2026-12-17T16:51:46+00:00",
+"status": "unverified headline"
+},
+{
+"id": "5f3f3dd30546",
+"t": "Loudoun County rejects proposed substation for Stack’s planned 144MW data center campus in Virginia",
+"u": "https://www.datacenterdynamics.com/en/news/loudoun-county-rejects-proposed-substation-for-stacks-planned-144mw-data-center-campus-in-virginia/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-17T14:46:45+00:00",
+"seen": "2026-12-17T16:51:46+00:00",
+"status": "unverified headline"
+},
+{
+"id": "352bd04d16d3",
+"t": "Entergy Louisiana secures approval for seven natural gas plants to power Meta's 5GW Hyperion data center campus in Richland Parish",
+"u": "https://www.datacenterdynamics.com/en/news/entergy-louisiana-secures-approval-for-seven-natural-gas-plants-to-power-metas-5gw-hyperion-data-center-campus-in-richland-parish/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-17T14:43:48+00:00",
+"seen": "2026-12-17T16:51:46+00:00",
+"status": "unverified headline"
+},
+{
+"id": "d98c24c54f1e",
+"t": "New York City Council votes on delivery bill Amazon has fought for months",
+"u": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-17T14:39:23+00:00",
+"seen": "2026-12-17T16:51:46+00:00",
+"status": "unverified headline"
+},
+{
+"id": "a84452443ed3",
+"t": "Major European regulatory probes into Big Tech - Reuters",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmJxNXR6dk9QS3ZSUU9vV0dENm04RVM5b1FtTWNsUjY5cjhLaHlJZ05wYURGYVVSbTUwRGo2d3YyRGQzUWZJVUxNUHhxbE1ZVUo2UjRfZGN4MXNtZi0xd0poT09XQlNMeUdEMjd5WUl6clFDOFBFYUw2M3UyN0ozMDVQak1RNGwzOFowNVEzVQ?oc=5",
+"o": "Reuters",
+"via": "Google News: reuters.com/technology",
+"lane": "search",
+"at": "2026-12-17T14:05:57+00:00",
+"seen": "2026-12-17T16:51:46+00:00",
+"status": "unverified headline"
+},
+{
+"id": "a8cde5b0fd0c",
+"t": "TikTok fined €1.9bn and told to stop 'addictive features'",
+"u": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+"o": "BBC",
+"lane": "news",
+"at": "2026-12-17T14:03:48+00:00",
+"seen": "2026-12-17T16:51:46+00:00",
+"status": "unverified headline"
+},
+{
+"id": "29cdb13d52b1",
+"t": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
+"u": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+"o": "Wired",
+"lane": "news",
+"at": "2026-12-17T13:10:27+00:00",
+"seen": "2026-12-17T16:51:46+00:00",
+"status": "unverified headline"
+},
+{
+"id": "08f2e8ddc01e",
+"t": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
+"u": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+"o": "The Verge",
+"lane": "news",
+"at": "2026-12-17T13:07:21+00:00",
+"seen": "2026-12-17T16:51:46+00:00",
+"status": "unverified headline"
+},
+{
+"id": "35d9adbebbc4",
+"t": "Dozens of data brokers broke California’s privacy law",
+"u": "https://themarkup.org/privacy/2026/12/17/dozens-of-data-brokers-broke-californias-privacy-law",
+"o": "The Markup",
+"lane": "news",
+"at": "2026-12-17T13:00:00+00:00",
+"seen": "2026-12-17T16:51:46+00:00",
+"status": "unverified headline"
+},
+{
+"id": "a0d9d81e2c74",
+"t": "How we tested California's data deletion request tool to see how data brokers responded",
+"u": "https://themarkup.org/show-your-work/2026/12/17/how-we-tested-californias-data-deletion-request-tool-to-see-how-data-brokers-responded",
+"o": "The Markup",
+"lane": "news",
+"at": "2026-12-17T13:00:00+00:00",
+"seen": "2026-12-17T16:51:46+00:00",
+"status": "unverified headline"
+},
+{
+"id": "7a91fb26cfee",
+"t": "Microsoft data centers in New Jersey and France face lawsuits",
+"u": "https://www.datacenterdynamics.com/en/news/microsoft-data-centers-in-new-jersey-and-france-face-lawsuits/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-17T12:40:36+00:00",
+"seen": "2026-12-17T16:51:46+00:00",
+"status": "unverified headline"
+},
+{
+"id": "21aeabc8aafc",
+"t": "Grid management firm Camus Energy expands partnership with Pennsylvania utility PPL",
+"u": "https://www.datacenterdynamics.com/en/news/grid-management-firm-camus-energy-expands-partnership-with-pennsylvania-utility-ppl/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-17T12:20:30+00:00",
+"seen": "2026-12-17T16:51:46+00:00",
+"status": "unverified headline"
+},
+{
+"id": "5b16ac180105",
+"t": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+"u": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-17T12:17:23+00:00",
+"seen": "2026-12-17T16:51:46+00:00",
+"status": "unverified headline"
+},
 {
 "id": "00008ea992cf",
 "t": "Stellantis falls behind Renault in market value after 72% stock plunge to post-merger low - MLQ.ai",
@@ -86,6 +277,16 @@
 "lane": "search",
 "at": "2026-12-17T10:00:00+00:00",
 "seen": "2026-12-17T10:27:51+00:00",
+"status": "unverified headline"
+},
+{
+"id": "7d26ee8af245",
+"t": "Four states are suing AI giants. New Mexico's attorney general explains why",
+"u": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
+"o": "NPR",
+"lane": "news",
+"at": "2026-12-17T09:26:44+00:00",
+"seen": "2026-12-17T16:51:46+00:00",
 "status": "unverified headline"
 },
 {
@@ -648,6 +849,17 @@
 "status": "unverified headline"
 },
 {
+"id": "9af1c73f578c",
+"t": "States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5",
+"o": "The Washington Post",
+"via": "Google News: washingtonpost.com/technology",
+"lane": "search",
+"at": "2026-12-17T03:10:51+00:00",
+"seen": "2026-12-17T16:51:46+00:00",
+"status": "unverified headline"
+},
+{
 "id": "63b5af65199d",
 "t": "Google agrees to record one billion dollars settlement over children’s AI privacy - Telangana Today",
 "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVWwzZmlPTFllVUtQTnhHOEVBY2hlZk5NRHVRUGoxRDI2RzRBWXBMU3dTMmp1cl8xbElrejY5Rmx6dHM3V0F4UTJONjRJMjBzai10TFdDcG5McjFaVkpwaVJDU3RhamNzS25RRmVLTjhBVm43MWQ3d05mSnluWmRLSkVwbG5UMHp4RkpLUHEtM2p1TE1SWjdheENQNWJFNkIxUFp1Y2Q1RWZxRERDZGJWWE5KVUEyZw?oc=5",
@@ -840,6 +1052,16 @@
 "lane": "news",
 "at": "2026-12-17T01:22:57+00:00",
 "seen": "2026-12-17T03:31:07+00:00",
+"status": "unverified headline"
+},
+{
+"id": "79b4c1af71d8",
+"t": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+"u": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+"o": "BBC",
+"lane": "news",
+"at": "2026-12-17T01:19:32+00:00",
+"seen": "2026-12-17T16:51:46+00:00",
 "status": "unverified headline"
 },
 {
@@ -1410,6 +1632,16 @@
 "status": "unverified headline"
 },
 {
+"id": "f92e4d1b4740",
+"t": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+"u": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-16T21:58:12+00:00",
+"seen": "2026-12-17T16:51:46+00:00",
+"status": "unverified headline"
+},
+{
 "id": "f2371aafe01a",
 "t": "Tulsa City Council slows data center zoning update - Tulsa World",
 "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdkNJMTFIaFh5TjdmLUlFQTlIMlpHMzg5czdzVjdyTzd6R25uVGJWcE9IQngzRFhiY2tzQ3IwWFYxZ0pPcV9zN0k3RnMwWUhpejZOOEt2OXlFZDJwVEpsc2ZWa05QclZFR1lwWDhrU1dPQmZVRElmaWkyUmZwM2lKRHRkRjFjSTRxWFRjUVc0MU0xZ1JwY3NOZ1JfXzlRRFVPUzZRWl9n?oc=5",
@@ -1729,6 +1961,16 @@
 "status": "unverified headline"
 },
 {
+"id": "4778e4247017",
+"t": "Apple announces $8.5 billion deal with Micron for memory",
+"u": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-16T20:48:55+00:00",
+"seen": "2026-12-17T16:51:46+00:00",
+"status": "unverified headline"
+},
+{
 "id": "57e55e4fa5c8",
 "t": "State AGs say they don’t need new laws to rein in frontier AI",
 "u": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
@@ -1920,267 +2162,6 @@
 "lane": "news",
 "at": "2026-12-16T19:52:43+00:00",
 "seen": "2026-12-16T23:35:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "61928550e0d7",
-"t": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-"u": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
-"o": "CNBC",
-"lane": "news",
-"at": "2026-12-16T19:46:38+00:00",
-"seen": "2026-12-16T23:35:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "ad56a59a277b",
-"t": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
-"u": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
-"o": "CNBC",
-"lane": "news",
-"at": "2026-12-16T19:42:05+00:00",
-"seen": "2026-12-16T23:35:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "d19b8d274170",
-"t": "Report: New York limits on data centers cost money - The Center Square",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTkVmWmduSGdTd0ZPODJiTzB1ZjFKbS16WkU3WGhaQ194Z0NEN1laNlgtOW9uWmtUcktnREFiZjFQMG1zNzFzcXkwQ0RJYjZoZ1dtTDhVQ2t0M1E5UUQyZFZ2VzFrUmhZVGtsQ3RsbTZfTy1tZ29sMWxwYi11QkZub1pFVzhMeG1lQ3lFaGVOYUtMV0NF0gGaAUFVX3lxTE5SRUdPNkNiSjkwY1o3R2JBdmRIbVlsbFZZbWk5dF9xXzNqekNES1dSZ0FhcU9HU0hWTWNrekdSTk1xQU82TVNvd3ROcF9peThvdXJyWmNjWGVmQlhWU29PaXZoMXhRd1BxUVhLbDM0ZTNkY2dEVEhRTlFPalZTQzN2a21ncFY4TEFFMFFFel9KaC1YNFZTZWx0bWc?oc=5",
-"o": "The Center Square",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-16T19:42:00+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "89beb90140bf",
-"t": "County’s Data Center Pause Stops at the Town Line - Tri-State Alert",
-"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONzJILU1GYUhBTVdWb3VTVFVzSEQ3c2NpS1I2TGNVSm1SenVHV2pIWVJWcDgzVmNTcld6LXpwcm5xbHpmZEtCV2llQ2VqcDl2UkdfSnViQmdrQnVudm0yajc0SGVCWk9ZUzFySjBodFdQa0pNaGZHdExFcHFZQWRNcHlWQzY?oc=5",
-"o": "Tri-State Alert",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-16T19:40:47+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "5aba7b84550e",
-"t": "Google says it will let schools using its search tool opt out of AI following a $1B settlement - KSL News",
-"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcU9HbE0tU3lvYk9NRHE2MnJYdFdSTTJScnR3R1lKWENhYm1nQ21vVVlSRUNJYmRkd2ZlUUFBTTFJQmVCOGFrN3RLMXg5TVc4RmVGQkNIdTVPbHVGZTg5NXFWaFEySHFOWlM0ZGNSUUJsMlEwLVpFSmFsNEFFSXVNTDF3MTJHVFNKazBjMkRzZWpMd1NLSnRBeFd5OVhBQzNMcW52Uy1pNG9udk82SS1ZOXhqZlNmN2tXajQ5aEVfMFFnT1FpYkV6czdn?oc=5",
-"o": "KSL News",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-12-16T19:40:47+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "90955f7c54df",
-"t": "Texas OKs Chevron gas plant for Microsoft data center - Transport Topics",
-"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Sa2FTVi1ybWk3dnNFLU5kX3BnUWpTWGQ2enhKQ2h4VC1GNGJXQU5xanJsUUtLNXpVQm9kRy1FZEFRbUtwSGF2UG5ENk4xRzlIX1lpSFFFRnBXbGNxZHkwRXRYekdUbUp2eW1OOFViWjFLbWM?oc=5",
-"o": "Transport Topics",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-16T19:40:00+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "b33cf9d9c511",
-"t": "Officials OK zoning regs for data centers in rural Dickinson County - Radio Iowa",
-"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQREoxZzBJbFdJaTZxRGtEYzd5cW9YWENfN0xqVFZYR0FsdnhIWmphYVdLTzAtVS1LY3ZISVVIdkQxblJBa2JvSEttZkQ0VmcyZ1gtZW8xZXRZbmZLSzE1b3NXNzBDLUc5bGs2d2x6UUY1cTdsQjZ4V1NsWi1yVFFFWU1rcm0yc21weWZGazlGRGZyRHFWMFk5REEtQTI5XzNHVjZfVjZxVU0?oc=5",
-"o": "Radio Iowa",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-16T19:37:02+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "afec319b8dd0",
-"t": "Google To Pay $1B In Record Children's Privacy Settlement: FTC - DailyVoice.com",
-"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcTVEb3RZUjMzTkNsMC1hYW5CNjM2SC1YMk1pZ2dtR0NSaFVoM25Kak16dlllQUdwaGFERmRpeUZ1YWFrdXVNM01tWVpBdjZJeFhIREFFR0NUNWFKcGtneGstM0dTVXpkcTNJOFNpVjRHeU5iWEdldEtYbXBpb01XdzQ2N1VXRUZxVGhZUndjR2t1Zw?oc=5",
-"o": "DailyVoice.com",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-12-16T19:28:27+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "c2dbc2858dcc",
-"t": "Google settles with FTC, will let schools opt out of AI mode - The Hill",
-"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiOGFrTFpLWEtZZ0htRTlmZnhQNE9EYWVidlY3NUg4REFrQVlwWGhtellidDk5T3BGaER6N3JoZjUwcEJhZjlBWGtaZFZiM3dKajlSNWtQN0hDTlFtZWZvck1sT09wb3p3ZWV2aUtYNU1aRnpUMW1pSnJRbEdOQdIBgwFBVV95cUxQRUc0all3SXlWOTA0UWdEaVZfRkEwODVINXl0bmlBWENoQ3ZrcVJURURhQ0xfSFhkdHJxS1BiaDA1aW5DVFpxdGRiVUxBajJQcVNFLW1sOWxvbkJlNU1aUTNGdU91YTRrTU1YRVI2OERxc205b1JlbF9rQmRPZmJ4TWxWQQ?oc=5",
-"o": "The Hill",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-12-16T19:28:00+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "e91a18654632",
-"t": "Developers of data center in rural Lehigh Valley community put forth new, smaller proposal - The Morning Call",
-"u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV29wMGFqRXdPZ2szNDBGYmFCWGY3cXFTbGFrdWpTNGNpSzN0WmhaU2M4UGRFM3VwSkFYNm9wZWJnWEFlclRGNWVIRUY0WDg3S3huazRVaUdKN25nVmZ1bnBCOHJfWG5vOGxiV3JaMEY0UzRqdlFxRlB2QWdZcGI1MjR5ZDJNTU5ES3VpMVVJRGpSSGxZMnFQQnZYNVc5OTFoR0djZnhKOEdubmZvVDB0ZGtMT0w5ZFZQX2EteW1qN3Y1V0ExckJmRTNkc2VaUk9uNzNneWgwcnFXTmxHYzQyYU5Ka09VWlRfcXhYYw?oc=5",
-"o": "The Morning Call",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-16T19:26:02+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "e481ec9e5fa1",
-"t": "Investor Alert: Rocket Lab's $8 Billion Acquisition of Iridium Communications Just Received FCC Approval - Nasdaq",
-"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTGVHVWJNY1RKaTltYTQ3WU43MDB3TWg0VXJQMWhxRFhfWlhMekZmeGhQb194TzJCaHRaNE1WSXNRU1RiVXQ1RVV6cV90OEZReV9xQTV5czdPNThSQ2tfaV81MEpDMklGOFFlUU9QczlIaENzcDNibEc3YVQ3SnpUNHluQ3BTak43WFg4azFqclN5cHpPclM1UlRIbHJiYThpSVZjNmhhQ1RoRWtJZWtXMURJaHlYdENGTmY3S2V3?oc=5",
-"o": "Nasdaq",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-12-16T19:25:00+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "ac115d22468a",
-"t": "Snohomish County Council Extends Data Center Moratorium Through Mid-2027 - Lynnwood Times",
-"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iVzRwVlpuSVJFRVlUR2h0cmE3RGtVc25Lc0p3STlGWWJKa0lrNmlUaFJiM2pEa3VGbnZtZjUyaEZfVlF2bm1iU1JQdGlDb2pNeEFZSnZsOE90bkpJeVdnTzY4QTYtUGpEVkZMVQ?oc=5",
-"o": "Lynnwood Times",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-16T19:20:54+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "6227bdc5c3e1",
-"t": "Dems File Bill To End Data Center Tax Break And Tax Them Like Other Businesses - Cowboy State Daily",
-"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYnFJTmx5S1A4R0dNWW5pWVFmR0Z1cVRfZ2M2NGFpMkNNbktUb2dJSTc1MXhnYlRHcjMtUGlMVF83TEs4RUFjY0N0NTN6M3pCUkxZLVFnTm1CR2hoU2dBMXhBQVZMRUF4UEx1NEFwODFqS1BKUzRZcDM0U2FfSVFEN2FKUzZ2SEdmSFJsU1hhTHJ1cUVJUFZXdmstVDdseDRpM3ROd2xRWXloM1o0VVl6dnFUZzZka2kxZGlV?oc=5",
-"o": "Cowboy State Daily",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-12-16T19:18:00+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "30966adc0110",
-"t": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement - Yahoo Finance",
-"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWowZDEyLXlpcDJHUXhLdmFNUTViVUlxdmlodlBoR21ETTNmc0k5ZmVlRVVNY2E4M2hqMVpEcFpLU3NHbzdhR0luRDQ5V2JjaFhELUFvT19YTDZGQmM1N1g3WU9NbFZZNTdfa0xIWnA0Nmd5amlzd0ltdW1BdTFHbVNrcFF3Uzg4VzBJUzkwVHNKV1FmM2lRNFB3?oc=5",
-"o": "Yahoo Finance",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-12-16T19:11:29+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "0f0c0fb8ebca",
-"t": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
-"u": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
-"o": "The Guardian",
-"lane": "news",
-"at": "2026-12-16T19:09:31+00:00",
-"seen": "2026-12-17T03:31:07+00:00",
-"status": "unverified headline"
-},
-{
-"id": "06f4a8557a69",
-"t": "Building responsibly, together: our 2026 Sustainability Report - Meta Data Centers",
-"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV25JYzFvcG9HUkE1NWJlTGpqSGNTRGZwVXNBczFraGlsVHJ1T2ozNVBOOGFVX3dsSjJqM0t1dXpMSmRfUGg3S2Nnb3VqSnlnX1hpbUZIcnZRSVB3cjNlTnQ5N2R1b1hLZWxEdFdRYlA2MzRDWHdZT2cxTEFrbXk0NDMyMWw3UEx5dlZpRmYxWUFFZGprSHNV?oc=5",
-"o": "Meta Data Centers",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-16T19:07:42+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "5688ac6b400a",
-"t": "Opponents rally against Entergy Louisiana power project for Meta data center - KSLA",
-"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ0NVYzJhWXJGMkRXdUxNUmt3NF9uX0NhWGJUQXVYeUZyck9razdQZmxMS3FYcFV0TV9xclI2LW5YQ19MNWZNbGcxcmtBbms2cVNWOGFsc01fN3RNcmhyNFByZ19wU3FVbEJEYldsZ2t3YVFaZk5PUUJmQjEyTnphVEFELVc4Wm9JRV9XX2pXX3NvVnZYZDByWDRuVHluYUVscXVNdzBjY1fSAbwBQVVfeXFMTnlWeFkxZkg0dzVHcGlTSWlVTVNaRl9fMFlsNEpHdHpHNG1kZUlFUFpZWEtkWFRKLUgwY1RQYVFrRE92dDBTU3czR0FYd0JNYmZRU1FyanNqcXFqZFNVVU9BX21LeHl3V215Q1VDaXIyaDFnOHNMNkx6UlhpanhBZHlMSjdudUJ2OHlJaXpraXpFWTgyb0dfOGtER0xkZUE0YVpjS0Rwb3pLMFJZM0txQVExdkgxZ2ZCcHpHZlU?oc=5",
-"o": "KSLA",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-12-16T19:04:00+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "e38196a347e3",
-"t": "AG Opinion: Hood County Cannot Impose Data Center Moratorium - Texas Scorecard",
-"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWQ4LUN6TnlyTVNSb0F2aUE0RGpta2xmd1BJeFdSQ2cyNVJBRE5aMUg0ZW9pa3EycTlkdzVlbzVFVEpHN1l3SGpxdGhfMkZfNWZFcFgzX2RBZlRVeEx0cHFLVFRlbnlyYUJVZUFHRE5ieFhLOUlKOWprWnBLTUhGRzRUYmg1eDdBb3lLXzVNcGZOMzFjdWd6Vg?oc=5",
-"o": "Texas Scorecard",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-16T19:00:37+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "202a83acc084",
-"t": "Google to let schools turn off AI search results in $1B FTC settlement - NBC News",
-"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ21HRFRaOUFoT1ZmWU42MGRWT25kQkc4LXlQWlRiNDJGbzRBX1pLZktBWC1iWlphOHJTdkV5Z1d5X3dEN0o2REt4SmZ2Y3BMSUFBU0pJXzdMMUxyY25MS3hNWmFfdGJVRTRMRjA2by1zVkFGTDFLd2NHWXJVc2RldkRfcnZmNV94UGNOb0hfc2xTaEdiRzMzME1tWlBiVlJkUjVXWVplcFVZZGpzTklpbk55cWlNWnd1YmpnNQ?oc=5",
-"o": "NBC News",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-12-16T19:00:15+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "0321f7d568a5",
-"t": "Data center moratorium extended to two years in Calvert - SoMdNews.com",
-"u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOV82ckNBM0ZUcVM3SkNfT2dWZDhxdWFqTHFkVnpEWmhGQ3Q0am9hN3dtV3dUY2d6aWF4Q2pMUGROUzMydFE1OFRGUU1XemE0QXBvdU1JSE40YzdqWXI3ZUJFaWVYV0gzWjIyN25aVXhKWmFwa3pwbW9MdVBPTk5rbXZxcXlCRF8wamUzLVB5ZXZVS01INUd5MWVZY2kta1c0TUFORmp3dXhGWDRFajE2bG1taXZNaHFDVGJoTXhTa1hFdjJHTzdsQjg0YjZidTRMZFhUZ0pqS2M?oc=5",
-"o": "SoMdNews.com",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-16T19:00:00+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "7a3ef1ecb3d7",
-"t": "Google agrees to pay FTC $1 billion, let schools turn off AI mode for students - Yahoo Finance",
-"u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ2lnWW9NVVlvdF9XdUo0UzQ1SVR3NEc2eElnWU52T3lxRk9BR04teWNJSVA3blJUZG5CdGlIcjk1VWt4d0MxN2NRQjJCemRGSzg1U3RiLTFEMFlIWkdzOUJLMnoyQ08xZ2E4bFJmNXpBZmZVOWdqQUdtUU9NdDZBeWh1MndTbERZQl9HY3JRUVVhM0ZYbXZtZEcxWGRMeDNRRXZyc0JNMjVGdXQ0ZWNnUmxsd2VaNVZITVFkbnJRUVE1LU1JMG1BUFRIREhvVWpEVnJRMl9aVQ?oc=5",
-"o": "Yahoo Finance",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-12-16T18:59:45+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "e5dadc0288b2",
-"t": "Illinois’ POWER Act stalls again. What’s next for data center regulations? - Investigate Midwest",
-"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZFVQQ3JxWEN3WlA5REtKUGtaN2VzOWJVQTh4RzhsN3QwS1dRS09oV3FfVW9EQ2JLRDVqMnNJS0wzUTdDYTg4QzEyZEZGNHdKVzZxN2tTTmZMNmczWks0aWxBVVpmNnR6VzdaaHJuU1BjZ2JyRlhabDMtOG4tRGZvN2xDalB2bUJWTXFfa1RaeWxMYTdKZGxLRU9JdGx5aEJVeDNWSGpBam9QQQ?oc=5",
-"o": "Investigate Midwest",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-16T18:56:07+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "ce6c1796eb61",
-"t": "Ramp's valuation soars to $78 billion as investors bet big on AI fintech - Reuters",
-"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUR3Nk5SQ1Q0eXFJR1RmMEl5c1FxcFp3d2VLZFFIcEhzeGg0LU1ibElXb0s5UFEtLVVMRDBWT3lkR3RJcXdYaFhLUFV5MXU2eHI2bld3bGNRa3IxM2NGdW1tQXI0MUJiTVRLWUdlc3Y5WmNtN09hTjRVM21hTFFxMHItSXVRZXY3TzV5MHluWTQyelBpYkZIc1NBWWFqcmJiLXd1ZlkxeUtHZFBH?oc=5",
-"o": "Reuters",
-"via": "Google News: reuters.com/technology",
-"lane": "search",
-"at": "2026-12-16T18:51:27+00:00",
-"seen": "2026-12-16T23:35:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "4675b2beda3c",
-"t": "Google to Pay Record $1 Billion to Settle Federal Case Over Violating Child Privacy Rule With AI Chatbot - Variety",
-"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVVN1NFc0U283MExQRDZaWWJHalFtZ1J3c0d3QmRHS3hKVGxPdWtVeURGUmV0UWo5eVl0ME5xSnRWYlBGZU1DbFppdFN3ako0N1JqRmRMeXRnYUM1Y1BIOEFGWWVtMElGT0ZlQTlENnc4SFlIV3IycXRUcjlzemdrSWF4Q2EtM2lnSHdEMklJd0pJdVF3YlpMOTdEX3FmOEVLMG9V?oc=5",
-"o": "Variety",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-12-16T18:46:00+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
 "status": "unverified headline"
 }
 ]
