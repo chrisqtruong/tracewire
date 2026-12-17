@@ -1,8 +1,58 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-16T23:35:10+00:00",
+"updated": "2026-12-17T03:31:07+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "f22f5ff953cd",
+"t": "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks",
+"u": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+"o": "BBC",
+"lane": "news",
+"at": "2026-12-17T03:28:01+00:00",
+"seen": "2026-12-17T03:31:07+00:00",
+"status": "unverified headline"
+},
+{
+"id": "d2530b1c9116",
+"t": "Floyd Mayweather sues 50 Cent over ‘troll’ Instagram post",
+"u": "https://www.courthousenews.com/floyd-mayweather-sues-50-cent-over-troll-instagram-post/",
+"o": "Courthouse News Service",
+"lane": "news",
+"at": "2026-12-17T02:35:28+00:00",
+"seen": "2026-12-17T03:31:07+00:00",
+"status": "unverified headline"
+},
+{
+"id": "c791c6e17cf0",
+"t": "California court to weigh US jurisdiction in lawsuits against OpenAI over Canadian mass shooting",
+"u": "https://www.courthousenews.com/california-court-to-weigh-us-jurisdiction-in-lawsuits-against-openai-over-canadian-mass-shooting/",
+"o": "Courthouse News Service",
+"lane": "news",
+"at": "2026-12-17T01:43:46+00:00",
+"seen": "2026-12-17T03:31:07+00:00",
+"status": "unverified headline"
+},
+{
+"id": "4f1457e28784",
+"t": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+"u": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-17T01:22:57+00:00",
+"seen": "2026-12-17T03:31:07+00:00",
+"status": "unverified headline"
+},
+{
+"id": "193de4c2c4b1",
+"t": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+"u": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+"o": "BBC",
+"lane": "news",
+"at": "2026-12-17T00:18:13+00:00",
+"seen": "2026-12-17T03:31:07+00:00",
+"status": "unverified headline"
+},
 {
 "id": "5b72f64f6fa6",
 "t": "What Stakeholders Are Saying About Modernizing Local Ownership Rules",
@@ -112,6 +162,16 @@
 "lane": "news",
 "at": "2026-12-16T19:42:05+00:00",
 "seen": "2026-12-16T23:35:10+00:00",
+"status": "unverified headline"
+},
+{
+"id": "0f0c0fb8ebca",
+"t": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+"u": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-12-16T19:09:31+00:00",
+"seen": "2026-12-17T03:31:07+00:00",
 "status": "unverified headline"
 },
 {
@@ -2034,72 +2094,6 @@
 "via": "Google News: contracts",
 "lane": "search",
 "at": "2026-12-14T13:16:02+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "c750bb600233",
-"t": "Samsung to Start HBM4E Mass Production in March 2027, Months Ahead of Schedule - TechPowerUp",
-"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeE1acjNDWEgtQWZRbGtPNFI0VEdlNHhkR3NiUFR5cG9UUVlZdnZmdENMWkNISUlUb2RxVDl6aFg5NHV1NXZqdDQxUGZGQTFzSXlfUEJSS3hKbFlnYWpZOTE4SXEySGM0eVFWekR2QkNnUExuZWl5anBrTVZJSmRYQmpFY0tlVjhpNk9lZXF5NlUxU2lTLWloODdTTkd5cXRxcmVua3lYd3dQN2t4TW9Da2o5UzNwUFnSAbcBQVVfeXFMTnhNWnIzQ1hILUFmUWxrTzRSNFRHZTR4ZEdzYlBUeXBvVFFZWXZ2ZnRDTFpDSElJVG9kcVQ5emhYOTR1dTV2anQ0MVBmRkExc0l5X1BCUkt4SmxZZ2FqWTkxOElxMkhjNHlRVnpEdkJDZ1BMbmVpeWpwa01WSUpkWEJqRWNLZVY4aTZPZWVxeTZVMVNpUy1paDg3U05HeXF0cXJlbmt5WHd3UDdreE1vQ2tqOVMzcFBZ?oc=5",
-"o": "TechPowerUp",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-14T13:15:20+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "5351d7c2ca14",
-"t": "Tarrant Runoff Winners Back Annual Home Reappraisals, Putting a 5-4 Board Vote in Play - The Texas Dispatch",
-"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUDQ1OGJ3V3VVWGpBSDltTl9IcVRQSDc3UGJIb0RXRURzemxYcmNTd0FLeXY4dUtsdnZHNzRVLVNZb3FEc0lDaFFCZU94bmF4clVzS2szQm44eHg2VVZpLXRCekh3NzhYZzBlbFJnS0pTbU9CbU9mbk10aThsV0lPNGxiUU1zZWdNbVJzS0hhLVVMVnczVS00SDhmbXI0UQ?oc=5",
-"o": "The Texas Dispatch",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-12-14T13:03:35+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "a841b111c341",
-"t": "Westminster looks to ban data centers from using water supply, even beyond city limits - Denver7",
-"u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWGFjX0FROWd0cjFKa0g1M2xZeGxDV1BxU2RXRkVrX2s4V3hEOEZsdUxydnZLWDJ4V0lleGJRVEcyZTZiTnctY0ROY3JJaklDLUVvWmJPU3ZOalZaZzN2Smg2djRHRU5qbU1FVHFjV1pfX2I0Ung1QmdBWnVLMmtZMWo3bnRRQjZydGpKVTRVYkxWZVR0SEtGV1hkaVZlbmZyQ0d1OWpuamVQMmlDLTJScTFfS0dxYkNvaElMRzE5ZWRJUHZmMkZzTk9BTFQ0bXJOT0tTZmJZVnZOSGIxTHN3a2Jabl9JenNYTXBN?oc=5",
-"o": "Denver7",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-14T13:00:21+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "773887c44cf3",
-"t": "With Dialpad merger, Ada eyes accelerating AI customer service – and a potential IPO - The Globe and Mail",
-"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRmNadlM4Q2tTbTNKTTgzcDdKUHZSV28tVFJ4ZlpxSUdtVHdmMDF5SG5xX1hlTHM1RF9EUkdXSmRicC1pRU9vZUpNRlRjdk9tVHBCdXdtYXZHY0t4ak5TaVRzRmZIQm5ZU2ZOOHEyQWJTWXhZWVhxTEczdU9hYlg3dUFUMEVVcEhTd3VBYVRVLXN5SFRGdjZvaVBlLUdmV1ZhSEV0dmlNMGxTMkdPcVR6aUY0bnJvTjFtemdKX3U2TTlUTWo1?oc=5",
-"o": "The Globe and Mail",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-12-14T13:00:00+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "dfb2d3665c7d",
-"t": "Eleven Democrats missed the vote on Hegseth | PennLive letters - PennLive.com",
-"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSFlSQ3p4UFRLcWJZQU8zWl91c0NCY1dmUGtSQVlSZS1aTWRuU216VjNvclBDVVZncFI1aE5aVk1aNmt1TW43a01reW5iSXlndzBwVmN5Z29feUJFckE3TWh6b2VjU1lsWkxLNWlfa2hRT0doamRhdW5MY2I0TV9sNWpXZ3NvSDVKQ01lUTJuV3c5N2lsZzZmR25FRTZOQjJuX2VqOEUwQ3hwdw?oc=5",
-"o": "PennLive.com",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-12-14T13:00:00+00:00",
-"seen": "2026-12-14T18:00:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "4d30eac38059",
-"t": "Diamondback Energy stock secures $1.5 billion acquisition loan - ad-hoc-news.de",
-"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSlFPUTEwUnM2a3ZycGpIXzNEXzZIa3dTWXdTOWVaMmtMbjBUd1RuNTlKVUhBYzNVT3l3djlkeUpMSXJvNWlJZjF4aDVnbjY2MElXWVBwbGR2OVc3UVlIb19CLURXSTJFaUMtUVFHZVJyUVR0blB0cnFLVnVJSlBpSTllYkFDVHJWZEttdjRuZDlfa21uNkdYYTZvSG9yVFAwMFVmRkswRVExVjNXZ2dER1BiUnpjbGc0aWZWdGdmazIydw?oc=5",
-"o": "ad-hoc-news.de",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-12-14T12:51:35+00:00",
 "seen": "2026-12-14T18:00:26+00:00",
 "status": "unverified headline"
 }
