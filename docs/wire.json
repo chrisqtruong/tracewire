@@ -1,8 +1,148 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-17T16:51:46+00:00",
+"updated": "2026-12-17T20:53:03+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "9810b52bc49c",
+"t": "FCC Streamlines Telecommunications Relay Services Requirements",
+"u": "https://www.fcc.gov/edoc/428434",
+"o": "FCC",
+"lane": "agency",
+"at": "2026-12-17T20:53:03+00:00",
+"seen": "2026-12-17T20:53:03+00:00",
+"status": "unverified headline"
+},
+{
+"id": "c2398513f6c6",
+"t": "FCC Proposes Stronger Robocall Blocking Rules to Prevent More Scam Calls from Reaching Consumers",
+"u": "https://www.fcc.gov/edoc/428430",
+"o": "FCC",
+"lane": "agency",
+"at": "2026-12-17T20:53:03+00:00",
+"seen": "2026-12-17T20:53:03+00:00",
+"status": "unverified headline"
+},
+{
+"id": "68f44d39daa0",
+"t": "FCC Votes to Modernize Intercarrier Compensation Framework for Voice Telecommunications Services",
+"u": "https://www.fcc.gov/edoc/428432",
+"o": "FCC",
+"lane": "agency",
+"at": "2026-12-17T20:53:03+00:00",
+"seen": "2026-12-17T20:53:03+00:00",
+"status": "unverified headline"
+},
+{
+"id": "1c4ccb042684",
+"t": "‘Like a slot machine’: EU fines TikTok $2B over addictive design",
+"u": "https://www.courthousenews.com/like-a-slot-machine-eu-fines-tiktok-2b-over-addictive-design/",
+"o": "Courthouse News Service",
+"lane": "news",
+"at": "2026-12-17T20:42:18+00:00",
+"seen": "2026-12-17T20:53:03+00:00",
+"status": "unverified headline"
+},
+{
+"id": "31b06414fa78",
+"t": "Interest rate spike, AI effects not disclosed in business development company merger: Lawsuit",
+"u": "https://www.courthousenews.com/interest-rate-spike-ai-effects-not-disclosed-in-business-development-company-merger-lawsuit/",
+"o": "Courthouse News Service",
+"lane": "news",
+"at": "2026-12-17T20:23:42+00:00",
+"seen": "2026-12-17T20:53:03+00:00",
+"status": "unverified headline"
+},
+{
+"id": "099b32500709",
+"t": "Senate blasts Commerce secretary over failures in Nvidia microchip smuggling scandal",
+"u": "https://www.courthousenews.com/senate-blasts-commerce-secretary-over-failures-in-nvidia-microchip-smuggling-scandal/",
+"o": "Courthouse News Service",
+"lane": "news",
+"at": "2026-12-17T20:12:22+00:00",
+"seen": "2026-12-17T20:53:03+00:00",
+"status": "unverified headline"
+},
+{
+"id": "314173d4f39d",
+"t": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+"u": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+"o": "The Verge",
+"lane": "news",
+"at": "2026-12-17T20:01:21+00:00",
+"seen": "2026-12-17T20:53:03+00:00",
+"status": "unverified headline"
+},
+{
+"id": "c235c5e15c41",
+"t": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+"u": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+"o": "TechCrunch",
+"lane": "news",
+"at": "2026-12-17T19:55:41+00:00",
+"seen": "2026-12-17T20:53:03+00:00",
+"status": "unverified headline"
+},
+{
+"id": "40c3cf6b0ec3",
+"t": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+"u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+"o": "BBC",
+"lane": "news",
+"at": "2026-12-17T19:29:17+00:00",
+"seen": "2026-12-17T20:53:03+00:00",
+"status": "unverified headline"
+},
+{
+"id": "26481c496ecc",
+"t": "TikTok fined $2 billion—largest yet under strict EU tech law",
+"u": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+"o": "Ars Technica",
+"lane": "news",
+"at": "2026-12-17T18:46:25+00:00",
+"seen": "2026-12-17T20:53:03+00:00",
+"status": "unverified headline"
+},
+{
+"id": "3f07ba8b85f5",
+"t": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+"u": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+"o": "NPR",
+"lane": "news",
+"at": "2026-12-17T18:25:13+00:00",
+"seen": "2026-12-17T20:53:03+00:00",
+"status": "unverified headline"
+},
+{
+"id": "8a351246812d",
+"t": "Nvidia’s board told to testify publicly about chip smuggling next year",
+"u": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+"o": "TechCrunch",
+"lane": "news",
+"at": "2026-12-17T17:42:57+00:00",
+"seen": "2026-12-17T20:53:03+00:00",
+"status": "unverified headline"
+},
+{
+"id": "ac2ea2e6fb07",
+"t": "Elon Musk denies claims that SpaceX is co-designing in-house AI chip with Broadcom",
+"u": "https://www.datacenterdynamics.com/en/news/elon-musk-denies-claims-that-spacex-is-co-designing-in-house-ai-chip-with-broadcom/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-17T17:00:38+00:00",
+"seen": "2026-12-17T20:53:03+00:00",
+"status": "unverified headline"
+},
+{
+"id": "1c738ae18879",
+"t": "AI threat to privacy attracts scrutiny in Senate",
+"u": "https://www.politico.com/news/2026/12/17/ai-threat-to-privacy-attracts-scrutiny-in-senate-01217202",
+"o": "Politico",
+"lane": "news",
+"at": "2026-12-17T17:00:00+00:00",
+"seen": "2026-12-17T20:53:03+00:00",
+"status": "unverified headline"
+},
 {
 "id": "d2fcccd3b539",
 "t": "FCC Launches Proceeding to Prepare 7 GHz Band for Auction",
@@ -41,6 +181,26 @@
 "lane": "agency",
 "at": "2026-12-17T16:51:46+00:00",
 "seen": "2026-12-17T16:51:46+00:00",
+"status": "unverified headline"
+},
+{
+"id": "c1f99d22ea66",
+"t": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+"u": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+"o": "Ars Technica",
+"lane": "news",
+"at": "2026-12-17T16:51:38+00:00",
+"seen": "2026-12-17T20:53:03+00:00",
+"status": "unverified headline"
+},
+{
+"id": "c71ffb6132d0",
+"t": "The long, slow boil of California’s rooftop solar market",
+"u": "https://www.canarymedia.com/articles/solar/long-slow-boil-california-solar",
+"o": "Canary Media",
+"lane": "news",
+"at": "2026-12-17T16:00:00+00:00",
+"seen": "2026-12-17T20:53:03+00:00",
 "status": "unverified headline"
 },
 {
@@ -308,6 +468,16 @@
 "lane": "search",
 "at": "2026-12-17T09:25:41+00:00",
 "seen": "2026-12-17T10:27:51+00:00",
+"status": "unverified headline"
+},
+{
+"id": "59d53dd8a1af",
+"t": "Former U.S. trade official discusses Lutnick's role in Nvidia and export controls",
+"u": "https://www.npr.org/2026/12/17/nx-s1-6081313/former-u-s-trade-official-discusses-lutnicks-role-in-nvidia-and-export-controls",
+"o": "NPR",
+"lane": "news",
+"at": "2026-12-17T09:20:14+00:00",
+"seen": "2026-12-17T20:53:03+00:00",
 "status": "unverified headline"
 },
 {
@@ -1977,190 +2147,6 @@
 "o": "TechCrunch",
 "lane": "news",
 "at": "2026-12-16T20:48:54+00:00",
-"seen": "2026-12-16T23:35:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "8104589a61e7",
-"t": "Quiet Employment Shock from AI: U.S. Companies Cutting Hires Instead of Layoffs - news.sbs.co.kr",
-"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13bWlNZVMzR2NsYmJ2bjg3OGhHdVFpdGx3ZlVqTTRQRjhMQmMxMHN2RkFxUHd3YlVVd2pNRExRMnZtdkIwYUNrZnU3YWhkV2Z2aUdxWU1yNy1GUUlPWlk5NS1pcENkZw?oc=5",
-"o": "news.sbs.co.kr",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-12-16T20:35:00+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "90b6577a9d3f",
-"t": "A hotly contested auction caps off a messy year at PJM - Latitude Media",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV2JVVUlqTlNYWmZrN1JualdKYUp4QUpDc1JrZ2I4cmwtTzZQX3VMV2g5SDRpTk5fRmNTRHgzalpvdFd0MkVUUTRZeFF4YTFJRjlqTk5jYVpSb2ktTXoyMmFDQUMyTEx2V21qa0ZNTGlwY2hEUmlhSDRaQmF0c0hwRnI0aW9OcGNMOGx0cEhjYjg4N0JW?oc=5",
-"o": "Latitude Media",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-12-16T20:30:18+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "2c0d7a5dc4f4",
-"t": "Two major silver miners agree to $2.6 billion merger - Dosya Haber",
-"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdUhRc3VhTE1NdGQ5aGt6SGVtRjV0cEZ4Q2JDUjhUUk04dGhQNG5kNm1RLXRmazdLVldGZFE2LVZVUzZZSXRWdW8zVWlZY2NYbTVPWGMxZndsUXVHaGtqOHFpNmVOeW5xbkZVRWNuWjBicUM1VExDTmtxbG9WVXJ0QWc5cGMySmoyR1NnaEtqY0IwRXFwbnhvV3JR?oc=5",
-"o": "Dosya Haber",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-12-16T20:29:36+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "73afcd4e70d6",
-"t": "L'Oreal-Giorgio Armani deal: French cosmetics group to acquire 10 per cent stake in Italian fashion house. - The Economic Times",
-"u": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNUnQ4UU80Q054dXpOZl96SnMtaVdVeWprS3lESnhJdzc2Q3NrNU03cGpxa2JucFc4ZUFOOVJBMXNDVzUyWXVWeVVPa1otR29TTUdpMWI2ZXhQNjg5NE02MEgzRU9NMDBldVh0d2QwMHZXdi1JSmdfYU5IVXRuUzFWWC1KMGJ5aUhaSGdqU3NlRXlKTGFGVlBSeTh1VmFYSUpYVTdqUVhhTURkZmhtMU5QU0JnRUhyVU1PTGdKRDVxNFNleEpXeVgxRVdXZGdoQTcxYVdnUDFaWHhYRHdBdDlyU3ZWQXlkUmt2Q1pjQVV5SGMtR0xiOU13M3BYUnEzVXEwNGM1Vk9hX0FTV2FsRzYxM3NXTVF6TWM1MUtaMGRoeUZBd1BJZ25IMtIBrgJBVV95cUxOTXptVUl2TGtVX2hGNDRuaFQ4U0tkR3pjWXpiSGpKOVBobHFzdVVQSGZrR29hVU45aXNWYW13QnBPVElZeTlhc0w4Y0hnemthaXhLQW5VSzIzUWdlQ1FOcV9sRmUzQkswVzNCcFl5UzBiZGNkU2tHQTJMR05aQTlLSFAxcTFnQm5pY3ljYXE2WXpoLTUyVkNHd3NMT0gwOVY5RXExMDBoSnR0UzhHMmpKc2w0czBqa0RiQTNtWDJ0ZG9HSlBDWHJUaDF0aXVPbDdnRWNwLVAxdVp6bTVMLTNVR0Q1TUlYRTc1WjRiQ3pNdGdDa3RxWGFLR0I1dThHOUdWWlBmbVlPd0ZWMXozM0JCRjhlMGxsNl9TSlBkTkh6aWhYVFd6Q3k2WE9wOENVUQ?oc=5",
-"o": "The Economic Times",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-12-16T20:23:54+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "f807aebca3cb",
-"t": "Google says it will let schools using its search tool opt out of AI following a $1B settlement - ABC News - Breaking News, Latest News and Videos",
-"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeWFVOG9mZHp2TlRIQ29LR0xHdld6cTdQaWNZWDFJZ2UxMmhTS0dYSUtJMkFyeWk5NzN4QnBkUWpNVWNvVlFhWnVTdW5YOG1tRndsVS0tcFpkV2R2WTR3R3R0bzhVM05pQTQyZ054MS1mZGp3UjVSZWxMU0RxY005YnZiZ2RXdHZQZTZoZnVTWHFaSGgta3lZVlJnVEladUJ40gGmAUFVX3lxTE5SODFnU1ZOWlA1cHZDejdZeG9Wd2hHQ1FLdllDSWV4ZkJMSVFIN2NKallURDhaTDVOWTBvREhIdE5pb0xJeFpfX0d3OG1BZWh2eVBvdFBBakVCQm1lZnhDaDkzdWlpRFNmc1VsWUp5cENMNkU4YjhyU2xHem1FLWxrb1BuWlBjNjUtaVZKcnBENlY2a280a3FjRWZ5b2VIS0NBS2Zxdmc?oc=5",
-"o": "ABC News - Breaking News, Latest News and Videos",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-12-16T20:23:26+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "1f9b2bd9aba2",
-"t": "Google settles $1bn FTC case over school AI - Techloy",
-"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcHlBNzltUW5QcTYyT1cyRXp5c0QtRkhvaDVvang4VGhSREQzWGQ4MV94Q0FTY3NjMXZaVEVfbGd0QjEzR1hWN2hHTVdJazdRNUJzT2h6c042MTlBRWh3OXI0T0M0MnZ3eXFGTFpXalhDTVBFeDNOR183aVp4Y1pUQlR3ZHNxdWc?oc=5",
-"o": "Techloy",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-12-16T20:22:53+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "7bb8044e0335",
-"t": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer",
-"u": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer",
-"o": "EFF",
-"lane": "news",
-"at": "2026-12-16T20:20:49+00:00",
-"seen": "2026-12-16T23:35:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "7523c804afd1",
-"t": "Guidewire Completes Hyperexponential Acquisition with New Financing - TipRanks",
-"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaTc5VVdjWDc4dlJJTERQWjZ6U3Q5ODJQTFFaZlRIak5qaEQ3SE1CV0QzZ254SXQtSTNUSDl5ckdRdVRoNUZUM0xxcnd6TlJTMXYweHQ1Z0ZucXFuWkNGbDBIUDF6SUVSTXl3WkpJc3BGOWZ2MUhDUW13aEFwbFRVaWpYQXlXNW5XQ2lwcFppOHNjLS1CS2d2RDNwNWhqTzhOalk3LXgyaFdpbVNDajZfbndGeFpMTFBwZXJj?oc=5",
-"o": "TipRanks",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-12-16T20:20:33+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "072fa105e90a",
-"t": "ICE says switching from LexisNexis risked disrupting investigations - Biometric Update",
-"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR0ZEZlBwTUlfZDkxdm9wSzB3MnpmNTIwcHpPWmYzc21Xem94YkdkMWc0RkxzTnBYSTBXaWlpU1FCVndMaGEyMjUwbFBpWGpOLWNuWE5adUQ4UGtFdTJ5YXlJUkVLTWFUMFRxaFRoYnc5UUphTDctQzI0UlJGbzhJYzA5Y1JUQ2JOdnpaOGZ4alNJbmFUbmZUZmZyRXdXWkExSGNXc1g5bGxRQQ?oc=5",
-"o": "Biometric Update",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-16T20:15:00+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "e9b8fca501c5",
-"t": "Data center developers face new costs under Rockford rules - Rockford Register Star",
-"u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNb1pVT3VOSExtbkp6SnhJSUc0U3dlYzJMaHF0cDR6cW52Zm56RWdVTDUybVVWMVQ1amtVWmNXb0E5VDd3Qm1lbHF4UmZwWFgwcnVabko1NGt6QmhWcnpKYXJSTk5QTFRPQVJHUE1aZFp1QWxJbnZpNHlxMXc4ZzVJTFVYYVdxZ0hueHhQMUVfa2p3VW02a2x0MWdtRi1vaXpPTFE2VlZSNHBIUGtGMkFIdHBVLWdhay1lWk1kUlZhaG1XSHpZczRhZ1J1cEZ3WWxhX0g5cUdxVVlwY1J3bFJBbDNPbw?oc=5",
-"o": "Rockford Register Star",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-16T20:14:00+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "28ee932ba25c",
-"t": "Google to allow schools to turn off AI tools in $1B FTC settlement",
-"u": "https://www.politico.com/news/2026/12/16/google-artificial-intelligence-01215677",
-"o": "Politico",
-"lane": "news",
-"at": "2026-12-16T20:08:45+00:00",
-"seen": "2026-12-16T23:35:10+00:00",
-"status": "unverified headline"
-},
-{
-"id": "6dc0aef85739",
-"t": "Data center proposed near Happy Cow Creamery faces roadblock - Independent Mail",
-"u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcXBTcWZyMldmdVdfN1JQMl96NFRxY18zVDIweklYLXI0LXZEM0J6VTRRWDV0Z2hWZVpYT1BCclJxUE9Eb3NHc2F2OEl4Y2ozVnFTVTk2Y3dfU1dzWDlfZkJVeVN1RDdENmFKU0ZYdF94WXF4ZUJhdG5jUHhCSVVxWEZMUTNGUjhwekJsWTFBS2hZR0ZncXZkTkZmQ3k4ZmhrcWxsMUp3VTlVamFEdWFNajJ5Z213bHFFVUkyM2FkVjJLTXF6TzNnLW4wT0Fua0pCRW9qczNMNA?oc=5",
-"o": "Independent Mail",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-16T20:07:00+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "e82231dc111a",
-"t": "A new potential Greenville County data center near popular dairy farm sparks fear, confusion - Post and Courier",
-"u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSUNrTm9GdkdWWm1qSkhFdXF0YVVydkt0QzRCN0xsM2czZXoxREZjZU9HVkpZT3d6a2xFeVBtWXpFUnNIZllMRG13V3BBcTlybm1fMXg4X1BWQXpnRGtYNDlMc0VCYms4UF9YT0hSNzhfdjBzbEhUdHVXSG8zdmxKOW1xMFpWdGNZbW9zS3BZbkptTjJFMVlwRFVXV1djY2hPSUJIb19RZ0pGZ2M3SU1BUUs3N0E0QnhoQ1pzeG5DUi1neXUycEUwSXY1WnBzVEM2REFYUDJFYTA?oc=5",
-"o": "Post and Courier",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-16T20:00:00+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "73fa23066a98",
-"t": "Ohio lawmakers tee up data center bill that could lower property taxes - AOL.com",
-"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04Ym84MWdidE51c0hSOXBWM0NGVmR3YnlXVXFpUVN3dXVsazhNSlZJRWpMQl9OcXNDN2d3NnFSMU1Ib0lKczJscnhuX1JfaUtlTjZ3OF9XOExvZVl1cExKVTRGSG56bDhfZFpuMk1rLW1Ydk5JNE1xWTcxMXd3YkU?oc=5",
-"o": "AOL.com",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-12-16T19:57:31+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "58e0f547d37d",
-"t": "Chowdhury urges residents to attend Dec. 14 data center hearing - Insight News",
-"u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMGNOR3R4Tzg2NEl0SDU1dkFKQmpkcnNxbk9KQTJOVVAyeEdXeUxnVjlvb05qMGZwLVJPNmtZRFV6c1RzYk92NFNnNnN4MC1yQ1ZNWjNScnF0V0NSc3o3WFc4eDRjWUZZbFpIQm9lVnowMXd0SXlnYzd2dXYxalY5eVZmRVprVHdhZkowMVNMaUowUTk0ZkFzU0tZQlVrbEtYdWxweV9jUE1yRGxjRjI3Ny1ibHMtb0xoWTNuSWlocUVQd1F6cGU5OEpQY2JjMDV5dkQ3dGlHMWZKb0pKRnc?oc=5",
-"o": "Insight News",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-16T19:57:00+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "b3fc5ef12ec5",
-"t": "AI job losses show up as unfilled roles more than layoffs - MLQ.ai",
-"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSWJrUTUxd2ZRZ1RqamxnOENLMmxxR24tWmlUdVU5YzhITkhBbEdyaWtlUmlmOGtiV2xVOS15b1lWZGRLZ3JPZUd2YlhLWEViaFVKOE5jWnhJTEQzTVZIZ1ZIazBBOG5SbnJvYkY5QW05Nm9aNVlOaERlOEtJOEpWOXBQWG4?oc=5",
-"o": "MLQ.ai",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-12-16T19:54:16+00:00",
-"seen": "2026-12-17T10:27:51+00:00",
-"status": "unverified headline"
-},
-{
-"id": "1c03da83e585",
-"t": "Amazon escapes some labor violations but can’t challenge rule banning captive audience meetings",
-"u": "https://www.courthousenews.com/amazon-escapes-some-labor-violations-but-cant-challenge-rule-banning-captive-audience-meetings/",
-"o": "Courthouse News Service",
-"lane": "news",
-"at": "2026-12-16T19:52:43+00:00",
 "seen": "2026-12-16T23:35:10+00:00",
 "status": "unverified headline"
 }
