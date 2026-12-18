@@ -1,8 +1,58 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-18T16:53:32+00:00",
+"updated": "2026-12-18T20:55:40+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "e192f29dbebd",
+"t": "Commercial Deep-Sea Mining Moves One Step Closer to Reality",
+"u": "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/",
+"o": "Inside Climate News",
+"lane": "news",
+"at": "2026-12-18T20:11:38+00:00",
+"seen": "2026-12-18T20:55:40+00:00",
+"status": "unverified headline"
+},
+{
+"id": "414e0a00ec5b",
+"t": "Nuclear Energy Has a Data Center Problem",
+"u": "https://heatmap.news/plus/the-fight/spotlight/data-centers-nuclear",
+"o": "Heatmap",
+"lane": "news",
+"at": "2026-12-18T20:10:25+00:00",
+"seen": "2026-12-18T20:55:40+00:00",
+"status": "unverified headline"
+},
+{
+"id": "f26c40d5f9c8",
+"t": "Flock To Delete Records That Show What Cops Use Flock For",
+"u": "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/",
+"o": "404 Media",
+"lane": "news",
+"at": "2026-12-18T19:57:34+00:00",
+"seen": "2026-12-18T20:55:40+00:00",
+"status": "unverified headline"
+},
+{
+"id": "ea35ae01875e",
+"t": "Amazon signs deal with rival Zipline to boost drone deliveries",
+"u": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-18T19:25:48+00:00",
+"seen": "2026-12-18T20:55:40+00:00",
+"status": "unverified headline"
+},
+{
+"id": "c1d4880d42aa",
+"t": "Floating data center will operate off Norway to show how offshore wind could power AI",
+"u": "https://www.courthousenews.com/floating-data-center-will-operate-off-norway-to-show-how-offshore-wind-could-power-ai/",
+"o": "Courthouse News Service",
+"lane": "news",
+"at": "2026-12-18T18:13:34+00:00",
+"seen": "2026-12-18T20:55:40+00:00",
+"status": "unverified headline"
+},
 {
 "id": "63eb9a7b6eb5",
 "t": "FCC Proposes Over $1.3 Million Fine in the First Enforcement of Its 'Know Your Upstream Provider' Rules",
@@ -2117,61 +2167,6 @@
 "lane": "search",
 "at": "2026-12-17T21:10:15+00:00",
 "seen": "2026-12-18T11:29:05+00:00",
-"status": "unverified headline"
-},
-{
-"id": "dc6ce084e3b0",
-"t": "Amazon fails to end Calif. competition case, AG announces - MLex",
-"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWmU0eVk2Y1l1RDV6dDM3LXAzR09UX3NiaWFBU3d1MFJueU5IMndEWHZhU2NDRktfaDJEUWJsLUNSRUhXMndWTExOWDUwdGFudzk1X2pNLUJiRnRKZjJic2I2M1R4cVNXRUd5bXZ2Y1RiZXRlQzl2T0h2ZndMMUVtZTI4MVpCYVBsdGVtMWNQV3NGSjBqOFBaRVRKcHpYM01hWFJEMWVMeV9aSHcxRGhv0gFaQVVfeXFMTTBmSW8xXzJGbTh1UWRCT0pHNVlSNG5JNlNnMlhfZEl4THU1MHlMMlhUYWdEUUdYMl9TS3RqcHpwdTl1UV9fV1RKYWJCaklwXzhzN0FiV0UyaVpR?oc=5",
-"o": "MLex",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-17T21:10:15+00:00",
-"seen": "2026-12-18T05:20:05+00:00",
-"status": "unverified headline"
-},
-{
-"id": "fb1de5519203",
-"t": "Joint Policy Statement of the Federal Trade Commission and the Department of Justice on The Reportability Of Reverse Acquihire T - Federal Trade Commission (.gov)",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZWY5dlN0SFVuazV5OVhQRXB0RGhfdFZaQTlldjIxZV8wY0tGSFNXX2wtNW1PSlRzNG1WTVRFeG5KVzdvbU5yMUdkbGlHVWZnU25CUTlMOVFYWGplcXpxS0RUcnNCV2VmaW10bXpjZnJaclNsSFMwM20zUkFwZ3lsTTZJeWFpMGZOVTVFSmExRS1vY29K?oc=5",
-"o": "Federal Trade Commission (.gov)",
-"via": "Google News: site:ftc.gov",
-"lane": "search",
-"at": "2026-12-17T21:08:58+00:00",
-"seen": "2026-12-18T00:08:43+00:00",
-"status": "unverified headline"
-},
-{
-"id": "4f985bf52b49",
-"t": "Bomani Jones, Elle Duncan speculate Troy Aikman's 'specialization' make him less valuable to ESPN - Awful Announcing",
-"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeVVLbkN6ZFZVN1RMRlZKck9fQnZUV0lXOGRYUjZFZ05rYmtmRnZzOUVHLW5nQ0x5WnE5cjQwaDlZVzFMU2F2c3RIMzRNTURNX0FTTGhCM0ZZX190cFE0cHhTTEhEM1k5ZXdfVlJyWTFQbTZDVnlxMDBTY1NEczBXSmdtM1dRVDVoLUJkMFp6UVBCYlkxM2lGLV9pZ2M5TjQzTlNmZmpmUHY?oc=5",
-"o": "Awful Announcing",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-17T21:04:16+00:00",
-"seen": "2026-12-18T00:08:43+00:00",
-"status": "unverified headline"
-},
-{
-"id": "eb5ebf1535d9",
-"t": "Duluth City Council to consider data center moratorium early next year - Duluth News Tribune",
-"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ09WQmlqYTBfWlVvODg5Y0Y0UHgxYU9NSEFyMlBwT3d3NmFsWFNnTXhXY2ZxM01QZUNzNEVYMGxFMWRTczRuTFMyM3ZJb1o2WC1Ud0ZnOVVaME5DeDdGT0Vjek9zN29iVEZ4cDltN0pQdzNJTDE0aE1KcldJbWJZdXBRMnhwanJlT3UzZ1FLRnlEN24zekd1eTBmTnVyUkcyTE14X3ppdWxDaUJpamRmeVpkazJQUQ?oc=5",
-"o": "Duluth News Tribune",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-17T21:03:01+00:00",
-"seen": "2026-12-18T00:08:43+00:00",
-"status": "unverified headline"
-},
-{
-"id": "e162e8175f93",
-"t": "In need of funds, NH Fish and Game signs immigration contract as activists prepare for ‘ICE Kills’ vigil - Concord Monitor",
-"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11NXVKSlNwUW1TSkdFOVZIZUNhMk5KVmRBV2t0X2JXQ2ktWUpUWnB1ay14eVJpYkhYVGEwWjh6TkY5Z0tMR2Z1UVNvNEZWS0g3V2o2RUdxd1ZRWlBrTnlHNDBrMllJaDFMWUpKMzNYVDktZ2pSQm1V?oc=5",
-"o": "Concord Monitor",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-17T21:01:00+00:00",
-"seen": "2026-12-18T00:08:43+00:00",
 "status": "unverified headline"
 }
 ]
