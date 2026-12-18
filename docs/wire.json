@@ -1,8 +1,118 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-18T11:29:05+00:00",
+"updated": "2026-12-18T16:53:32+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "63eb9a7b6eb5",
+"t": "FCC Proposes Over $1.3 Million Fine in the First Enforcement of Its 'Know Your Upstream Provider' Rules",
+"u": "https://www.fcc.gov/edoc/428477",
+"o": "FCC",
+"lane": "agency",
+"at": "2026-12-18T16:53:32+00:00",
+"seen": "2026-12-18T16:53:32+00:00",
+"status": "unverified headline"
+},
+{
+"id": "c82034aacc23",
+"t": "Google launches Gemini Helium AI model that can cut coding costs",
+"u": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-18T16:35:38+00:00",
+"seen": "2026-12-18T16:53:32+00:00",
+"status": "unverified headline"
+},
+{
+"id": "d3a4406c5e7b",
+"t": "Digital boiler startup Superheat launches GPU-powered water heating system",
+"u": "https://www.datacenterdynamics.com/en/news/digital-boiler-startup-superheat-launches-gpu-powered-water-heating-system/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-18T16:24:50+00:00",
+"seen": "2026-12-18T16:53:32+00:00",
+"status": "unverified headline"
+},
+{
+"id": "30ae53ecabfc",
+"t": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+"u": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+"o": "BBC",
+"lane": "news",
+"at": "2026-12-18T15:20:54+00:00",
+"seen": "2026-12-18T16:53:32+00:00",
+"status": "unverified headline"
+},
+{
+"id": "98ad7110ce33",
+"t": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
+"u": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
+"o": "Utility Dive",
+"lane": "news",
+"at": "2026-12-18T15:13:01+00:00",
+"seen": "2026-12-18T16:53:32+00:00",
+"status": "unverified headline"
+},
+{
+"id": "f3a9449aafdf",
+"t": "ERCOT pushes Texas data center grid connection study results back to October 2027",
+"u": "https://www.datacenterdynamics.com/en/news/ercot-pushes-texas-data-center-grid-connection-study-results-back-to-october-2027/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-18T15:06:38+00:00",
+"seen": "2026-12-18T16:53:32+00:00",
+"status": "unverified headline"
+},
+{
+"id": "20d8596f27f9",
+"t": "South Carolina County Bypasses Moratorium, Approves 3 New Data Centers",
+"u": "https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/",
+"o": "404 Media",
+"lane": "news",
+"at": "2026-12-18T14:41:11+00:00",
+"seen": "2026-12-18T16:53:32+00:00",
+"status": "unverified headline"
+},
+{
+"id": "9480e5a951a6",
+"t": "Town council in Memmingen, Germany, advances planning process for three new data centers",
+"u": "https://www.datacenterdynamics.com/en/news/town-council-in-memmingen-germany-advances-planning-process-for-three-new-data-centers/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-18T14:35:25+00:00",
+"seen": "2026-12-18T16:53:32+00:00",
+"status": "unverified headline"
+},
+{
+"id": "c7662c6f74b8",
+"t": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+"u": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-18T13:33:23+00:00",
+"seen": "2026-12-18T16:53:32+00:00",
+"status": "unverified headline"
+},
+{
+"id": "6a3d77d44711",
+"t": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+"u": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-18T13:24:32+00:00",
+"seen": "2026-12-18T16:53:32+00:00",
+"status": "unverified headline"
+},
+{
+"id": "08f2e8ddc01e",
+"t": "TikTok hit with record $2 billion EU fine over ‘addictive’ design",
+"u": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+"o": "The Verge",
+"lane": "news",
+"at": "2026-12-18T12:39:22+00:00",
+"seen": "2026-12-18T16:53:32+00:00",
+"status": "unverified headline"
+},
 {
 "id": "8a67eea511ec",
 "t": "FCC Reviews Framework for Foreign Satellite Systems Operating in America",
@@ -1443,6 +1553,16 @@
 "status": "unverified headline"
 },
 {
+"id": "40c3cf6b0ec3",
+"t": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+"u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+"o": "BBC",
+"lane": "news",
+"at": "2026-12-17T23:22:33+00:00",
+"seen": "2026-12-18T16:53:32+00:00",
+"status": "unverified headline"
+},
+{
 "id": "be10ab30608c",
 "t": "City Council bans large data centers, eyeing citywide cap on facilities - Verite News New Orleans",
 "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd3JaVVZZUlJlMVF4Y19vWEwzSXdmbElSYnhlMUtGeEJXVjlSLTlfNUlaYmdCNGFiWl9tLTJ5cXE5ejRwRUpmOTdlVGhEWGt4c0VIa2tWV2tIejRFelFuVncwSXpkdFlvUXNPNTdjQXFqTk9FS0VNcVlvYld0ZDNoYzZMZTBrdXV3QTZDbzdnaVhaeU9VN2xTaVdNZlpqLXUtQW13NFBhVWI?oc=5",
@@ -2051,134 +2171,6 @@
 "via": "Google News: contracts",
 "lane": "search",
 "at": "2026-12-17T21:01:00+00:00",
-"seen": "2026-12-18T00:08:43+00:00",
-"status": "unverified headline"
-},
-{
-"id": "9810b52bc49c",
-"t": "FCC Streamlines Telecommunications Relay Services Requirements",
-"u": "https://www.fcc.gov/edoc/428434",
-"o": "FCC",
-"lane": "agency",
-"at": "2026-12-17T20:53:03+00:00",
-"seen": "2026-12-17T20:53:03+00:00",
-"status": "unverified headline"
-},
-{
-"id": "c2398513f6c6",
-"t": "FCC Proposes Stronger Robocall Blocking Rules to Prevent More Scam Calls from Reaching Consumers",
-"u": "https://www.fcc.gov/edoc/428430",
-"o": "FCC",
-"lane": "agency",
-"at": "2026-12-17T20:53:03+00:00",
-"seen": "2026-12-17T20:53:03+00:00",
-"status": "unverified headline"
-},
-{
-"id": "68f44d39daa0",
-"t": "FCC Votes to Modernize Intercarrier Compensation Framework for Voice Telecommunications Services",
-"u": "https://www.fcc.gov/edoc/428432",
-"o": "FCC",
-"lane": "agency",
-"at": "2026-12-17T20:53:03+00:00",
-"seen": "2026-12-17T20:53:03+00:00",
-"status": "unverified headline"
-},
-{
-"id": "a2e9e86d6216",
-"t": "Grid operator warns of possible rolling outages in D.C. area next summer as data centers strain supply - WUSA9",
-"u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSE52a2ZzSmVXZFpUb2ctcUNGRnRYUnlJdU5MT212YjRRbzZ3X2xwNXVod1V2R05IZXdmTmRnWXJLTkUtaFhjVlV3U1FCZjZyNDlHLVphQVJscXFTR2J3akRLLXE1NjFhUGhEOEhRNEdpVnFEWXlGUGowLWlqR1FSNHltSFhRZjBOd2pDalp6RlAtSmkzbXozMjV5V2diZUY3WjhjblBKeHAzWTBDbWNLeHoxXzBLaElfcUdGanR1RF9iR3ZBV2xNdERWYzd4clEwR01xTFY2UU9fLU54NV9WX3lkakgtX2ZOdjJ0X0hjUVhKVlY3M3hfWHRzU042a0hNMUE?oc=5",
-"o": "WUSA9",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-12-17T20:51:00+00:00",
-"seen": "2026-12-18T00:08:43+00:00",
-"status": "unverified headline"
-},
-{
-"id": "41132a07881d",
-"t": "Rolling blackouts possible across DC region next summer as data center demand grows - DC News Now",
-"u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdlFPSUNQOG9Md2xabnJScEFobkZFeDVXZVdkQlA2V0ZUQXN6aGxjeGY0d2NCTTRKTURSb0pWRjR6aHhRNkFZTWNPQ3FCT1ZwakpFN3I1bWpUdXoxcWh2RHFMdElsa0RDR3pfQWQ4NUNSTDZOcDBtOGZaNmd0X0N3a0JRRGxVYTRDRUZKSV9Xd0hSNjVMbFFjbUd6amdYUlRlUGl0QzRScU82U3pQWFhRc1UzbXpSZ1JMaEdEdV8xSXpYM2tBYTZ6WWZRcE1mcDlTZHhYV1FxVdIB3AFBVV95cUxNZDJ4VjdDUDdpTklQQmFUS1ZrclB3SmNtNEpVeVNpc3R3MkJIMFlORWRKMV9TeUpJZE1LUVl2TVk5SGZYTDNvWVJPbGlIOV80LThvT005d3BNTUU4LXI4QW0xWnBTRlRpWktPR05iN01WR3Jxc05vWXlTTm5qQ3R1LUx6MWhxY01hRmMxZ3BFQzAwMWhSODQzSktFUlgxaHpfdjlHRXRUcU4tdWtrSm1mdzVWYWhMUFFKSTlPbGUyU1lKSlNDRi1WQmhFR00xTU5hU0FZZVNBaEZUZDhz?oc=5",
-"o": "DC News Now",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-12-17T20:48:08+00:00",
-"seen": "2026-12-18T11:29:05+00:00",
-"status": "unverified headline"
-},
-{
-"id": "a5863ac7fafe",
-"t": "Who's behind 'Project Namor'? Planning chair questions secrecy around Augusta Township data center plans - Planet Detroit",
-"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWk1QUjBYb3BvN0p4NHlpM01rZTltTGt0RERVYkJZQjNNZDJaYlg5TE52dHdJTEZvMk1XemNBQTM2MTlZSi0xQ0dhWjRqRlByUWdwM2pJNHJzNlhZQ3dqaGpENlNXWFV3TDFOc29wZnZ4OUJ5SFFkdlpmWHJOd0pHQTFR?oc=5",
-"o": "Planet Detroit",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-17T20:47:18+00:00",
-"seen": "2026-12-18T00:08:43+00:00",
-"status": "unverified headline"
-},
-{
-"id": "8c5007d8f330",
-"t": "Planners to consider data center guidelines - Herald-Citizen.com",
-"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONnBVQXFuSThFOEdSU1RXUlBIRDZHYnptZm5lVFNsaE1FTmg5Z1ZfajhvamNjanNVdHZERUdueGh6bDY3S2NTUFVTTDFmSmhyU09zekt6Ymw4TENvMWpIM2NvRXBhNkJFYk9NTEFmNm1obHh1aWxRSUlqdFp4MG84eXZiY1NKX2hTdXZkbW1Ua2l1TmJtZzNMRWJlcHVlQzNtRHJQMUw0SzdsZUVwQ3pjc1RpaGoxVHF5LThXWUdQZzg5ckg4czg4Ug?oc=5",
-"o": "Herald-Citizen.com",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-17T20:45:00+00:00",
-"seen": "2026-12-18T05:20:05+00:00",
-"status": "unverified headline"
-},
-{
-"id": "53387f9313f0",
-"t": "NGL Teams With EMG on Permian Water, Pairs With Gas Power for Data Centers - Hart Energy",
-"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcmRDckplMHRPOWs5UXZVcm1FOGVLVDZOSVBSdmFTdzd1SUEyTlJvdXFwb0dXQTZxUWhnX0FGZ1VUZ0JMcU5SYjZMc014WWhnbGlrMjlaQWl4cEdoLS1pV0Zhcm1CZkhwckkwOHd2T3FBczhSQnVHUUNjQjNUWTgyWDVUbDlPdXBJOEIxTjB3?oc=5",
-"o": "Hart Energy",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-17T20:43:33+00:00",
-"seen": "2026-12-18T00:08:43+00:00",
-"status": "unverified headline"
-},
-{
-"id": "1c4ccb042684",
-"t": "‘Like a slot machine’: EU fines TikTok $2B over addictive design",
-"u": "https://www.courthousenews.com/like-a-slot-machine-eu-fines-tiktok-2b-over-addictive-design/",
-"o": "Courthouse News Service",
-"lane": "news",
-"at": "2026-12-17T20:42:18+00:00",
-"seen": "2026-12-17T20:53:03+00:00",
-"status": "unverified headline"
-},
-{
-"id": "552aa6c9ddb2",
-"t": "Google’s $1B FTC Deal and AI Search Controls for Schools - TechRepublic",
-"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb3FCYnNmMVUwZTVCR0lYbDl1QWVBdkxDZjgzQi1lZm9rVXgyQTdNRmh1RWE1SnlJeDZ6c2FzbEgyM1ZDdTB4ODBkWVVTXy15QXJhN0Q2YWZPM3dmbWtoUXZTVG1INmV4b3Z5REVKUVhwZzhQNWhRVXlLdUFKSEdlaGhMbjFQdGRxT05DcmE5dkdnWFhwekE?oc=5",
-"o": "TechRepublic",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-12-17T20:41:21+00:00",
-"seen": "2026-12-18T00:08:43+00:00",
-"status": "unverified headline"
-},
-{
-"id": "44a0ff18703f",
-"t": "FTC, DOJ Issue Antitrust Policy Statement on ‘Reverse Acquihires’ - Federal Trade Commission (.gov)",
-"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa0hZSVhrTlVpTWtERWFlc0dSbHNCQjFzNVcyaTdkXzNPN0R4UXFmblpSeGVRMEpnVTlaNXV2NkM2VE5ycG1mLTE2NE1paDNsR25UcnlUdy1VLUtnLXhlY0RwbEh0dWVLU3owYVU3NHJMc0JvTDJMY3FkVHNiakJDQU1KWVh6elZTaV9XV2NHeGhPSFE2U2l6Q2xESy1lOWxpVFR5ZGpFakVGSVpjNDlKa0pRVl9vcHdjZG13?oc=5",
-"o": "Federal Trade Commission (.gov)",
-"via": "Google News: site:ftc.gov",
-"lane": "search",
-"at": "2026-12-17T20:41:00+00:00",
-"seen": "2026-12-18T00:08:43+00:00",
-"status": "unverified headline"
-},
-{
-"id": "a753fcc33551",
-"t": "AI, common sense and good sense – the diverging paths of China and the US - Friends of Socialist China",
-"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWTJmOVgxZU5LanRhMjY4dHlNckc4TUdkRHFLTjhnV2w3WnVYYTg0UHZxdXh1dUFHR1lWNEdMNWh6WkdZQ1kwWUlydG43d0FQejVGeTBPcGtTRHExVTdEMHRsRmlTbndPUU1YYWliNGVrTThobGlsd2NoZDlTTWRfU3FmNjJ3X1hqek1yUW1rU0xwVnlFOExFdg?oc=5",
-"o": "Friends of Socialist China",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-17T20:37:50+00:00",
 "seen": "2026-12-18T00:08:43+00:00",
 "status": "unverified headline"
 }
