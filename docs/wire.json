@@ -1,8 +1,18 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-19T00:09:48+00:00",
+"updated": "2026-12-19T05:12:37+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "5f17dda2771e",
+"t": "Texas Tech QB Castellanos cleared for playoff game vs Miami after NCAA is denied an emergency stay",
+"u": "https://www.courthousenews.com/texas-tech-qb-castellanos-cleared-for-playoff-game-vs-miami-after-ncaa-is-denied-an-emergency-stay/",
+"o": "Courthouse News Service",
+"lane": "news",
+"at": "2026-12-19T00:11:39+00:00",
+"seen": "2026-12-19T05:12:37+00:00",
+"status": "unverified headline"
+},
 {
 "id": "56c47dc0a73c",
 "t": "Judge dismisses Bay Area class action over automated license plate readers",
@@ -1013,6 +1023,17 @@
 "lane": "search",
 "at": "2026-12-18T18:01:00+00:00",
 "seen": "2026-12-19T00:09:48+00:00",
+"status": "unverified headline"
+},
+{
+"id": "b0e032c893fe",
+"t": "Nvidia braces for a year of government investigations and courtroom drama - The Washington Post",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVjNlX05JQlZ0NUNzY1ZNSHJ5eUhZUlVlSkdtdnVEWGcwZEdpSldUMGdCRTlGUURNUm4zdmttTExGeHdmdkZNZEZRUEtWUGxwaUZjZnA1VjF0cjJtRGhuU3B6MUpOdng1M1Azd1NYbko4TnByY2ZMVWppQVU3Qi1NaVh2ZU9HdjRiLVpPVk9HMWk1Zk0wUUVORl9GVDF4R2NfNUpkUDVHdDljcWVWTVNmd0tSNkc?oc=5",
+"o": "The Washington Post",
+"via": "Google News: washingtonpost.com/technology",
+"lane": "search",
+"at": "2026-12-18T18:00:00+00:00",
+"seen": "2026-12-19T05:12:37+00:00",
 "status": "unverified headline"
 },
 {
@@ -2155,28 +2176,6 @@
 "via": "Google News: dc-zoning",
 "lane": "search",
 "at": "2026-12-18T12:25:25+00:00",
-"seen": "2026-12-19T00:09:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "0a7370a760a2",
-"t": "Democrats Allege DHS Steered 1.4 Billion to Noem Ally - Demokratis.co.id",
-"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96M0N2Qk9JNmNvR2dpME1zYzdYOWVMZnNudU96cnREREktaktrWHF5ZW1URTRVSXVSWGI3cEUwT2xOYTZ6TGhtQ2pfaERUaVNYOXdfVmlfNDhqa1FnNFpuZC12ZDRWMWNZaVU3Vkln?oc=5",
-"o": "Demokratis.co.id",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-18T12:19:46+00:00",
-"seen": "2026-12-19T00:09:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "8ea022bfa592",
-"t": "ERCOT Classifies 3.2 GW of IREN’s Texas Data Center Projects as Base Load - www.tokenpost.com",
-"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fOF9rU0FJaFRfYkpDSXVJQ3hyZW9SX3MwemRGd2xpVXVvTEJHcDF0MzYtY0xiQTllODlCNmg1SkVfcE5acVo4LVd4ay1xNHRrX0JjNjdQemY?oc=5",
-"o": "www.tokenpost.com",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-12-18T12:16:50+00:00",
 "seen": "2026-12-19T00:09:48+00:00",
 "status": "unverified headline"
 }
