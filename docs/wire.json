@@ -1,8 +1,38 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-19T10:49:16+00:00",
+"updated": "2026-12-19T15:37:32+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "63eb9a7b6eb5",
+"t": "FCC Proposes Over $1.3 Million Fine in the First Enforcement of Its 'Know Your Upstream Provider' Rules",
+"u": "https://www.fcc.gov/edoc/428477",
+"o": "FCC",
+"lane": "agency",
+"at": "2026-12-19T15:37:32+00:00",
+"seen": "2026-12-19T15:37:32+00:00",
+"status": "unverified headline"
+},
+{
+"id": "ac148af33b63",
+"t": "Notice Announcing Upward Bound Program Competition",
+"u": "https://www.federalregister.gov/documents/2026/12/21/2026-25945/notice-announcing-upward-bound-program-competition",
+"o": "Federal Register",
+"lane": "agency",
+"at": "2026-12-19T15:37:32+00:00",
+"seen": "2026-12-19T15:37:32+00:00",
+"status": "unverified headline"
+},
+{
+"id": "9cb157cb6eaa",
+"t": "Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
+"u": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor",
+"o": "Federal Register",
+"lane": "agency",
+"at": "2026-12-19T15:37:32+00:00",
+"seen": "2026-12-19T15:37:32+00:00",
+"status": "unverified headline"
+},
 {
 "id": "57cab5f4f6ac",
 "t": "Hire the team, license the tech: FTC and DOJ want a merger filing - PPC Land",
@@ -287,6 +317,16 @@
 "lane": "search",
 "at": "2026-12-19T06:00:00+00:00",
 "seen": "2026-12-19T10:49:16+00:00",
+"status": "unverified headline"
+},
+{
+"id": "62ac0a4ffafc",
+"t": "The year AI got better, and the backlash got worse",
+"u": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+"o": "The Verge",
+"lane": "news",
+"at": "2026-12-19T05:56:32+00:00",
+"seen": "2026-12-19T15:37:32+00:00",
 "status": "unverified headline"
 },
 {
@@ -1252,6 +1292,16 @@
 "status": "unverified headline"
 },
 {
+"id": "c7662c6f74b8",
+"t": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+"u": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-18T21:26:06+00:00",
+"seen": "2026-12-19T15:37:32+00:00",
+"status": "unverified headline"
+},
+{
 "id": "4249b0ffaede",
 "t": "Pentagon Sets 14-Drone Field for Gauntlet 3 FPV Contest - Inside Unmanned Systems",
 "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbHc0N2drcDVYZjV2WGx2cGRGbjhuRWYtWTNyUE05c2dzWmFnUDgxWEZ1cm4tS1I5Q0U3amwza1dEUkYyTXlMeEhnUkJCV1plNWRqSHpPLXZYQV9xNFZhb3IzY1ZyVnh2Q2lXcFVfWGlBdjBLMlBFanJYdmJFUG9qYU44bXFNaEtWaDN5dTVvNUFHUW56?oc=5",
@@ -1630,6 +1680,16 @@
 "lane": "news",
 "at": "2026-12-18T19:25:48+00:00",
 "seen": "2026-12-18T20:55:40+00:00",
+"status": "unverified headline"
+},
+{
+"id": "c82034aacc23",
+"t": "Google launches Gemini Helium AI model that can cut coding costs",
+"u": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-18T19:20:57+00:00",
+"seen": "2026-12-19T15:37:32+00:00",
 "status": "unverified headline"
 },
 {
@@ -2122,72 +2182,6 @@
 "via": "Google News: antitrust",
 "lane": "search",
 "at": "2026-12-18T17:34:56+00:00",
-"seen": "2026-12-19T00:09:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "807dd5920cd7",
-"t": "OpenAI's Sam Altman has pushed Washington for AI rules since 2023 - qz.com",
-"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZG5vcnRVSmM3T2Q5VFhDU2xxRkZOM1JpYm5CemhJN0lhUlBOa29mNEVwYjl6WkZaLVNBXzdHRlB6S0t4Xy1LelJWNmwzaVIzVlVOd3FwVjB5b2lUV1ZZeUJDWV9nQk02MGhmaG5KcWZuaElnUjJLTkNka0FXSlliRTNxeXdvdw?oc=5",
-"o": "qz.com",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-12-18T17:34:51+00:00",
-"seen": "2026-12-19T00:09:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "fa9dc4e0d6fb",
-"t": "Slack tells UK court that Microsoft’s Teams bundle amplified pandemic damage - MLex",
-"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON0hMSzc3dWlCdkFMQXdPeDNzYTRMUTlpd3JVa0s3dGx5THV0ejVLTDluSmwzUmM5UnpKSVpxWkZvaWMwQjJsSGRqUXRaejVRdEFYVnJkYnA4YWVtdXZnOVRmbTdod0N1QUhOVlBYYU41RHJGekNha3FzN3VkRHpjOS0wa0NZOEpPSlJIelJhWDZwdlI5bUxsdTNvcy1HdUZNMC16SkM2UUV3SWRxRWgyOEFzU3pvRkZJSlZ3aDJma2gydEJEZHRHTNIBWkFVX3lxTE4xOHFqazRMS0xrVjBrUEg1TVlDUWtLMW9EZnktemg0SFpudHFVa183NlBNQlV6ZmFVcGVaU085U1I2ay1ieHJNTG5XajlCdHlINEFvLWtJV2Z3dw?oc=5",
-"o": "MLex",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-18T17:33:38+00:00",
-"seen": "2026-12-19T00:09:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "db0f2a5b525b",
-"t": "Google reverses major AI policy in $1 billion settlement - Yahoo Finance",
-"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWTBfeVRwOXo5UkJzdHhnSG4zUEF5MXBubDlsOC1uQklGX3dLb2hLZFY4SmZUQ25UOXJPbmVxUWFUajVaRWNDdU9EMUZHZWptYXhOSWFWSzU0TVFESEVvcVcybkdfc2hHekhCRWh4SlFBcVZDZGR6YVRRMHdJT0E1SmFSczVmbHIxRW1kUmxlWFB6Nzl2N0RheWNBWQ?oc=5",
-"o": "Yahoo Finance",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-12-18T17:33:00+00:00",
-"seen": "2026-12-19T10:49:16+00:00",
-"status": "unverified headline"
-},
-{
-"id": "67b423f77de1",
-"t": "US nuclear operators plan 1,049 MW of reactor uprates by 2034 - MLQ.ai",
-"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRHJFVzM5RGwyTXp4Z3lvOEpJQmQ3ODNHS1BWMUdsRWhwRXdaYmV1d0xTYUVzNGo4Wm85WDhFQXBwSGNlSzE1ZTg2QnAtS0FOejBMVE5nTVdYc3ZEaDg3M3lkRDVNNlh5Z3pHNHQ0SEZ4aEZkd0UxSkdKU2ZEcmdyLXpQTFFsYWtIVkRXVHBhZWUzTXl3dXM5SWJsX0FSclFORnYwUGNPQUw0eWRMeHNKQ0ZEMnk?oc=5",
-"o": "MLQ.ai",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-12-18T17:31:04+00:00",
-"seen": "2026-12-19T00:09:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "647049f40b2c",
-"t": "Colorado regulators adopt ‘large load tariff’ plan to address data center electricity use - Montrose Daily Press",
-"u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNaWNtajBTVXJFN1gzRGtFTGF1WE10emVlbkxSbEsxdnNiYzV5YWhtTzF4TGRwQzVDY1o3NklOcDZ6T0VRMUxIUWo4NHJFZmNiVktwcENKNzV3dk1paDliUEc3RzZJRXFleVVFanAzOWdGYkpIVkZRNkVGV0RCLXlrVGNGS00yS1A5bFpTZUo1QTFPdVA0ZXQyNnFudlhHdGY3ekRod2hqSkFzU3ZpcUt2OUdoZnZJQy1zWFVMYmJKdWhMQnVNd0ZidUlCVklRenp5OXVXdU5WQWlJZ2h4SzVrQWpSdWxGakYzajFmYVJWcHFFQk44WmJLZzhweGNGbTk0dkE?oc=5",
-"o": "Montrose Daily Press",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-12-18T17:30:00+00:00",
-"seen": "2026-12-19T00:09:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "da0cfc6b7959",
-"t": "The Cyber, AI, And Privacy Developments That Defined 2026 And What To Expect In 2027 - JD Supra",
-"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb1o4elNacU92NWVYNnotVVoxTkVCd1p1WXptUnM2a2JRUmpfR2FBMkViVHMtVTBheTVmeGhvWFhIbjMwUUxwRHhDd1NDMkZHbl9XcUR4TE82UlpfMDZrbWVjTGw1V08zQ2J0eEJvS3cxZ3ZZSzM1ZEZTbkp5WHBXT2lJMl9PeG8?oc=5",
-"o": "JD Supra",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-18T17:28:19+00:00",
 "seen": "2026-12-19T00:09:48+00:00",
 "status": "unverified headline"
 }
