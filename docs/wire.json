@@ -1,8 +1,28 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-20T12:47:26+00:00",
+"updated": "2026-12-20T17:31:35+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "f9da3137b036",
+"t": "Four States Sue to Halt 'High-Risk AI'",
+"u": "https://techpolicy.press/four-states-sue-to-halt-high-risk-ai",
+"o": "Tech Policy Press",
+"lane": "news",
+"at": "2026-12-20T16:27:16+00:00",
+"seen": "2026-12-20T17:31:35+00:00",
+"status": "unverified headline"
+},
+{
+"id": "02e1885ca7c5",
+"t": "States Churned Out Tech Laws in 2026. Will New Majorities Make 2027 Busier?",
+"u": "https://techpolicy.press/states-churned-out-tech-laws-in-2026-will-new-majorities-make-2027-busier",
+"o": "Tech Policy Press",
+"lane": "news",
+"at": "2026-12-20T14:49:52+00:00",
+"seen": "2026-12-20T17:31:35+00:00",
+"status": "unverified headline"
+},
 {
 "id": "c8d93f88571c",
 "t": "Opinion | Freezing Out a Giant ICE Contractor in Montreal - Common Dreams",
@@ -529,6 +549,16 @@
 "lane": "search",
 "at": "2026-12-20T00:36:47+00:00",
 "seen": "2026-12-20T12:47:26+00:00",
+"status": "unverified headline"
+},
+{
+"id": "62ac0a4ffafc",
+"t": "The year AI got better, and the backlash got worse",
+"u": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+"o": "The Verge",
+"lane": "news",
+"at": "2026-12-20T00:06:08+00:00",
+"seen": "2026-12-20T17:31:35+00:00",
 "status": "unverified headline"
 },
 {
@@ -2162,39 +2192,6 @@
 "lane": "search",
 "at": "2026-12-19T07:31:04+00:00",
 "seen": "2026-12-19T10:49:16+00:00",
-"status": "unverified headline"
-},
-{
-"id": "4b6ede45ee9c",
-"t": "Three data centers just below moratorium cutoff win unanimous approval in South Carolina - The Cool Down",
-"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZy1SVFkwbENsZG9GVENqWklIZFFKaVZGWjV5VTJJT3NPaksxNmgxdWpqY3FzSUtoV2V6MGkwNGVTbjdyQXRJcUNibHlFYzdtdlFwcVRHVUVaRHdBWGdYMmdzZHZ6b1pDVmNGMVAxOEZsZ25jS1N0Mk9BbGNXMk00MmdSZ3dDdHk2WTFNTDE2Rm51UE1SQ0E?oc=5",
-"o": "The Cool Down",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-19T07:26:00+00:00",
-"seen": "2026-12-19T10:49:16+00:00",
-"status": "unverified headline"
-},
-{
-"id": "07d219501c9e",
-"t": "US Says Acquihires Need Antitrust Filings; 3 Cost $5.75B - FourWeekMBA",
-"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbGY0RGNHNnJZVzk3TUpJZkdsb2h1VHdPUFJIZERXSS0wa25wSXMzUU9QSUUyQ3lHbk1HTUZpYVhOV3ZVSDZ0QlNDQTJYX3JFdVB5MXZJdS1WdlJHNHhDY0psVHVXNWU1SDJoTEJqeFIzTktSaU45UVdTZ2x6VFRHQUV0ZVZscjdlR3c?oc=5",
-"o": "FourWeekMBA",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-19T07:17:46+00:00",
-"seen": "2026-12-20T06:29:29+00:00",
-"status": "unverified headline"
-},
-{
-"id": "05f6c0dea76f",
-"t": "IBM cuts 230 jobs in Costa Rica amid consulting visa changes - TechGig",
-"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLW5IRFlVd2M2cTZreWJVeG5HbGZVaS1ES1d6alFmRnpwdVhpRG1nWU56WkpzM1lOelhadHlKa0VXaWxpOUhZalpmWmM3VkdSd3BmdFZyQW1Vb2FrUTRuUTI1TDFkZU1JcFptczN6UGUwTjd5c1pGYWdFNDUwTy1nOXNDNk1mdEp3RnBORk9kNTlDblgxejFiNTc2YXVxSDlXdzZPdDBkcDBlUmU50gGyAUFVX3lxTE9zdXFPRTR5eVpWU0tQWTJxNWNndzVtQzBmSWpKc2pDQjRJOGhjcnJRVGVqV3Z2a2xLUjRoc083Ujl4WWVONTRxUkxIbE1JYmZJRXh2dW5tOFBmQlZ2UWlWWUpDclljNlNfTUZCUnVXSVFfVkh0d0lOUlFZbEVEa2xHMmoxcDJxdmhrcE1IZVBSMVpWaDF5VzBvRFNKOWFXOFlfd3JBV182VDRvcGV5em4wOEE?oc=5",
-"o": "TechGig",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-12-19T07:07:30+00:00",
-"seen": "2026-12-20T12:47:26+00:00",
 "status": "unverified headline"
 }
 ]
