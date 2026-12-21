@@ -1,8 +1,91 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-21T04:15:18+00:00",
+"updated": "2026-12-21T11:58:59+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "af6f5a2bce16",
+"t": "Top Democrats warn Nvidia’s $13 billion deal could cement its AI dominance - The Washington Post",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObmlwMHlKdWpYVTVCQmxWekwxaUtEancxaEprUFpRLXB2S1dQVmp0eWFRWmZaUVk0ZkdrQmlJLWh2R1pCczhCYWVyRmFhZlRXNjZyV3pTSWJJTXNZZXlYbGNnUl9FbEx2UWEtRHd1Q3ZoUkpKNDBjc0RIbkx0TElRTTJydlpYa0RSMUlfOEF0SENMVHQxY3ByT200cjAzNFB6TFc0dGhZNG1xN2g3OHdFaDZfSTVZbjBzR1htZHNEY2lTQ1pi?oc=5",
+"o": "The Washington Post",
+"via": "Google News: washingtonpost.com/technology",
+"lane": "search",
+"at": "2026-12-21T11:31:52+00:00",
+"seen": "2026-12-21T11:58:59+00:00",
+"status": "unverified headline"
+},
+{
+"id": "28a1b3b04d77",
+"t": "China threatens 'measures' against US laws to restrict AI chip exports",
+"u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+"o": "BBC",
+"lane": "news",
+"at": "2026-12-21T11:21:05+00:00",
+"seen": "2026-12-21T11:58:59+00:00",
+"status": "unverified headline"
+},
+{
+"id": "caffdf8704fa",
+"t": "Americans voted to stop data centers. See what’s happening instead. - The Washington Post",
+"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVjFhM3BJN2ZHbTlVeHpHY0ZqSWQycGhTeXdmaVE3aE9ONmgwRTU4aUNwdVRkUWpzWmxUbzNzNWRZa290QnFBV2tXa1F5V2ptem9YOC1fTktzYktPR095ZlFlY0ZhQUJKRzU4cTdZekhhRXU3WndfYmtvTWdvMXUyNlFndy1kZnozSEp1dXFlTTBCZ1JsaGlTSDBod29DNk16REpMemptSllCckFSZ1c5SW94cWFiZkg2dHFwcWVEV1ZjQQ?oc=5",
+"o": "The Washington Post",
+"via": "Google News: washingtonpost.com/technology",
+"lane": "search",
+"at": "2026-12-21T11:03:03+00:00",
+"seen": "2026-12-21T11:58:59+00:00",
+"status": "unverified headline"
+},
+{
+"id": "2306cd66c041",
+"t": "‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare",
+"u": "https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/",
+"o": "Wired",
+"lane": "news",
+"at": "2026-12-21T11:00:00+00:00",
+"seen": "2026-12-21T11:58:59+00:00",
+"status": "unverified headline"
+},
+{
+"id": "f412ef2cb4c5",
+"t": "Why People Hate Data Centers This Time Around",
+"u": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+"o": "Wired",
+"lane": "news",
+"at": "2026-12-21T11:00:00+00:00",
+"seen": "2026-12-21T11:58:59+00:00",
+"status": "unverified headline"
+},
+{
+"id": "d00d86a2b319",
+"t": "OpenAI faces first lawsuit over teen suicide outside the U.S.",
+"u": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+"o": "Rest of World",
+"lane": "news",
+"at": "2026-12-21T11:00:00+00:00",
+"seen": "2026-12-21T11:58:59+00:00",
+"status": "unverified headline"
+},
+{
+"id": "d58ec6806997",
+"t": "Could Virginia make data centers pay for their carbon pollution?",
+"u": "https://www.canarymedia.com/articles/data-centers/virginia-rggi-data-centers-carbon-allowances",
+"o": "Canary Media",
+"lane": "news",
+"at": "2026-12-21T08:30:00+00:00",
+"seen": "2026-12-21T11:58:59+00:00",
+"status": "unverified headline"
+},
+{
+"id": "8e777edd126b",
+"t": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports - Reuters",
+"u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQczhSY3hya1A5c1o5V2ZNR3RKWDhIbmF1UTZHWkMwVEVpMG9SQVcydXQ1aWxEeWs1bkVGUFlkd1VBdWVPcHh5MWVsSWZaSEpqVkFKNGVrS01GVkVsVHE0VVlTTXE4RUphVTVNVEFXbEE5SXdZb0g2bk9DdE01aGZYWnFDcmo3aUhobHg4VlJUV1FnT09GYzhLY3FKa09OUWJvUnkxbW9CNklIMHFRNnF0RlR0dHdORW9Ya0FBS3p2OFJLdVg2RVE?oc=5",
+"o": "Reuters",
+"via": "Google News: reuters.com/technology",
+"lane": "search",
+"at": "2026-12-21T05:57:48+00:00",
+"seen": "2026-12-21T11:58:59+00:00",
+"status": "unverified headline"
+},
 {
 "id": "fcedd58368ca",
 "t": "US Senate passes export-control bill amid Nvidia concerns",
@@ -2104,92 +2187,6 @@
 "lane": "agency",
 "at": "2026-12-19T15:37:32+00:00",
 "seen": "2026-12-19T15:37:32+00:00",
-"status": "unverified headline"
-},
-{
-"id": "ac148af33b63",
-"t": "Notice Announcing Upward Bound Program Competition",
-"u": "https://www.federalregister.gov/documents/2026/12/21/2026-25945/notice-announcing-upward-bound-program-competition",
-"o": "Federal Register",
-"lane": "agency",
-"at": "2026-12-19T15:37:32+00:00",
-"seen": "2026-12-19T15:37:32+00:00",
-"status": "unverified headline"
-},
-{
-"id": "9cb157cb6eaa",
-"t": "Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
-"u": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor",
-"o": "Federal Register",
-"lane": "agency",
-"at": "2026-12-19T15:37:32+00:00",
-"seen": "2026-12-19T15:37:32+00:00",
-"status": "unverified headline"
-},
-{
-"id": "6921435e9699",
-"t": "Tech layoffs 2026: Tracking all the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others - Yahoo Tech",
-"u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVXNQT0NlVHdybUxuTURyN1puQ1NCRklrdjVfVzFZQVhNbnZaVDdGdllfZVc3N1Q1bmRuYlN6REw1ZG9ad0FnUlJQakNwQkd4Vm81RW9VdTlkODZEUFc2Yk4yRWYwQ3RsLXJxd19wZTVNdjRtMWFOR2NBYWR1Y1haclRXOWpzQWpOYXF4YXkwd1hZaXhucWdkOFRXM25XX2lLT0hUN1JsOVN0YkZHaGZBeFFiemFMemdKVTZoWl8zT21ScUJ0WV9yd01qdjFtNDBBc0ZCSFBEMFA5UjRESWFnR3Ntc1Jtbkl1cXdlNFl0TzR3dndSLXlJZWlndmtxcVU?oc=5",
-"o": "Yahoo Tech",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-12-19T15:36:54+00:00",
-"seen": "2026-12-19T22:20:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "ca95d28e9853",
-"t": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google - Axios",
-"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5",
-"o": "Axios",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-19T15:34:00+00:00",
-"seen": "2026-12-20T12:47:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "e2f62c641261",
-"t": "Nvidia Can Pay a “$50 Billion Fine,” per Josh Brown. A Data Center Moratorium Is the Real Threat - TIKR.com",
-"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYzZsN2ZCUWZpVkY1Z2p6ZGNwbDZ5MDZhMnViR1Z2MEtFbjNpQXJ0TW92LUppY1NnQVdmbVByTmpSQTR0eE1GLUszdkxabXk0RF85c1AzVGVmc2V6QWppQ3BCMlc4QzlkbDJNLVpXS1dYbGFGTW00bE1qVXhhT0R6SVNjWVdOZXREaERFZ0hXSXJ0eUNjRm5fbVdGMlpLYU5BMk5vX0oxczFiNzlRWnJ0YTVpaG5Nc1g5T2c?oc=5",
-"o": "TIKR.com",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-19T15:31:32+00:00",
-"seen": "2026-12-19T22:20:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "15246bd14ff9",
-"t": "The Pentagon Reportedly Wants a $50 Billion Compute Infusion. Amazon, Microsoft and Oracle Are First in Line - TIKR.com",
-"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSzAzakVUUE1idzVabVpRRGVIM21paVpzUzN2dkNpV1BiNm1CVEtueE9IUXdvZXFDaTJEV3JnMHZGTUt0WmRfc2VvTzJCNGxKc19fOVlGMFl3RWNGNUJEaF9WTnFRbUVodFQwV1h6Mk5fb3BOSm9TT29HUUI5MXFCUE90SENRakE?oc=5",
-"o": "TIKR.com",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-19T15:31:32+00:00",
-"seen": "2026-12-19T22:20:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "51305f6a005c",
-"t": "UK–EU Competition Enforcement: Formalising Existing Co-operation - Legal 500",
-"u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQjRBQlZMbnN4cUg1ZzF1NU5uYllYX1dTSjNfOEp0ZjVmNkhOQno5b3JzNEVKa0tiZkR2eXpCR0VwbEc5WUlHYVFBbXgwcDdlVnZ2cmljNUdrVDFKeFlVNTlJZVlCVEN5Sk1rVk5WV2I3dVJPc1dla2dBWnFzSHVxNzRDbHJHQVhjWlR0cUlzbFFITDBTMEgtTUJ5eWlPbzhER1E0MXBFSXBXakxHclR2SWFUMUNXdS1HWjB6TU55UXZnMm9uSE1UNm5TMUxacXVNRXRZUjRBMnFoUQ?oc=5",
-"o": "Legal 500",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-19T15:23:23+00:00",
-"seen": "2026-12-20T12:47:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "1d74d67a5b73",
-"t": "PJM warns it may disconnect data centers on peak summer days in 2027 - Crypto Briefing",
-"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BLVpVb0hCb2xiV3pZempPTDZnREFhcnZFUTllc1BFaXNSLWstSnc5bjBVNndrX244Tm1XT3dGNndibi1haU54dGFYZURpUGxWYmlnd05fanI0blBMc0pQX2I3Wm00V3ZJZGN1UWF3RmE4Z00?oc=5",
-"o": "Crypto Briefing",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-12-19T15:18:39+00:00",
-"seen": "2026-12-19T22:20:48+00:00",
 "status": "unverified headline"
 }
 ]
