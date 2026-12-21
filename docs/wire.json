@@ -1,8 +1,18 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-20T23:54:56+00:00",
+"updated": "2026-12-21T04:15:18+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "fcedd58368ca",
+"t": "US Senate passes export-control bill amid Nvidia concerns",
+"u": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-12-21T00:19:42+00:00",
+"seen": "2026-12-21T04:15:18+00:00",
+"status": "unverified headline"
+},
 {
 "id": "bf6839663c61",
 "t": "US Senate passes new chip export controls",
@@ -2180,17 +2190,6 @@
 "lane": "search",
 "at": "2026-12-19T15:18:39+00:00",
 "seen": "2026-12-19T22:20:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "8dc28a08496f",
-"t": "Solon Township neighbors push back on seventh draft of data center zoning ordinance, call for stronger rules - FOX 17 West Michigan News",
-"u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcElybi15VGl3QlJTeWJjOG1iQ3BLeHVEMWM0SnVQZUo5OXVxR1NWWXVTNXcyd2hPSTFoWW5adTVZTl8xbUs5Ty1pVU9BMURqX2R5MkU3djZyN3U4bFJBVm1kaE40cVNNTzZ3UWp1ZWN1d25pLWpmbWtwdm4xMnJMQ25Ya2xweFZqN0hxek1obmtkb2ZlMS00MmFnQ3Zmb3ZnUUlCV05hYXY5Y0g4am5RTl9KWTl1T1F6d3kwLWVvZEVmU1IwVFR2dGYzN211YzlZWG9NeGRKeFNQeDFzV2o5RU9HWDZJanI5Vk1rVUxYZHQ1TkYyNWxn?oc=5",
-"o": "FOX 17 West Michigan News",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-19T15:12:42+00:00",
-"seen": "2026-12-20T20:42:00+00:00",
 "status": "unverified headline"
 }
 ]
