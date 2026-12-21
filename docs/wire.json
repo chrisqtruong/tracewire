@@ -1,8 +1,158 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-21T11:58:59+00:00",
+"updated": "2026-12-21T20:59:40+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "c7de6d4dbec9",
+"t": "FCC Announces Consent Decree with AT&T for Data Breach Violations",
+"u": "https://www.fcc.gov/edoc/428508",
+"o": "FCC",
+"lane": "agency",
+"at": "2026-12-21T20:59:40+00:00",
+"seen": "2026-12-21T20:59:40+00:00",
+"status": "unverified headline"
+},
+{
+"id": "b6d60c2b02b5",
+"t": "FCC Streamlines Pre-Approval Guidance Process for Trusted Test Labs",
+"u": "https://www.fcc.gov/edoc/428514",
+"o": "FCC",
+"lane": "agency",
+"at": "2026-12-21T20:59:40+00:00",
+"seen": "2026-12-21T20:59:40+00:00",
+"status": "unverified headline"
+},
+{
+"id": "0dce3fcd37eb",
+"t": "Democrats call on DOJ to probe Nvidia acquisition of Hugging Face",
+"u": "https://www.politico.com/live-updates/2026/12/21/congress/democrats-call-on-doj-to-probe-nvidia-acquisition-of-hugging-face-01223072",
+"o": "Politico",
+"lane": "news",
+"at": "2026-12-21T20:01:22+00:00",
+"seen": "2026-12-21T20:59:40+00:00",
+"status": "unverified headline"
+},
+{
+"id": "ce1caf3b02ad",
+"t": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+"u": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-21T19:56:26+00:00",
+"seen": "2026-12-21T20:59:40+00:00",
+"status": "unverified headline"
+},
+{
+"id": "221a616ef69d",
+"t": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+"u": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
+"o": "Ars Technica",
+"lane": "news",
+"at": "2026-12-21T19:08:04+00:00",
+"seen": "2026-12-21T20:59:40+00:00",
+"status": "unverified headline"
+},
+{
+"id": "5c9f69a45347",
+"t": "Proton takes on Google Translate with a privacy-focused translation service",
+"u": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+"o": "TechCrunch",
+"lane": "news",
+"at": "2026-12-21T17:42:29+00:00",
+"seen": "2026-12-21T20:59:40+00:00",
+"status": "unverified headline"
+},
+{
+"id": "0a441c9441df",
+"t": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+"u": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
+"o": "Wired",
+"lane": "news",
+"at": "2026-12-21T16:23:31+00:00",
+"seen": "2026-12-21T20:59:40+00:00",
+"status": "unverified headline"
+},
+{
+"id": "dbf4e46564c3",
+"t": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+"u": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-21T15:53:48+00:00",
+"seen": "2026-12-21T20:59:40+00:00",
+"status": "unverified headline"
+},
+{
+"id": "ddf44a4cc7fe",
+"t": "Nvidia withdraws from SBTi carbon emission initiative",
+"u": "https://www.datacenterdynamics.com/en/news/nvidia-withdraws-from-sbti-carbon-emission-initiative/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-21T15:52:17+00:00",
+"seen": "2026-12-21T20:59:40+00:00",
+"status": "unverified headline"
+},
+{
+"id": "c36169b06780",
+"t": "Power Upp acquires site in Andrews County, Texas, for 200MW off-grid data center campus",
+"u": "https://www.datacenterdynamics.com/en/news/power-upp-acquires-site-in-andrews-county-texas-for-200mw-off-grid-data-center-campus/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-21T15:43:09+00:00",
+"seen": "2026-12-21T20:59:40+00:00",
+"status": "unverified headline"
+},
+{
+"id": "7fe9f3b6e6fd",
+"t": "Years of Flock data is slated for deletion",
+"u": "https://www.404media.co/years-of-flock-data-is-slated-for-deletion/",
+"o": "404 Media",
+"lane": "news",
+"at": "2026-12-21T15:22:45+00:00",
+"seen": "2026-12-21T20:59:40+00:00",
+"status": "unverified headline"
+},
+{
+"id": "6f66ab28bc63",
+"t": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+"u": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+"o": "The Verge",
+"lane": "news",
+"at": "2026-12-21T15:19:38+00:00",
+"seen": "2026-12-21T20:59:40+00:00",
+"status": "unverified headline"
+},
+{
+"id": "93abee23a27e",
+"t": "FERC approves natural gas pipeline set to power Oracle's 2.5GW Project Jupiter data center in New Mexico",
+"u": "https://www.datacenterdynamics.com/en/news/ferc-approves-natural-gas-pipeline-set-to-power-oracles-25gw-project-jupiter-data-center-in-new-mexico/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-21T15:16:35+00:00",
+"seen": "2026-12-21T20:59:40+00:00",
+"status": "unverified headline"
+},
+{
+"id": "77363bb4551a",
+"t": "Navy Submarine Construction Programs: Persistent Challenges Hinder Progress",
+"u": "https://www.gao.gov/products/gao-27-109418",
+"o": "GAO",
+"lane": "agency",
+"at": "2026-12-21T12:20:55+00:00",
+"seen": "2026-12-21T20:59:40+00:00",
+"status": "unverified headline"
+},
+{
+"id": "5ac83c0881b5",
+"t": "“The answer is no”: What comes next after Americans voted against data centers?",
+"u": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+"o": "Ars Technica",
+"lane": "news",
+"at": "2026-12-21T12:00:51+00:00",
+"seen": "2026-12-21T20:59:40+00:00",
+"status": "unverified headline"
+},
 {
 "id": "af6f5a2bce16",
 "t": "Top Democrats warn Nvidia’s $13 billion deal could cement its AI dominance - The Washington Post",
@@ -2023,170 +2173,6 @@
 "lane": "news",
 "at": "2026-12-19T17:00:41+00:00",
 "seen": "2026-12-20T06:29:29+00:00",
-"status": "unverified headline"
-},
-{
-"id": "c5e144db86e1",
-"t": "US attorney general says tech companies should help access encrypted evidence - Yeni Safak English",
-"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTXRYM0pnckdJVTRXOTZtRWZNY0g3ZWstc19McXJJNjZXalRCZUdpNlM4ektoSkFLdmhZSlk1S2ZGak5fMXZCVW1aMWFGODJmT3Mtb0ZxcE56T3F0TVM0OEVmcUpPRWczcVdRQTBnVFhKdjZEcmJDLTZvbEdWTnpFQWZqZzV6TlMtUzNkT2lGRmRBQnhHV0lsRWJPU3o4WHJ0Mm9MeXJoN29QWE5VcHpnSGUtQVRpODQ?oc=5",
-"o": "Yeni Safak English",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-12-19T16:55:20+00:00",
-"seen": "2026-12-20T12:47:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "f8fa3b87df24",
-"t": "Hochul slashes her way through data center bill, seeking deal - TheDailyNewsOnline.com",
-"u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNY3BXVFVqVS1EeUtWQWFIQkk3MEF6V3BvWDl1WFBkdXUxQ3JiN2p2NGNmZVVCQnlGaFhndmQ5R3VqTXFkSzFqR0FVc0RtYndnaEZVb3BFX29Pc0d2NXJjdl9hRVppLThLWkNMQ1laLU54MHh6THZFazlyVnlkR2ZjYUI5THJ0M09NTWNQSGN3cTNxTXh0VU54NUlDZHMtRi1XRzlObDFEUDcydHVJbW1tbGQ0ekJuRlViX3FCendFVWhNcGNiQXJIcXoyV3BHRFlidXJtclZBSmlZX3FPazZubzJ0ZHc?oc=5",
-"o": "TheDailyNewsOnline.com",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-12-19T16:45:00+00:00",
-"seen": "2026-12-20T20:42:00+00:00",
-"status": "unverified headline"
-},
-{
-"id": "4c3d9d986f33",
-"t": "Santa Clara County to use AI surveillance tools in its jails - San José Spotlight",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNmQtQVVnSE5YQ0xxQ0wwTEdYQUF6cXpyR251dHJ1UnhIRmgxaFE4VFgwdDFDUmIySDU3SUNCWTdpUUs1NzVmWUlQbDU2UFJKNEhobmdzZW9zMVp3THhfUlZWRFF2YXF0cHJNN2otem5kUFo5LTloeVpRc2hzbHB6MzNCYVM2NG12UEladmx1S2doVkVP?oc=5",
-"o": "San José Spotlight",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-19T16:36:18+00:00",
-"seen": "2026-12-19T22:20:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "4cd1638a1cf5",
-"t": "Lawmakers eye data center moratorium as Virginia environmental coalition ramps up pressure - WJLA",
-"u": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNRU1Zd0dqS3ZvMWtjRk5RZHhMb09teTlUcGlxbWh4NFV6RGlTeXRUV1JjcEZDTzMzcTdCZnUtanRRVDgzSGYzblZsV3BHelpoVllSUWx5TWNlRWtiY0tUOWhKMzhrNFJRTkxKa3IyUmNFMXkxNFg5dnpDdFRFVTlleHBOeEVRS2ZTZnpVNEJibjJLaWpCb04zaUpXYTdTcV9WWFp1ZUVrN0w3aC1FZXg5ak0wSHhFWHpFb0hzdXh5RzVRQkdTYzRUdVdpRXpLZ0VnZS02dWJTSHJ4SG52NUpabmJvcjJHd2lOa0REZEdXU0F6Q1lCaWtfcDl3cFhFMnhoWXRBQ2lvNDRZcVJ2SjQzOHBvQTJ4U01RN1o5bjhQOHFDb29CRUlV?oc=5",
-"o": "WJLA",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-19T16:21:44+00:00",
-"seen": "2026-12-20T06:29:29+00:00",
-"status": "unverified headline"
-},
-{
-"id": "27f9098f4e22",
-"t": "Memmingen council advances zoning for three-building data center campus - ET Datacenters",
-"u": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPdUJSTF9ZRWk1aHE4c3Q4QmpULUlRcFloTnlyMUVERzB4Z0dUdGpaVFhaVDZkM21YT2hDSEcwanYwcWh3YmcxeHlGSEFiMXU1VUtNUVVGYndNcTNmOEFEN0Q5d3YxRXFRSEN3UjFnT2pheG1SbFZzNDBacEZmTVhrRGxNQVRSZzF3ODFUcGRpRTNvSlZ3U3g0Qk9raElxdmdSeXJ5VThvTm0yQUZ4OWxoT21ZOGJyMERLajZPbG9mb0NBaUVYN3JiN0F1V3FuaXJQMGc5VGpVM1FvRkNmXzhVNGZvZ3UwU0N2UW9kNEVOMDcyYVgyOUZubGRnbzB0U3oycDJ1dnNnNFMzR21DU2F0bUNsbkNIeG8yUmRMMWhocEVJRzA4RFVZZTRrTkVqeVBxWjRyUNIB_gFBVV95cUxQWHNsN0lsMXktU1BzZk5lUkphUjVvbFZpRU1SWDgyQ0hYRzBOS3FBWWdiMFhDRnhpdjliZkx2SGpyZVJia3F0bFU5UTZQTmFhMWhZNHN2U0EwWG5kU0hKUThsZDhacTkwXzNVSVBzUTdjc25XNUtFWU0wVnZfN0JJQ1pCQlhxLXZiUTVWdGY2U0Q1REU3Mk5fWVloN0RBZXAtV0tlbkxzTkREekNzT2loa2FEVGl4MnhjMUhuS002VlhMRHVPRDlSOUZ3a3RMNGlCQmszaFEtVk0wUndNdzl4WS1wckNPLXVzdkhNVVdCQmNIVnV1Y0xLSzNHUTVRdw?oc=5",
-"o": "ET Datacenters",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-19T16:19:08+00:00",
-"seen": "2026-12-19T22:20:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "960f2f780e25",
-"t": "Saline Girls Basketball Picks Up Pair of Wins - The Sun Times News",
-"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1d2FvcmlwcGw0V0Z5amFCQmxtcjdoYlRSQVRXV016WXVfYXdmMWlGNmxNUUtSdFdneVhvNXNIYk1YTlowdVQ0QjRrbWdwaENldlBNcDY5RHNkMmVpUVJrN0E4UTJXWlRsTWl6TDcwM0JmNVlIcUItNXB0RUVmLW8?oc=5",
-"o": "The Sun Times News",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-12-19T16:18:46+00:00",
-"seen": "2026-12-19T22:20:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "4fb234039a9e",
-"t": "Google’s reported $1 billion FTC deal would give schools a Search AI escape hatch - Digg",
-"u": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBid1lXX1djS1FGQmVTcnpPeEthT1RSSDhoaUFpX0VTLXJXNjNlSXlpQlFuclZnX09UOWdyR1cxV3lOZ1lK?oc=5",
-"o": "Digg",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-12-19T16:12:45+00:00",
-"seen": "2026-12-19T22:20:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "7d29eabea706",
-"t": "What Does Lockheed Martin (LMT) Guam Defense Contract Mean For Investors? - Yahoo Finance",
-"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeXcxOHh4NTVpU0VWZUFlXzVFZHItNWNvMENsRmktMmtITExpUHE2OGlCNnBlZkxfUHR4R19UZ3FRVy1yOWM0RDBOQ2xuZnNaUFMtQkFkTG1SaS0xZ2lUZEk2WFRqU01ENGxCbHBzOWN3aGUwSTUteTMzVlNCak0xZC1pUWs3V08zRnlmTDQ3R2ZQTnl3YjExakt3?oc=5",
-"o": "Yahoo Finance",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-19T16:11:16+00:00",
-"seen": "2026-12-19T22:20:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "e38d0665b862",
-"t": "What Does Meta (META) Face From A New UK WhatsApp AI Probe? - Yahoo Finance",
-"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNalVpN2FYa1pYUDBweDJaanpjcnlITGpxdE1fWXlmMENXYlZIdElmX3Q4VXJIZ3RLalZWZXR2MHREQWwza1czbi1wVTRMN0pXZHBqOHZUZHRGRGtUbExObDRyRkRlMTZLNEl1bFJOWmlJcnBnc3dRYkVVczNJTUpYbVlOOHBHc3ROX3lrS2o4aw?oc=5",
-"o": "Yahoo Finance",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-19T16:07:58+00:00",
-"seen": "2026-12-19T22:20:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "7c0b71649912",
-"t": "Setback for Meta: $2 billion deal to acquire Singapore-based AI startup Manus cancelled - TechPana",
-"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeTN4ZGtxdVJVX3l5cDAxRkc0Q0h0aWRHUEhGSVhVajVZckxIWXo5YlRyYmtCck9XcnVqcWVab0xPb2ItamlaQ0xubFhPVExPQlhsc1hTVm1IclRsd1FOeDlwQ3hBdUVZQS1RQ3RaaFlsSHo5cEFNV2NmYWtfQVZuUlRJNU4ya25CWGt1WDltLTBWNVlBdktzMGpRc2I5SmxaMmdqMHFRT2FUbllEQ2c?oc=5",
-"o": "TechPana",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-12-19T16:06:19+00:00",
-"seen": "2026-12-20T20:42:00+00:00",
-"status": "unverified headline"
-},
-{
-"id": "18c52be6bc37",
-"t": "Brokers Are Selling a Chance to Collect Google’s Monopoly Money - Bloomberg.com",
-"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa3BEVDNmdWJtbWhVX1J3Z0dnLTM0aUdPc0h6SngtczdvX2U0UHlvVnI4NW9ZZGdyT2pSQm9tR1lDOGx3NjloNFBzU0xyMFFNQXlPMHpWTXVZeExRalFBeWI1WFh1bE02TUZGcTR4bnZvdHJWaWI1amg0aXdYdzA2bnlsLVVVX3VaQmhmZkdpclk3X1ZXZFJVc2tsUUhWQ0NONElpblZUUVotejhuOWRWTjZqcVF5TnNT?oc=5",
-"o": "Bloomberg.com",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-19T16:00:02+00:00",
-"seen": "2026-12-19T22:20:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "7342eebb3035",
-"t": "FTC and DOJ Warn Tech Giants on AI Reverse Acquihire Deals - Dosya Haber",
-"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVXYtODlNQm9Pb3FRaXcxUk9VaTRneGR1M25DcDlNY2tsa3ZscDVQekVINXBGYUxkNEVsajNnVzc3RjZFek93elloZDF2WE42RER3VUJqTlRiX2dENWNwMmlVR3pUVEVMU1pxRkt4LWFtd3JSVHNEZHdaZm5RZ2tQRm0td0FiQllTbEk5Sk1tQVpLTkp2djhYdkxXbUhqU1N5LVBR?oc=5",
-"o": "Dosya Haber",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-19T15:53:09+00:00",
-"seen": "2026-12-20T06:29:29+00:00",
-"status": "unverified headline"
-},
-{
-"id": "af02b1304195",
-"t": "TikTok · Trevor Noah - Howl.link",
-"u": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE44SGlyYVgyYV9oOGFVRktoYW5FV1BWV0d5cmVRb2FVekN3UjktUXllajlUeDdhUENqT3ZV?oc=5",
-"o": "Howl.link",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-12-19T15:40:00+00:00",
-"seen": "2026-12-20T20:42:00+00:00",
-"status": "unverified headline"
-},
-{
-"id": "d0383020bfcf",
-"t": "‘On paper I earn well’: Debt, medical bills leave 27-year-old earning ₹25 LPA with zero savings amid wedding, AI fears - Livemint",
-"u": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNUUpjbzc0b1Z6QTJ2NHFBSlAzRVRsQU13R0dHN3FCTGVicUpGMmdQYmpmUjFoOTRsUndHUHFTaFJldVZoWGdzNE1jY2d6UkdjZVd2VHpybGYyV2pqOUhYX3ZHZ1pMU29pWk03Z05JdE1GNlR2cTh0Qi0zWElNM0RVY0l4azdDQzAyZUh5VzF5VHIyWHl6Q2NJY3B5NGFaakh1ajhwU0lfWndPd2wyTmpITnVqX3g1VGRrZGtXNDMzQkJILTE3c05EVjBnQi1zRFdZd1ZtWUlyYWFadEdadHFGc3NNOXVIRFUtYVBtLWZ3bl8xczNyNXljU2FsMk12eXJGZS0wWG5VbmQ2dHB10gGSAkFVX3lxTFAwa2daeUJvYkxQb3o4c0loWGFkbGhZYVgtMHFjUElRaDYxNExhN1ZCZ0tqbEtKdkhMUmtwNHIxeFl1SXJFOE1xdnpUMTFxSVE2UlROZXJ2NDZrcFk5Yks1Ujg1d2U5M1JaV0JmbzAxTHVqemNUSENreTJCWmV0LWx2VDdpZXJUUkhjVkh6T0ZBQzg1ZFRpMDMxd2h3X2FrdjB0eUNnVWdXcVZCM0dwaGt0U2hGSFZMZ0ktVWhCd25JRVFnb0lSNHdJWWhrYnd2V0s4RGRjem5OMmM1dndxeTlTMzdxQ3VRVzFraVdxZWdJRFRlZHpnZEx2Nm5NM0ZVNlNKakVRMzFhZE1XX19WS2lmYmc?oc=5",
-"o": "Livemint",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-12-19T15:39:48+00:00",
-"seen": "2026-12-19T22:20:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "63eb9a7b6eb5",
-"t": "FCC Proposes Over $1.3 Million Fine in the First Enforcement of Its 'Know Your Upstream Provider' Rules",
-"u": "https://www.fcc.gov/edoc/428477",
-"o": "FCC",
-"lane": "agency",
-"at": "2026-12-19T15:37:32+00:00",
-"seen": "2026-12-19T15:37:32+00:00",
 "status": "unverified headline"
 }
 ]
