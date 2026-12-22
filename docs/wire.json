@@ -1,8 +1,78 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-21T20:59:40+00:00",
+"updated": "2026-12-22T02:37:30+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "8591a7b6cffb",
+"t": "House unanimously passes microchip export overhaul amid Nvidia scandal",
+"u": "https://www.courthousenews.com/house-unanimously-passes-microchip-export-overhaul-amid-nvidia-scandal/",
+"o": "Courthouse News Service",
+"lane": "news",
+"at": "2026-12-22T00:26:40+00:00",
+"seen": "2026-12-22T02:37:30+00:00",
+"status": "unverified headline"
+},
+{
+"id": "73718ec6f837",
+"t": "Nvidia scandal propels Congress to crack down on chip exports",
+"u": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+"o": "The Verge",
+"lane": "news",
+"at": "2026-12-21T23:05:26+00:00",
+"seen": "2026-12-22T02:37:30+00:00",
+"status": "unverified headline"
+},
+{
+"id": "b0ea751079b3",
+"t": "Congress approves warrantless surveillance — but swears change is coming",
+"u": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+"o": "The Verge",
+"lane": "news",
+"at": "2026-12-21T22:41:50+00:00",
+"seen": "2026-12-22T02:37:30+00:00",
+"status": "unverified headline"
+},
+{
+"id": "b2a136a8be46",
+"t": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+"u": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+"o": "NPR",
+"lane": "news",
+"at": "2026-12-21T22:29:58+00:00",
+"seen": "2026-12-22T02:37:30+00:00",
+"status": "unverified headline"
+},
+{
+"id": "054558035ae6",
+"t": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+"u": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+"o": "Wired",
+"lane": "news",
+"at": "2026-12-21T21:52:38+00:00",
+"seen": "2026-12-22T02:37:30+00:00",
+"status": "unverified headline"
+},
+{
+"id": "9e3fa7a1d748",
+"t": "Data Centers Are Coming to a Drought-Prone Texas County. How Much Water Will They Need?",
+"u": "https://insideclimatenews.org/news/21122026/data-centers-are-coming-to-a-drought-prone-texas-county-how-much-water-will-they-need/",
+"o": "Inside Climate News",
+"lane": "news",
+"at": "2026-12-21T21:43:57+00:00",
+"seen": "2026-12-22T02:37:30+00:00",
+"status": "unverified headline"
+},
+{
+"id": "28eb4f6f5d50",
+"t": "House sends China chip sales crackdown to Trump's desk",
+"u": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
+"o": "Axios",
+"lane": "news",
+"at": "2026-12-21T21:34:59+00:00",
+"seen": "2026-12-22T02:37:30+00:00",
+"status": "unverified headline"
+},
 {
 "id": "c7de6d4dbec9",
 "t": "FCC Announces Consent Decree with AT&T for Data Breach Violations",
@@ -134,6 +204,26 @@
 "status": "unverified headline"
 },
 {
+"id": "51914e67e503",
+"t": "Five Ways the New Congress Should Rein in Immigration Surveillance",
+"u": "https://techpolicy.press/five-ways-the-new-congress-should-rein-in-immigration-surveillance",
+"o": "Tech Policy Press",
+"lane": "news",
+"at": "2026-12-21T14:09:00+00:00",
+"seen": "2026-12-22T02:37:30+00:00",
+"status": "unverified headline"
+},
+{
+"id": "a88580daee46",
+"t": "The Manchester Compact on AI Should Give Communities Power, Not Just Protection",
+"u": "https://techpolicy.press/the-manchester-compact-on-ai-should-give-communities-power-not-just-protection",
+"o": "Tech Policy Press",
+"lane": "news",
+"at": "2026-12-21T13:59:12+00:00",
+"seen": "2026-12-22T02:37:30+00:00",
+"status": "unverified headline"
+},
+{
 "id": "77363bb4551a",
 "t": "Navy Submarine Construction Programs: Persistent Challenges Hinder Progress",
 "u": "https://www.gao.gov/products/gao-27-109418",
@@ -244,6 +334,26 @@
 "lane": "news",
 "at": "2026-12-21T00:19:42+00:00",
 "seen": "2026-12-21T04:15:18+00:00",
+"status": "unverified headline"
+},
+{
+"id": "ac148af33b63",
+"t": "Notice Announcing Upward Bound Program Competition",
+"u": "https://www.federalregister.gov/documents/2026/12/21/2026-25945/notice-announcing-upward-bound-program-competition",
+"o": "Federal Register",
+"lane": "agency",
+"at": "2026-12-21T00:00:00+00:00",
+"seen": "2026-12-22T02:37:30+00:00",
+"status": "unverified headline"
+},
+{
+"id": "9cb157cb6eaa",
+"t": "Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
+"u": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor",
+"o": "Federal Register",
+"lane": "agency",
+"at": "2026-12-21T00:00:00+00:00",
+"seen": "2026-12-22T02:37:30+00:00",
 "status": "unverified headline"
 },
 {
@@ -2053,126 +2163,6 @@
 "lane": "search",
 "at": "2026-12-19T18:12:08+00:00",
 "seen": "2026-12-20T20:42:00+00:00",
-"status": "unverified headline"
-},
-{
-"id": "f1354c5eda9c",
-"t": "CISA Contractor Sorted Americans by Politics and Trust, Then the Contract Was Renamed - Reclaim The Net",
-"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcUxHSThNXzRkWDZTc29kVGJKUXJwVkxiSm1qeWZGZDNiQkJ6N3NSdEJ0ZUpyOGhodUhLemljajJnQ3VRSkFUSFdiZE56U2NVVXBrdTY4TmNFMnBCckdzN0w5clZsd3dOVjdPVkctVVViSmQ4Skx6S2x1eURrOGplNS1VVmg?oc=5",
-"o": "Reclaim The Net",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-19T18:07:19+00:00",
-"seen": "2026-12-19T22:20:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "50787a9b0782",
-"t": "Ice Make signs JV deal with Galilei for ₹1,800 cr raise - scanx.trade",
-"u": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOcFJGeFpua0ZQZDlqVE5iUkdlOGZTMXVBOXVXR0d3aE5ZOXptNTdELUw1dVl5U2pyZHNKR3J2bW43OWx5a1I4RTBuc2hIVC1rWmhocWRsRHdkbVcxWnFNTmVKVWlCWlpaQ1pQR0lXZjF4RGRnVk0zQUxCb0hvQUVCbjEybG9xZ1RxTHQzYzlnZUlwTDJlZ0pNVkR1NG9qX3cwbzdMX2NRNFNMSWw1bWt5STJrWFlwZjdHUFpJSEJKbkhWbE8wcG9PeWNfYjJwdjJkUWswdUZITFAzUHZUUlRDcnRNWGNYckFhUEROYTVlNWYyQjlHU29ud2w0azNIbDVBZkZGdjN4NnBlTUtKOEg5YzBpWXI?oc=5",
-"o": "scanx.trade",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-19T18:07:12+00:00",
-"seen": "2026-12-20T20:42:00+00:00",
-"status": "unverified headline"
-},
-{
-"id": "44f2210daf4e",
-"t": "Google DeepMind Interpretability Lead Resigns Over AI Development Pace - streamlinefeed.co.ke",
-"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV3lsbmhzOFpIaWVsZXU0VTJEbTlGOEIxOUxDNHF5U2JtWHVEVkNoREdLSkRTNVl6NHFPVHNGX2kzSlcwZEprVkF6OTVZTGRPeGNKRHJaQlF4b0dnQU11X0lKYmJidzRQRERLUnQ2VWtEdjc3TS02MFFRWXo3YkN5MVNCM0NYc1BZUkZjdEhxQjA2UkNCWTJSUmNNWnh3dUZhZ1pQZ2o2cw?oc=5",
-"o": "streamlinefeed.co.ke",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-19T18:04:00+00:00",
-"seen": "2026-12-19T22:20:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "1432fefe6400",
-"t": "Fraudsters use fake traffic violations to lure Kenyan motorists into suspicious payment websites - TechTrendsKE",
-"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GM2h2aVpEWEwzd1lqZ2F0Uzd5aXRaNk1ET0tVWjFhWTJpdG1MdjB1UlZxcUxwQ0JUcjR2MEphU2tlOW12MFZhNUtlalNhczdtWi1WSWFpTVpqUXV0bm8wUXZqOTRvOHd3Q0w1WTMzV2xmOVRhZ01TTExR?oc=5",
-"o": "TechTrendsKE",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-12-19T17:59:09+00:00",
-"seen": "2026-12-19T22:20:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "375e06e96ba0",
-"t": "Lemme Acquisition: $1B Deal and the PR Behind the Sale - Everything-PR",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxWDlZelVzQUNMcjBQemFXX1dQM2w4NGNVTW1mMzZEd0pmX09lM1Rac2p3QmItWWttRFlERG5CNlZSU2NvME9lTEZZYWU4QmNDcHNuUEFUaTZKczVuOFpKNzBYTDNQSEYw?oc=5",
-"o": "Everything-PR",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-12-19T17:48:48+00:00",
-"seen": "2026-12-20T20:42:00+00:00",
-"status": "unverified headline"
-},
-{
-"id": "6b4e79412b5b",
-"t": "Liberty County planners propose data center ordinance - The Current",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdm9xZkRTal9vUnlLeHRvV1Blbmw0MnlvaUdjSVgtTXotVlYwR3lKQTE4ejN4dnhuTFFCQlJUSDNURlJuS2d2Nmk0TTNHOS1CUk5BeU5TTUI2TnRVYU1KWC0wLUxQYm9mTEJUVl9aS3F1eEEwbEtuX2FzQWpXVzlxZV9yWkJXTS1hU0d1MHNZV2FMamdS?oc=5",
-"o": "The Current",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-19T17:23:47+00:00",
-"seen": "2026-12-19T22:20:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "2c54a0296958",
-"t": "West Richland passes new data center codes, residents react - AppleValleyNewsNow.com",
-"u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdlBoamU2Z3dmYXo0bEl4RDVZbXlqR1ZDRHB5cXBGbVBiUW9LSjVzWTVLTHprQ2xXd1pfU0w5YmlLUTZIeGQzdmJVXy1VYzBPOWlIUjVmc0kycGhoeE8wd0lPeERuRm5kZS1DcjBCdERGck1DSDVNeDh3MzNYTHE5YjJZLUdnY2VCb08xZUR0QVV0Vm1WRmdwYkhiOGI3RUpac1Nsa1Mzb0dFcTBLLVhOSXR6Z3E2cmIzUXpjd3A3UGlYNldSNS1ydHliR1p6dVBMZTBKNi1TS2JuZ0ptOVp2S3p3?oc=5",
-"o": "AppleValleyNewsNow.com",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-19T17:19:14+00:00",
-"seen": "2026-12-19T22:20:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "6bd25e472455",
-"t": "Palo Alto to Acquire Clutch for AI Agent \"Non-Human Identity\" Management, Integrating into Prisma AIRS - BigGo Finance",
-"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2dUxReGJsV084ZTZxR3lvN2ZJRHVtWUtVb0YxTGZDcklsbW01UktFR2RncW9SanM4bW5veXJKMjdCRFFyTGQzMzV6OG4zb3NjQTFtMXpQemQ0emd5dVJYRHV0bFYzZmtNNmlld3Y2cFVaMXBXMkE?oc=5",
-"o": "BigGo Finance",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-12-19T17:05:00+00:00",
-"seen": "2026-12-20T06:29:29+00:00",
-"status": "unverified headline"
-},
-{
-"id": "dbb386d23a32",
-"t": "Spotify Cuts 400 Jobs, Meta 8,000: Tech Layoffs Tracker - shattered.io",
-"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQUhsc0x5bEh3QlFjS2pGdWVyRGdnbTZld0hEWnFteHJrekNmV0wwb1pmc0ZFWTBCeXViTGluLUlSenhPMFRiVVNLRFhRdWZydlJ0SDVlRzZPbE9PZW1PR29vUUY5WGgzYTVUb2p2WTVqRGVkbjlWaXYwaFl3ZzJaMTRSbTRabU5wZ0JVa1lqMlFVbk54dUo2NlA5cXk4UQ?oc=5",
-"o": "shattered.io",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-12-19T17:03:13+00:00",
-"seen": "2026-12-19T22:20:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "1d93d68bf03d",
-"t": "Layoffs At GameMaker - GameDev.net",
-"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QVkdBZzRabmM3Y25Bc2xBbWptLW9vNVl1VjVUdFZwNEREdjhkZjc3RFZIa0ZJM0h2VmM0cDNhMWg5SnBvWTgxY2pUZjZYNUF0TGpCb2tvZWJxUnczTGNUcg?oc=5",
-"o": "GameDev.net",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-12-19T17:02:12+00:00",
-"seen": "2026-12-20T12:47:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "0a5d666f9e61",
-"t": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
-"u": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
-"o": "The Guardian",
-"lane": "news",
-"at": "2026-12-19T17:00:41+00:00",
-"seen": "2026-12-20T06:29:29+00:00",
 "status": "unverified headline"
 }
 ]
