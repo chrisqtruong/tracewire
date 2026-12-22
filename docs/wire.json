@@ -1,8 +1,48 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-22T02:37:30+00:00",
+"updated": "2026-12-22T09:33:06+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "cdf16b51bf20",
+"t": "Chip stocks fall after House passes bill tightening AI export controls",
+"u": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-22T09:26:33+00:00",
+"seen": "2026-12-22T09:33:06+00:00",
+"status": "unverified headline"
+},
+{
+"id": "7b4b1db580b4",
+"t": "The End-of-Year Review Supplement",
+"u": "https://www.datacenterdynamics.com/en/magazines/the-end-of-year-review-supplement-2026/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-22T09:01:00+00:00",
+"seen": "2026-12-22T09:33:06+00:00",
+"status": "unverified headline"
+},
+{
+"id": "6fd435539b5c",
+"t": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+"u": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-22T08:03:00+00:00",
+"seen": "2026-12-22T09:33:06+00:00",
+"status": "unverified headline"
+},
+{
+"id": "d67985c77bf8",
+"t": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+"u": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-12-22T03:55:45+00:00",
+"seen": "2026-12-22T09:33:06+00:00",
+"status": "unverified headline"
+},
 {
 "id": "8591a7b6cffb",
 "t": "House unanimously passes microchip export overhaul amid Nvidia scandal",
@@ -2118,50 +2158,6 @@
 "via": "Google News: dc-incent",
 "lane": "search",
 "at": "2026-12-19T18:30:00+00:00",
-"seen": "2026-12-20T20:42:00+00:00",
-"status": "unverified headline"
-},
-{
-"id": "f4875840205b",
-"t": "Amazon Filed for 3,223 West Coast Layoffs, 20% of 16,000 - FourWeekMBA",
-"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT2J3d3RsZ3ZlZXNFb2FFTlVuTzR5eWo2Ujl4aUVZQjdwRWhoeW13OVVqNzh4RWhpVVVuS3JaeVBVOTFsX3Z3RldUZWo4bUN2NThjRWh5QkVncW14cFdiQlBrN2J6VW1TM3dwemFlN2taRWxMbTJncUpfZURwZk9qRE55Zkd4QjQ?oc=5",
-"o": "FourWeekMBA",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-12-19T18:29:19+00:00",
-"seen": "2026-12-19T22:20:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "6c54c456ddae",
-"t": "Mexico-EU Antitrust Cooperation: What Cross-Border Businesses Should Expect - Legal 500",
-"u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZVRtQmN6R2ZscGk4YWk4NWNUZzVDcXQ2dk02d0EwcTI2VjV2NExKLS10UkxuT2NHRENKRnpnaHVlOTZoWVdqUzlGMDVEa2diUm8xbHNwdHNBNmNMN09tMmgySXcxc19RU2dRekt6R2ZlZk11MkE4ZE5SYW40b0RjRTNCVjRSRE9wLWNuZThoOU51T2x6azJvMW1NWFpVQ3JyYndNbVZCZ2N5UkhoOW5idUJVbnJHb1BFV092ZDJPMDBIUFp4OE1BNndDaTlJS3NvODJHZ1lGM0FTeDl0SlE?oc=5",
-"o": "Legal 500",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-19T18:22:21+00:00",
-"seen": "2026-12-20T12:47:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "1fe213ef369c",
-"t": "Guadalupe County Residents Challenge CloudBurst Gas Plant Permit - Hoodline",
-"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQamtMQm1GYXAyTXJweUtfMkRPdUtORDlNb2QtWmtXRWVSSFFkZXp3a1VlRmx3STdnRXMtUmdxMTNBV2hVdjZTM1ZYNVhGMVp6MkxlRkNDUUI0WHV2UnNjekFFTFU5dUxyNDAweC1HakV5UmJfamVEemxJWTh3SG5uNFcwRlZHb21oemc4TWROY18xemRvdG0zSlU5UnQ2VnhNR0stSkd3TQ?oc=5",
-"o": "Hoodline",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-19T18:21:34+00:00",
-"seen": "2026-12-19T22:20:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "ed389e8dafa9",
-"t": "Microsoft gaming division faces massive layoffs - Nacionale",
-"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeUpScUV5OXYxbkZWV3d6TEtlUHNoM21mT0ZCS2VoYlpSU1VPd2xIOHBHVEthZUo2SmZwaEZUNFR0YXVTS2FBRm1jLThzRkFsTGJhbmNzWDBVUF9uVGFjaTVnZFBFUE0xSEhzQ0YyOC1aTjhRNWR2eTdkamZaX3gtb21ZdU1LanMxZ2dpYXR3dnZXTVFaVm4xQWVIRVpENWJ3RnNaM0VzR1hmQ1E?oc=5",
-"o": "Nacionale",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-12-19T18:12:08+00:00",
 "seen": "2026-12-20T20:42:00+00:00",
 "status": "unverified headline"
 }
