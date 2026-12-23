@@ -1,8 +1,98 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-23T16:01:55+00:00",
+"updated": "2026-12-23T21:15:13+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "bf072cbbcd4f",
+"t": "FCC Announces Fast-Track Spectrum Licensing for Recurring Public Events",
+"u": "https://www.fcc.gov/edoc/428542",
+"o": "FCC",
+"lane": "agency",
+"at": "2026-12-23T21:15:13+00:00",
+"seen": "2026-12-23T21:15:13+00:00",
+"status": "unverified headline"
+},
+{
+"id": "a43166f9323f",
+"t": "TikTok’s parental controls violate Texas law",
+"u": "https://www.courthousenews.com/tiktoks-parental-controls-violate-texas-law/",
+"o": "Courthouse News Service",
+"lane": "news",
+"at": "2026-12-23T20:07:17+00:00",
+"seen": "2026-12-23T21:15:13+00:00",
+"status": "unverified headline"
+},
+{
+"id": "124e75b321a3",
+"t": "Virginia shoppers haggle with Costco over data privacy",
+"u": "https://www.courthousenews.com/virginia-shoppers-haggle-with-costco-over-data-privacy/",
+"o": "Courthouse News Service",
+"lane": "news",
+"at": "2026-12-23T18:50:06+00:00",
+"seen": "2026-12-23T21:15:13+00:00",
+"status": "unverified headline"
+},
+{
+"id": "15e02a7a9121",
+"t": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+"u": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+"o": "Ars Technica",
+"lane": "news",
+"at": "2026-12-23T18:30:32+00:00",
+"seen": "2026-12-23T21:15:13+00:00",
+"status": "unverified headline"
+},
+{
+"id": "c5422d67a938",
+"t": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+"u": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+"o": "TechCrunch",
+"lane": "news",
+"at": "2026-12-23T18:12:10+00:00",
+"seen": "2026-12-23T21:15:13+00:00",
+"status": "unverified headline"
+},
+{
+"id": "c5d3ce685068",
+"t": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+"u": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+"o": "Ars Technica",
+"lane": "news",
+"at": "2026-12-23T17:22:03+00:00",
+"seen": "2026-12-23T21:15:13+00:00",
+"status": "unverified headline"
+},
+{
+"id": "73954d672491",
+"t": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+"u": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-23T17:10:38+00:00",
+"seen": "2026-12-23T21:15:13+00:00",
+"status": "unverified headline"
+},
+{
+"id": "a7524814d28b",
+"t": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+"u": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+"o": "TechCrunch",
+"lane": "news",
+"at": "2026-12-23T16:43:29+00:00",
+"seen": "2026-12-23T21:15:13+00:00",
+"status": "unverified headline"
+},
+{
+"id": "d7da526e36b0",
+"t": "PPL, Camus Energy partner on flexible interconnection for data centers",
+"u": "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
+"o": "Utility Dive",
+"lane": "news",
+"at": "2026-12-23T16:01:45+00:00",
+"seen": "2026-12-23T21:15:13+00:00",
+"status": "unverified headline"
+},
 {
 "id": "ac7567d4f14a",
 "t": "Damaged bag costs RwandAir record $10,700 fine in Nigeria - The EastAfrican",
@@ -2087,105 +2177,6 @@
 "via": "Google News: dc-water",
 "lane": "search",
 "at": "2026-12-22T19:49:54+00:00",
-"seen": "2026-12-22T22:01:13+00:00",
-"status": "unverified headline"
-},
-{
-"id": "0a7d49240ec4",
-"t": "By-right data centers along Henrico border earn recommendation of approval from Goochland Planning Commission - NewsBreak: Local News & Alerts",
-"u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZ3dVTmNLQ3RWcE5YS2VvNk5DVEpJOGNjUl9COHpKOFFCdm5leEVRd3RVVkZON2g5QkRDTm9QU2hLcTVoVVF3SDNCZV9mam9feFpsWXpfVzVUNzExRVhHeGpZWHFDQktFU1hUc04tUGd4Smt5aHdxZUR1M0RVaTFVaFNxbGN1X3JGb2czNHJ3ZkZqUl9rMC1POGtUc05GdUlndFl6LTFUUTdva3J4RTFpNUNUT3NPRks5OEF5dUh5M2xrb1ZRaWVUREdvRnJGdUJGOUhOTWJmMjhKVmhzZ2Jnb0hoQ2thWlNKSVdETk5xQTRZQ0tEWElRTWhadzBMSTdLaVE?oc=5",
-"o": "NewsBreak: Local News & Alerts",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-22T19:37:40+00:00",
-"seen": "2026-12-22T22:01:13+00:00",
-"status": "unverified headline"
-},
-{
-"id": "c87044e7b32a",
-"t": "Ample ICE Inventories Undercut Arabica Coffee Prices - Barchart.com",
-"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbGlJNVhjVGtyOVQ5dFRCNGRyb2F2b2xuYVNNN2h1TVJuSUNJUnpnQ2VDYlowZWVScnNlbFNsZGU2SVdLTExOOExfamVhSUVwUHNHRERBT2o1YVBHUUVFZGl3ZDUxVjVBZFljNjBGTGVGMlpRSkZ3OU9OUjlzYi0zdHhnZEVCMDBabEFnX2lRLTVhNTIwQUJyeXh6bEI?oc=5",
-"o": "Barchart.com",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-22T19:36:15+00:00",
-"seen": "2026-12-23T16:01:55+00:00",
-"status": "unverified headline"
-},
-{
-"id": "d48ba292eba1",
-"t": "Baldwin: Army must put brakes on proposed data center at Fort McCoy - WPR",
-"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYkVWOUVkc1FFNGdzMm1QVUJBS3NjdDVkYmFqMHZ2OXBBMjBPX2pGRmc1dWRNa2x0TTRVaGtOb3BkM1RkMTFSOG9KaDVaZThJN0ZMb2tmSjNNN2Q2V1hFWmhKTWtLUlJOT1Q1eDRPNHQtc19pOWc0SzhKeXpScG03anNn?oc=5",
-"o": "WPR",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-22T19:35:07+00:00",
-"seen": "2026-12-22T22:01:13+00:00",
-"status": "unverified headline"
-},
-{
-"id": "3d897efb2ef4",
-"t": "Oracle’s Co-CEO Says 500 People Could Run Its Cloud. The Company Had 141,000 - Yahoo Finance",
-"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ1RvaUQ1R0ZEdVBfVXRYOXB6MWdxREVGb2dPU2hQT09xd0I1dlBhWU9YRzcxTEt2cG5wMkVYUWNnZHN5aTlhck1wbkZmal9kcGtoekxJdER3LW1WclFuZDZIT215NGpVOEVxbWJxQ0hqeFgteGRpZnRqRmhkdExfSFRqLW1xOUM2TDQ0?oc=5",
-"o": "Yahoo Finance",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-12-22T19:32:42+00:00",
-"seen": "2026-12-23T08:46:47+00:00",
-"status": "unverified headline"
-},
-{
-"id": "9843bfca88c1",
-"t": "Byron Donalds says Floridians 'fear' he will push data centers. He says he wants to 'advise local governments' considering them - Florida Politics",
-"u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPczh6R2JKakxQMWh1M1lXY2pJQW1WV2dFeFhPdURPeDduOWdzWTJ4WUQ0V194LUZDQkItSkVpYWthdklsZ3JpUUlIT2pFOTBUT0NTSHRjUGF1UGh6ckx5WC1mc1lMSXpOdmpNNVlKNk5zRnEyMFNsVmwwSFpVYkJqU08xQXUxSE9qLUM1c2xGMlBUZ1dabTZtc2pnTDM1MWlOUFkxc0FKYzJuTWFfQUJyeFM2R2wzTnVHUXJ2cW16ZWJJWWEtc1ZpUS1yMHdXRGtuaHRtTThWcEVkSXhIME94Q2hEcW1qcUFvQllVM0RjR1hadXFFS005WXljcw?oc=5",
-"o": "Florida Politics",
-"via": "Google News: money",
-"lane": "search",
-"at": "2026-12-22T19:20:58+00:00",
-"seen": "2026-12-23T02:09:27+00:00",
-"status": "unverified headline"
-},
-{
-"id": "aaf7ccf4d595",
-"t": "Germany and Facebook: Data Protection Settlement - KarloBag.eu",
-"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPajZDREpmZ0hoQi1HRE00UVhTS2lDaG9oV3hUUl9aVmFYX2tfSXkyNGtudzI5eS1rY2xmNjBLSjJKcWs4Y3J3TkRWZ3Q3OW9Uc3ZUbllnY2NmOWRiVTVPZzRiQVpqZXVuYzNLWUVEeXBIR092VHBpVDVTNjVYTm0xUkQzSUoxckZWcjlDRmdUVF9pQkVwQjFocUtlMkFEQTlZeGZBRjdOQTMwaG9oYWRJMFd4QU9WVW5QOTkzcg?oc=5",
-"o": "KarloBag.eu",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-12-22T19:20:27+00:00",
-"seen": "2026-12-23T02:09:27+00:00",
-"status": "unverified headline"
-},
-{
-"id": "61532a6ec7c0",
-"t": "Data center expansion could fuel Great Lakes water push, report finds - The Business Journals",
-"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRTdrWTlMeEVxcHBPRUt5a1hzSUZKOVRIUEJUdGR5Y3MtajBuaVVZcm5NYWl5ZU9BNlRtZ1l0T1E2YWgtOXFWalB2eE5YWTNPTHdhLVlQR3hQeDB6TDl4QkdWWkJIYWdLdHhjUlRBbVBXUTNuVUtVSnFTNHBfamxzaE5HSG93c3lzdE91Unk4MA?oc=5",
-"o": "The Business Journals",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-22T19:19:00+00:00",
-"seen": "2026-12-22T22:01:13+00:00",
-"status": "unverified headline"
-},
-{
-"id": "9c6ee6024e2b",
-"t": "Fourth Company Files Suit Over Loudoun Data Center Pause - LoudounNow.com",
-"u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbzZuZV9MWFY0d1NNYmhzXzFudTFLRGk0dWViR2U3YlhKa3ZCRnFjMGp2TGhuVEd4YnNVcm1sMUxYNnFWYWd6VWJYX3pfdkp0dXZSbVJWeE5GTEhnR2RIY0IzNFZZZFJMNm5uX1I1RlI1NlBtZnBYWjlLYmp3V2l6ZTByX0pHUXFjdF9LZ2tFYUhwRkhISFVHajZMLWthMjV4TXR5SENlVlNnbjBCcFE1SUdEYmdmSzBKMFlVcUFsaDdmY21mcW9kWlVURVg1NE4zUUtVRQ?oc=5",
-"o": "LoudounNow.com",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-22T19:17:00+00:00",
-"seen": "2026-12-22T22:01:13+00:00",
-"status": "unverified headline"
-},
-{
-"id": "cc6428872eca",
-"t": "Brandon passes motion to enter Sioux Falls Gemini data center conversation - Argus Leader",
-"u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNW5KWmNPUzNSeXUtX3hiS2ZKb01ZWWU5cnB4R0tTQ3VkdEJZQUJLSkFVazAzamtra3NYSENZNlJiM0xabFRjenNEQWtVblpLMnZkVDQ5Rldna0xCUHYtak1MZUNKQUhfT2hhNGVYUGZ4WlZ0OEZJbklRVWd5MFZ6eXV5NGZwVEFVTjBXZEdQYXVaSHp1WXRraUtuR0I2d1lKcWVmeHp5eUZBZ2dLLU5SUnptUGFadzFKNEp4ZHROaTB0LVYtMWJKMGliMTZKRVFWelBYYXFEak8?oc=5",
-"o": "Argus Leader",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-22T19:15:00+00:00",
 "seen": "2026-12-22T22:01:13+00:00",
 "status": "unverified headline"
 }
