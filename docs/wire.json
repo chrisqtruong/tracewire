@@ -1,8 +1,50 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-23T21:15:13+00:00",
+"updated": "2026-12-24T01:33:36+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "907a9569f9af",
+"t": "SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence - The Washington Post",
+"u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSVVoWEhQcUxaSHotNFJjMVlLM09fUnRBQUU2WkYyS0hJRzlGQ21rS29JTnBGWEtRbl84LW51NHE2MThRMlVKNXdrVjNBYlAwbUlTeVBPQzY4RWxfVUhnQ3BYZm50VmN5Y0pyLTZ0TnZWQjcyeVg5dGxHQ2lSTDIwNF93S2RzZWdBTE91RVg5bk82eVZ5S29TV09uN0xyUmhFUVVzbDNfMU5FSzE5MzFFSzVjZjFvalBvZjJZbzJjZ05XVHhQdnRVeWhlYw?oc=5",
+"o": "The Washington Post",
+"via": "Google News: washingtonpost.com/technology",
+"lane": "search",
+"at": "2026-12-24T00:42:58+00:00",
+"seen": "2026-12-24T01:33:36+00:00",
+"status": "unverified headline"
+},
+{
+"id": "99873afc3911",
+"t": "SK Hynix says it will invest $10 billion in AI, semiconductors - Reuters",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczZlUjlKajdLaWZrQmN2QXh3WjFLcFM5cnZhQ21vN3pMaEZVbmEyRjBOSGtwWDhsRTRJSmVlTlMyVl9MZEJqUjR3cTBobmhDdXQtelAteG5tcmE3Tm8zc3VEZE9yQjhuNHJ2QjJMbFZ3TVN4YUQ2Qm1JNU45aFJ3MVlkRVZveUFzTVIxRlVxUWNrbC11MnQ2SWtaQTFfUEFheXBSdjVaUQ?oc=5",
+"o": "Reuters",
+"via": "Google News: reuters.com/technology",
+"lane": "search",
+"at": "2026-12-23T23:05:28+00:00",
+"seen": "2026-12-24T01:33:36+00:00",
+"status": "unverified headline"
+},
+{
+"id": "fa035a94507e",
+"t": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+"u": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+"o": "TechCrunch",
+"lane": "news",
+"at": "2026-12-23T22:19:38+00:00",
+"seen": "2026-12-24T01:33:36+00:00",
+"status": "unverified headline"
+},
+{
+"id": "08ea7ecc2f5d",
+"t": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+"u": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-23T22:12:49+00:00",
+"seen": "2026-12-24T01:33:36+00:00",
+"status": "unverified headline"
+},
 {
 "id": "bf072cbbcd4f",
 "t": "FCC Announces Fast-Track Spectrum Licensing for Recurring Public Events",
@@ -81,6 +123,16 @@
 "lane": "news",
 "at": "2026-12-23T16:43:29+00:00",
 "seen": "2026-12-23T21:15:13+00:00",
+"status": "unverified headline"
+},
+{
+"id": "4e407be0e24f",
+"t": "India’s Data Center Boom Must Make Room for Community Sovereignty",
+"u": "https://techpolicy.press/indias-data-center-boom-must-make-room-for-community-sovereignty",
+"o": "Tech Policy Press",
+"lane": "news",
+"at": "2026-12-23T16:14:48+00:00",
+"seen": "2026-12-24T01:33:36+00:00",
 "status": "unverified headline"
 },
 {
@@ -342,6 +394,16 @@
 "lane": "search",
 "at": "2026-12-23T12:04:02+00:00",
 "seen": "2026-12-23T16:01:55+00:00",
+"status": "unverified headline"
+},
+{
+"id": "8c2d6f52e5cb",
+"t": "Justice Department Secures Relief from Colorado’s “Algorithmic Discrimination” Law",
+"u": "https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law",
+"o": "DOJ",
+"lane": "agency",
+"at": "2026-12-23T12:00:00+00:00",
+"seen": "2026-12-24T01:33:36+00:00",
 "status": "unverified headline"
 },
 {
@@ -1162,6 +1224,16 @@
 "lane": "search",
 "at": "2026-12-23T00:18:15+00:00",
 "seen": "2026-12-23T02:09:27+00:00",
+"status": "unverified headline"
+},
+{
+"id": "b872c140f83d",
+"t": "Whistleblower Incentives and Protections",
+"u": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+"o": "Federal Register",
+"lane": "agency",
+"at": "2026-12-23T00:00:00+00:00",
+"seen": "2026-12-24T01:33:36+00:00",
 "status": "unverified headline"
 },
 {
@@ -2100,83 +2172,6 @@
 "via": "Google News: dc-zoning",
 "lane": "search",
 "at": "2026-12-22T20:21:00+00:00",
-"seen": "2026-12-22T22:01:13+00:00",
-"status": "unverified headline"
-},
-{
-"id": "93caade10802",
-"t": "Meta Faces Fresh Antitrust Heat Over WhatsApp AI Ban - TradingView",
-"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ3p2RkdnbmgxRE0yQV9oci00V1pDVmszczdSNkNWTklPSmhoRHpFVE1neHQ0UVk5aV8wc0hURmN0OTBPRGZ3SFhqYVE5bzcyQ1ZWM19nNWN1a2E4UkpjZjRSRVM0b2dkMF90dkozT0pKaVpSMVZIM0JMV3lXTHRsc3ZNYTNyRUhGSzdGRms1UzZqa0RsM1dIU21LM3FOYWlUQlh0UXZ1clRTejdQcGJPLXBn?oc=5",
-"o": "TradingView",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-22T20:19:14+00:00",
-"seen": "2026-12-22T22:01:13+00:00",
-"status": "unverified headline"
-},
-{
-"id": "1a95d6b013b4",
-"t": "FTC Sues Roblox Over Child Safety and Privacy Failures - cwibc.co.id",
-"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xT2psVDlYR29kRGRjUjVCTmNQV2lRck9EcEtrb0FIMjJBZzZiSDZ3TVNwZG51WFpVTENvdnJtNURLQlNDMWJEV2RnMGZ6U0JKOVZwUE5pZktlaE1wZFF6RzNMdnM?oc=5",
-"o": "cwibc.co.id",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-12-22T20:18:00+00:00",
-"seen": "2026-12-23T02:09:27+00:00",
-"status": "unverified headline"
-},
-{
-"id": "ead9014a5693",
-"t": "Cumberland County extends data center moratorium - Up and Coming Weekly",
-"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcmc5Mm55cElOcFNyc1ZYWTJoR1NJbFU5MHZYXzlOTzQyQU5nclktWWkwT3M2UDdnTTJSeWU0aDdxLVRacVhJcHB2MU5iakdkbUxtMGdJVUdSRTNkazRrbXNIUW56WHJlSVU2ZW1CNGh6RUNKNURFZnc2VHF0R21jVzFWQ1o3c1AtNFhiUnNiNThaRy1OYkYyOHlHc2hpUzlubG5DMUhOZ0FRdw?oc=5",
-"o": "Up and Coming Weekly",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-22T20:12:22+00:00",
-"seen": "2026-12-22T22:01:13+00:00",
-"status": "unverified headline"
-},
-{
-"id": "8f422124b60d",
-"t": "Virginia data center tax break hit record $2.2B in fiscal year 2026 - The Business Journals",
-"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQak1WQjcwX1pFSjFTNzVla3MtVDlaVWpIWlVXZVZvNk1qcHFPTG5XbVBqVkFFOElLYTRNQnpjT0xLYWF3YnhFSUNjOV81QTNhUm11aU16MHF2Y0ZDS2hTNEY0RDRiX1o3V19ZbTY2Ti1oZGJhVlhEaGRYSF9mYWNvNlNzdDZfNUU3RjNpUF9Id0RlS0FpMmxrYzRB?oc=5",
-"o": "The Business Journals",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-12-22T20:09:00+00:00",
-"seen": "2026-12-22T22:01:13+00:00",
-"status": "unverified headline"
-},
-{
-"id": "072f999c21e0",
-"t": "Government Watch: Board welcomes members, moratorium on data centers approved - Up and Coming Weekly",
-"u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSlMyVE9WMlEtR01JOWRjczY4UzZQQ1ZBdE1iRXpuU0RjMXlsSm9IUk9wbjEzYTMwVkZIY0tQTUhMbVU5Ym1YSjZsTHVaeHYzOGFuOHBIZHJNZXlsTkM1N3paNFdPWVMwTmdnVUVsTHplekZjVW5ydEx4OVpBQnlCeUpDN1RUYTgyQllodzhQd2NzRkVKRW5UREctRWtEZzU0YS1sQWNZSWN0UlFCWkNFRGVsdHl5OE5jbEFEa21pR1ZIZ0cwN3lXMFFETDVsdw?oc=5",
-"o": "Up and Coming Weekly",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-22T20:08:20+00:00",
-"seen": "2026-12-22T22:01:13+00:00",
-"status": "unverified headline"
-},
-{
-"id": "1e4d597dc4fa",
-"t": "Flats 130 in NoMa sells to California investor FPA Multifamily - The Business Journals",
-"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56dDg1MnRrVGVfcFEwUFY5bFhIcTlYRUh5bmJqWUlBUVF3eXZpMW5UaVQtVDlwR1ByWEJyTXZkWFk1M01NRkF4UVlTY2lVX1F4R1F0aFpWRUVtTk1UekNka2gzc29zeDEySmpBN24zX29URHBmaldOMlZianhCNnc?oc=5",
-"o": "The Business Journals",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-12-22T19:58:00+00:00",
-"seen": "2026-12-23T02:09:27+00:00",
-"status": "unverified headline"
-},
-{
-"id": "8fa1a935bee9",
-"t": "Casar Demands Answers on Texas 'Rubber Stamp' for SpaceX Data Center Gas Projects - Common Dreams",
-"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15UGVDUV9qUDZOV1Q0SnllaUpaUjFYTEtudkNHTjVGQXg3MGpOdmk1YkRQSkRsRFFtWkFySjlDVEVTMnpteERuS29iMU1BSHg3dEJieENwQkZ2T3dnc1dyLVZydVBzSzcyNVdld1AtTmU?oc=5",
-"o": "Common Dreams",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-22T19:49:54+00:00",
 "seen": "2026-12-22T22:01:13+00:00",
 "status": "unverified headline"
 }
