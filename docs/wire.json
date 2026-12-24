@@ -1,8 +1,99 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-24T07:51:13+00:00",
+"updated": "2026-12-24T15:14:28+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "4d3e17ecbcd2",
+"t": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+"u": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-12-24T14:01:14+00:00",
+"seen": "2026-12-24T15:14:28+00:00",
+"status": "unverified headline"
+},
+{
+"id": "e7ebe7d26d66",
+"t": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+"u": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+"o": "TechCrunch",
+"lane": "news",
+"at": "2026-12-24T13:45:26+00:00",
+"seen": "2026-12-24T15:14:28+00:00",
+"status": "unverified headline"
+},
+{
+"id": "3d18ecb4e81b",
+"t": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
+"u": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-12-24T12:00:22+00:00",
+"seen": "2026-12-24T15:14:28+00:00",
+"status": "unverified headline"
+},
+{
+"id": "51c78c67fd33",
+"t": "Megaport in talks to supply $140m worth of AI infrastructure through Latitude.sh",
+"u": "https://www.datacenterdynamics.com/en/news/megaport-in-talks-to-supply-140m-worth-of-ai-infrastructure-through-latitudesh/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-24T10:57:00+00:00",
+"seen": "2026-12-24T15:14:28+00:00",
+"status": "unverified headline"
+},
+{
+"id": "bbf36f09bb62",
+"t": "The Senate's new Instagram celebrities",
+"u": "https://www.axios.com/2026/12/24/instagram-senate-talarico-el-sayed-tiktok",
+"o": "Axios",
+"lane": "news",
+"at": "2026-12-24T10:45:06+00:00",
+"seen": "2026-12-24T15:14:28+00:00",
+"status": "unverified headline"
+},
+{
+"id": "f27d2f73de45",
+"t": "Superintelligence is here, and we're not ready",
+"u": "https://www.axios.com/2026/12/24/superintelligence-were-not-ready",
+"o": "Axios",
+"lane": "news",
+"at": "2026-12-24T10:30:08+00:00",
+"seen": "2026-12-24T15:14:28+00:00",
+"status": "unverified headline"
+},
+{
+"id": "0bb9786ffb7c",
+"t": "A liberal coalition pledges to make 2028 candidates commit to AI regulation - The Washington Post",
+"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeWFKUUhJa293QTQyNmxrcWlWZ19zalZnUDQ0aHdnU1IxLTNNTzAyUkNsMzE0VG9YNzRjd1VQTWFtSTh5REZmeWh3RVR1bkx6OENIY05GUVluVkx4ZnRXUjlOUzg0YjA5QXAzWWlSVHdTS2Qxd0lBX3VUQ3JOTkQxa2xIUEJCTTBXa1RhNjFfbm9qOEUwVkZfeHJLbHdaajJGTGs5SG1rd0hxbU80SGhJeFRfOW5qSTJxeGJnMi13?oc=5",
+"o": "The Washington Post",
+"via": "Google News: washingtonpost.com/technology",
+"lane": "search",
+"at": "2026-12-24T10:01:57+00:00",
+"seen": "2026-12-24T15:14:28+00:00",
+"status": "unverified headline"
+},
+{
+"id": "3cbe6f865457",
+"t": "The Catholic Church is moving on AI regulation. So are its top universities and hospitals.",
+"u": "https://www.politico.com/news/2026/12/24/catholic-church-ai-colleges-hospitals-01221063",
+"o": "Politico",
+"lane": "news",
+"at": "2026-12-24T10:00:00+00:00",
+"seen": "2026-12-24T15:14:28+00:00",
+"status": "unverified headline"
+},
+{
+"id": "bcf46605a27d",
+"t": "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand",
+"u": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-24T09:23:00+00:00",
+"seen": "2026-12-24T15:14:28+00:00",
+"status": "unverified headline"
+},
 {
 "id": "907a9569f9af",
 "t": "SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence - The Washington Post",
@@ -86,6 +177,26 @@
 "status": "unverified headline"
 },
 {
+"id": "874a1ad517d0",
+"t": "What 2026 Meant for Wind, Solar, Batteries — and Data Centers",
+"u": "https://heatmap.news/podcast/shift-key-169-data-center-backlash",
+"o": "Heatmap",
+"lane": "news",
+"at": "2026-12-23T18:20:05+00:00",
+"seen": "2026-12-24T15:14:28+00:00",
+"status": "unverified headline"
+},
+{
+"id": "addc4ac1989d",
+"t": "Transcript: What 2026 Meant for Wind, Solar, Batteries — and Data Centers",
+"u": "https://heatmap.news/podcast/shift-key-169-data-center-backlash-transcript",
+"o": "Heatmap",
+"lane": "news",
+"at": "2026-12-23T18:19:00+00:00",
+"seen": "2026-12-24T15:14:28+00:00",
+"status": "unverified headline"
+},
+{
 "id": "c5422d67a938",
 "t": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
 "u": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
@@ -143,6 +254,16 @@
 "lane": "news",
 "at": "2026-12-23T16:01:45+00:00",
 "seen": "2026-12-23T21:15:13+00:00",
+"status": "unverified headline"
+},
+{
+"id": "bca61b10ce25",
+"t": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
+"u": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
+"o": "Utility Dive",
+"lane": "news",
+"at": "2026-12-23T15:34:13+00:00",
+"seen": "2026-12-24T15:14:28+00:00",
 "status": "unverified headline"
 },
 {
@@ -2041,138 +2162,6 @@
 "lane": "search",
 "at": "2026-12-22T20:53:27+00:00",
 "seen": "2026-12-23T02:09:27+00:00",
-"status": "unverified headline"
-},
-{
-"id": "9c6eb2627485",
-"t": "Google’s Utah Data Center Plan Faces $6.1B Incentive Vote - Construction Review",
-"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQemRvTU1waG5iYTU4WlFCZ1JVVEdLN0YxTlFMN01TLVVhTmpWRkx2Zi1FWUZGSDhURVA1WU90N3pUbU9SUkpYR0E1TXlUUnlFbEYtNlgxYUtOdkVkcExJYjg4Zjc5LUhxbkNlTEtiQWlkMzlvaFdMMlY5Zk91cEQ5UWZ1RTEzTWdkcjNva2g1dkFEMmlubVplSQ?oc=5",
-"o": "Construction Review",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-12-22T20:51:20+00:00",
-"seen": "2026-12-22T22:01:13+00:00",
-"status": "unverified headline"
-},
-{
-"id": "31e0776099e0",
-"t": "Rapid City Council Approves Interim Data Center Regulations Despite Strong Public Opposition - KOTA",
-"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd2lQWGVNNjdHVkQyMGhoaVNyRER2TFJKT2M2OUliQTN0OF94S0hZTGc2UmNIYXo2NkpKOVJpTXF5T2NsNWZuemQ3ZWRkMjNlNi1HNnJRcm5UUzJnSUpUcHZlcENkNnN2UTAyeDdOU2NXWVd3U21MN0N5YUpFOEwzd29KZkxpLVVJR3NCbnpmYUVGb2VlbFQydnZCSVRvaTFDUXdaYUdYQ054dDUyYUp4UkhQYkxIUjBVVkFGLWpjZzhESTJYWnV1SU9n?oc=5",
-"o": "KOTA",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-22T20:50:44+00:00",
-"seen": "2026-12-22T22:01:13+00:00",
-"status": "unverified headline"
-},
-{
-"id": "b664c5c256b5",
-"t": "Wilson County, TN Approves New Data Center Zoning Rules - Hoodline",
-"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdUJUNklnOEFkWGZsMkN0UEpSSGd5TVcxckhVRXM3amhsNTI1UldxZ09sOGZRWm03RmpzQzFuLVU3QWZRZ2VuXzZCOWp2QTlMZWs4cWgzZ3JhaHJFVURUbWtYRVNORGtCNWlXa0ZTNmZwVm1nT1JNWnJ3UWxqWno4Mkp5ZTZtU1UwNXVUUUdYalJrb2s1OE9XVWsxY1pwN0NFUThZ?oc=5",
-"o": "Hoodline",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-22T20:48:34+00:00",
-"seen": "2026-12-22T22:01:13+00:00",
-"status": "unverified headline"
-},
-{
-"id": "21332e0e938d",
-"t": "Brandon holds off on data center moratorium - Yahoo",
-"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMjZDNUFYQmZFM2F6RXRqbjNTMjRFLUwwWTcyenR1VHJRSmpyMmJJdThVUHhMUnlQdTlSTVhjLVhLbW12ZHliUkM3NERQQW8wMFp4c09jWS1jOURqZXctNEJXNHRkQ3NsVWw3MWdtUUF3Tlo1ZjRuX3dxMkhNdkdzeExoaGZLZjZ6MHVITWJEVzFleDg?oc=5",
-"o": "Yahoo",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-22T20:44:58+00:00",
-"seen": "2026-12-22T22:01:13+00:00",
-"status": "unverified headline"
-},
-{
-"id": "6aedff95f457",
-"t": "NYC Schools Chief: We’re Standing Up to Big Tech. You Can, Too (Opinion) - Education Week",
-"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONTEycnJpNzdzN3AyaWs5OUNJajNaeC1qekJsTmVMZFFmWHVuTmdnRUtIZDNQTGFlOVEyTzliRW42X2tyZXJOZ2dXb0dJaU1HODRJVjhwMmFvOUFxVTJsenhKM3RuSFZ6ZHd3c2tNN1h1NVY0Tkp3Y0xyc1VtQkFzM0ZIbUVLallFaDhjY0p4MXVJV1dzc1BBajNvaThwWFhydEZHQ3RWeU5tLUlH?oc=5",
-"o": "Education Week",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-12-22T20:44:32+00:00",
-"seen": "2026-12-23T08:46:47+00:00",
-"status": "unverified headline"
-},
-{
-"id": "6e40737fe130",
-"t": "X-energy, Vistra and Amazon Partner on 960-MW Pennsylvania SMR Project for PJM Grid to Aid Growing AI Boom - www.energytech.com",
-"u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUEg0X2R2S3ExR2UtbGZtVWk4N1Q4c0N1RjFrUV9RR01zeTY1Z0hDME5JT2FfTWdlWnRkdEZxamtnUGw5SVhWR0I2RTBIdnZsNDVkYTB0TE1jLXlzR2cxUXlpYmJ2SWVDUU5ncnF2amF1RmNfSElhZmVYNTBvV0NEMkR4dU5YV1VJdWlJVDI4UHFLVEh6UkNOZ0Vld1hhdEthV1duSFhxYWhLUnl2YlBBaDU3RHBTbTB4UDRNVlRvTWJ5VXRHR1ItMnlVcDBvaGNITWlIYmZfMDRDazJCdTI4ZE0yY3g2ZEFUQlV6c2ZVUlVwSXB4WGc?oc=5",
-"o": "www.energytech.com",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-12-22T20:44:00+00:00",
-"seen": "2026-12-22T22:01:13+00:00",
-"status": "unverified headline"
-},
-{
-"id": "7c891c3b58f3",
-"t": "Sen. Baldwin calls on Army to halt plans for data center at Fort McCoy, demands answers on local impacts - VernonReporter",
-"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdUxvMVZCUzJYSVRTclZJejRUdk1VUHo3cllCOFFONENhXzVyZTYzb0dOeXlQcEV4V3puclNJamFSY3VvRUJ4TC1GaDBzYmtua2lZTlBHdjhEWGQ0blNvOG9BSl94UnBXY0lremRkUGNoZ0I4aXY4LTU1Yk05M2NYVUhSd0RkT2o2Z3FWd3h5TnZqWkVJd3UxbENiZDNUV0ZIaEJGQzZaWFlWNUFlaktIZjlIZHRVT1dmV0FNRWppSldGeEduTW5lTVlR?oc=5",
-"o": "VernonReporter",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-22T20:34:22+00:00",
-"seen": "2026-12-23T02:09:27+00:00",
-"status": "unverified headline"
-},
-{
-"id": "762e210346a1",
-"t": "Yukon Data Center Developer Sues Over Moratorium - Hoodline",
-"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjExV3ZOSkhkd0tna1QzbG43T3BUZjZON1ptcVBpYUI0dVlpM2c5UzU0WTlBSlJlSXpDd29mUm1QT2NyZ3JvbjBDZXhTdzBYMW9BU1hBN2lXM2YtdmxNZ0V1NjY4MENLaWtHdWpQVjdsMkh3V1FlX3hxbU9ZQTZyN3JJcjAwb2JDNm1kQ0RaUnJwQ1VzTXlad2N5Z3ZwZw?oc=5",
-"o": "Hoodline",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-22T20:31:55+00:00",
-"seen": "2026-12-22T22:01:13+00:00",
-"status": "unverified headline"
-},
-{
-"id": "2bd24f8a6b4b",
-"t": "Houston weighs new rules for data centers as industry expands - The Real Deal",
-"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTVobFU0UnVlcmNwRExXMERwTUNoUlJobmc2eTVMRnE4NDVsb0FRNnRhV2t3WVJEUmtSdXgySzRSUzlacHNSQm00bkpnakd2dXJRTmdUTVhnVTh4bk5IU0drY0tOQV96Tkh1V0hHLUVLbEhLcGNScUZHZmpoVkdLTUhnTkJNbC05TGFfdXBENEtjMUp0LW9VWWpJX0o?oc=5",
-"o": "The Real Deal",
-"via": "Google News: dc-water",
-"lane": "search",
-"at": "2026-12-22T20:31:00+00:00",
-"seen": "2026-12-23T16:01:55+00:00",
-"status": "unverified headline"
-},
-{
-"id": "7b5b9ae07c74",
-"t": "North Smithfield Pauses Data Center Permits for 120 Days - Uprise RI",
-"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcGhIbzdxNUpEeDVXcDluWTlkVXhabHVvU0x6R0J0elF2a0tQazVIbER6OUVzM2R5MlBqck5WejZ3UTNjR1pzYzlnLV9nNlVnVHpESmJBQXpkNGdVWHJpOTREUmNYVlp6SkZ0NjlZRVhVWVo0dHVOZFBTbHZWWGtYa0pNUWd1eDIxSHBoMGhyZDM3aEVvSW1nWUtkdzBCdHZ2Nl94OUo1V2F2TDdJNVMxU0VIZDc?oc=5",
-"o": "Uprise RI",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-22T20:29:28+00:00",
-"seen": "2026-12-22T22:01:13+00:00",
-"status": "unverified headline"
-},
-{
-"id": "2146c7f7a87c",
-"t": "CoinDesk Sale Discussed Internally Amid Layoffs - TOKENPOST",
-"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE55b21xa2swd1FnM294MGFJN3UwakpZVHVPelpMcUx6aHVIaUYwUHdaV2VYQlpYYnZ0VVdpZXYxd1lrZC1ZaXo3ZUZtT0ctY0sxU1RXVnRVNDI?oc=5",
-"o": "TOKENPOST",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-12-22T20:25:09+00:00",
-"seen": "2026-12-23T02:09:27+00:00",
-"status": "unverified headline"
-},
-{
-"id": "1fc1569814dd",
-"t": "City of Wisconsin Rapids responds to data center lawsuit | EXCLUSIVE - Daily Tribune Media",
-"u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPODVPdlFPcUk2cHl5ekdNTVV6M1FQVUd3ZEVfT1J1YW5VM3R5dTd4NGlJMUlNcVFmU1hVb2RVVFJlZzZkNm82NGUyQktxOWFPY0FLT09aNnlNTTZjbVVHejFqM1JhZFR6ajBiaUJEX2lzbmdxYkhUS21yMnI5N1c3d3hqNEZDaXJFX0dhMGEwMTczU2dOTDNTYlNlUDZyTEZvcVVrTGIxeC12U1Vya0JwaC02eUFTdkF1bmxmbzBNREREZ20yT3lfRGhiZ1JudnY5c0oyM0FqTU1lR0xqLW4xWk5zRXludk02OWN2ZA?oc=5",
-"o": "Daily Tribune Media",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-22T20:21:00+00:00",
-"seen": "2026-12-22T22:01:13+00:00",
 "status": "unverified headline"
 }
 ]
