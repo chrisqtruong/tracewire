@@ -1,8 +1,18 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-25T00:51:38+00:00",
+"updated": "2026-12-25T07:15:16+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "0581f5f534d5",
+"t": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+"u": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-12-25T05:00:45+00:00",
+"seen": "2026-12-25T07:15:16+00:00",
+"status": "unverified headline"
+},
 {
 "id": "bf072cbbcd4f",
 "t": "FCC Announces Fast-Track Spectrum Licensing for Recurring Public Events",
@@ -2176,17 +2186,6 @@
 "via": "Google News: dc-utility",
 "lane": "search",
 "at": "2026-12-23T22:30:03+00:00",
-"seen": "2026-12-24T20:42:29+00:00",
-"status": "unverified headline"
-},
-{
-"id": "828db126bb91",
-"t": "North Smithfield RI Data Center Moratorium Explained - Hoodline",
-"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ2wtWTYtQ1N4VHU3WUZyQ3JiZHpCM09jWEtsc2lwMEswR3FnRl9UQ3ZnZDhrWl9aUGlNRTJLUjR5bGJzWl9FdjFENl9JYVM0UEVHVzFIMzR4a2tDLVU5U1RvdXVMLXB3bTZyb0lJd0VoNy1SSEYtSDl5VnktQURZU0pHTlpwZ1hBb2VqeGpHeVRwT05mYXEtQWp1akllc2lkNkVEMjZ3?oc=5",
-"o": "Hoodline",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-23T22:28:36+00:00",
 "seen": "2026-12-24T20:42:29+00:00",
 "status": "unverified headline"
 }
