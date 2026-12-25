@@ -1,8 +1,18 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-25T07:15:16+00:00",
+"updated": "2026-12-25T14:53:17+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "90aff02431b9",
+"t": "China warns of global economic chaos over US chip law",
+"u": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+"o": "BBC",
+"lane": "news",
+"at": "2026-12-25T14:01:20+00:00",
+"seen": "2026-12-25T14:53:17+00:00",
+"status": "unverified headline"
+},
 {
 "id": "0581f5f534d5",
 "t": "Former head of civil service says he is ‘big into’ power of AI to transform state",
@@ -2175,17 +2185,6 @@
 "via": "Google News: contracts",
 "lane": "search",
 "at": "2026-12-23T22:32:35+00:00",
-"seen": "2026-12-24T20:42:29+00:00",
-"status": "unverified headline"
-},
-{
-"id": "a6bb1a68e633",
-"t": "US power grid faces a 16,300 MW capacity shortfall as data center demand grows - CryptoSlate",
-"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVDRHa0pLMUpwSUFjNDNQYU05QWZDdDZKbnhWdEEwS1V0WkxsTjRlY0ZFWm45MURLWVNNTDgtb1pIM0pEYWJlQzBqZ2pWYlNVTnpwMzJoc0hSUDdfck9xZWpZaUtTZzlNLWl4aGx5SVNRZFpOa1JkN09OUkhDS05PQlItWFRyeUhlVjgtbEVFOThqam1DeU5zRHBXYnBPdWNiakFyVg?oc=5",
-"o": "CryptoSlate",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-12-23T22:30:03+00:00",
 "seen": "2026-12-24T20:42:29+00:00",
 "status": "unverified headline"
 }
