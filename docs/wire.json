@@ -1,8 +1,28 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-24T20:42:29+00:00",
+"updated": "2026-12-25T00:51:38+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "bf072cbbcd4f",
+"t": "FCC Announces Fast-Track Spectrum Licensing for Recurring Public Events",
+"u": "https://www.fcc.gov/edoc/428542",
+"o": "FCC",
+"lane": "agency",
+"at": "2026-12-25T00:51:38+00:00",
+"seen": "2026-12-25T00:51:38+00:00",
+"status": "unverified headline"
+},
+{
+"id": "a6231a97974c",
+"t": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+"u": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-12-25T00:33:24+00:00",
+"seen": "2026-12-25T00:51:38+00:00",
+"status": "unverified headline"
+},
 {
 "id": "8b0e9af38f5c",
 "t": "Open-Source AI Camp Assembles in Washington! Hugging Face and Mozilla Form Alliance to Counter Congressional Regulation and Closed-Source Lobbying - mashdigi.com",
@@ -2168,27 +2188,6 @@
 "lane": "search",
 "at": "2026-12-23T22:28:36+00:00",
 "seen": "2026-12-24T20:42:29+00:00",
-"status": "unverified headline"
-},
-{
-"id": "f3f9e5622e8a",
-"t": "Ocean Power Technologies 2Q 2027: Revenue $1.04M, EPS ($5.91) — 10-Q Summary - TradingView",
-"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLXMxOEhmMS1pQk1MSXdINnE0NGx6czhzd0dCaHpxSkJ2X2JINUNnOHdvdHJTOHBPZndqak9wWkdDdk84VkNDZDBTcVBUcGV1ZU0tVUZaLWNranhHLUJxODNVNDhCdkhkaFZhLThBcTRzeW9EMXFTMklqZUhFWS1xSnZqMkZlSkJSendjYVlDOU1QMl9nQ2RaNTI0N0RBRGJadkl2RWkzR2NfU1pwWnFzd01EbGZodG5Cc2hLUUVDZUY3cWFYM2p4TFFn?oc=5",
-"o": "TradingView",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-23T22:22:25+00:00",
-"seen": "2026-12-24T20:42:29+00:00",
-"status": "unverified headline"
-},
-{
-"id": "fa035a94507e",
-"t": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-"u": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-"o": "TechCrunch",
-"lane": "news",
-"at": "2026-12-23T22:19:38+00:00",
-"seen": "2026-12-24T01:33:36+00:00",
 "status": "unverified headline"
 }
 ]
