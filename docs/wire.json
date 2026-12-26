@@ -1,8 +1,68 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-26T06:25:03+00:00",
+"updated": "2026-12-26T13:36:19+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "16bfe2154c40",
+"t": "Self-Regulatory Organizations; MIAX Emerald, LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the MIAX Emerald Options Exchange Fee Schedule for Various Non-Transaction Related Services",
+"u": "https://www.federalregister.gov/documents/2026/12/28/2026-26257/self-regulatory-organizations-miax-emerald-llc-notice-of-filing-and-immediate-effectiveness-of-a",
+"o": "Federal Register",
+"lane": "agency",
+"at": "2026-12-26T13:36:19+00:00",
+"seen": "2026-12-26T13:36:19+00:00",
+"status": "unverified headline"
+},
+{
+"id": "d0b5b60e34d1",
+"t": "Self-Regulatory Organizations; MIAX PEARL, LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the MIAX Pearl Options Exchange Fee Schedule for Various Non-Transaction Related Services",
+"u": "https://www.federalregister.gov/documents/2026/12/28/2026-26256/self-regulatory-organizations-miax-pearl-llc-notice-of-filing-and-immediate-effectiveness-of-a",
+"o": "Federal Register",
+"lane": "agency",
+"at": "2026-12-26T13:36:19+00:00",
+"seen": "2026-12-26T13:36:19+00:00",
+"status": "unverified headline"
+},
+{
+"id": "2a897f421066",
+"t": "Self-Regulatory Organizations; MIAX Sapphire, LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the MIAX Sapphire Options Exchange Fee Schedule for Various Non-Transaction Related Services",
+"u": "https://www.federalregister.gov/documents/2026/12/28/2026-26255/self-regulatory-organizations-miax-sapphire-llc-notice-of-filing-and-immediate-effectiveness-of-a",
+"o": "Federal Register",
+"lane": "agency",
+"at": "2026-12-26T13:36:19+00:00",
+"seen": "2026-12-26T13:36:19+00:00",
+"status": "unverified headline"
+},
+{
+"id": "261f5fd4dd99",
+"t": "Self-Regulatory Organizations; Miami International Securities Exchange, LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the Fee Schedule for Various Non-Transaction Related Services",
+"u": "https://www.federalregister.gov/documents/2026/12/28/2026-26254/self-regulatory-organizations-miami-international-securities-exchange-llc-notice-of-filing-and",
+"o": "Federal Register",
+"lane": "agency",
+"at": "2026-12-26T13:36:19+00:00",
+"seen": "2026-12-26T13:36:19+00:00",
+"status": "unverified headline"
+},
+{
+"id": "33588520ed74",
+"t": "How AI is \"dramatically\" redefining the way Congress does its work",
+"u": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
+"o": "Axios",
+"lane": "news",
+"at": "2026-12-26T12:00:12+00:00",
+"seen": "2026-12-26T13:36:19+00:00",
+"status": "unverified headline"
+},
+{
+"id": "232a25faf263",
+"t": "Workers don't want to be AI's fall guy",
+"u": "https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility",
+"o": "Axios",
+"lane": "news",
+"at": "2026-12-26T11:30:07+00:00",
+"seen": "2026-12-26T13:36:19+00:00",
+"status": "unverified headline"
+},
 {
 "id": "ffdaa0dafcde",
 "t": "Kroger Layoffs 2026: 325 Jobs in 4 State Notices, 0.08% - FourWeekMBA",
@@ -2131,72 +2191,6 @@
 "lane": "search",
 "at": "2026-12-24T19:42:48+00:00",
 "seen": "2026-12-24T20:42:29+00:00",
-"status": "unverified headline"
-},
-{
-"id": "a2dea30b3b4e",
-"t": "Gov. Hochul signs law ending data center tax breaks, extends moratorium - WNYT.com",
-"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWFBMMHlLSUdBei12OFlCb0ZvdDdxeERfVlBLSEhnQndjZERINVlRSFEzVXBBQktMOFhkd0sxY2tsclo1SnlrRVl2QUswVmtlU1lyQUMwczFmR28tQnBuRWZkckdJRHFMVndBcFpDbDZxeklaQ1RfTC1QSmR5RXY4Um5OZWhtdVFrZkRkQURMQ1BmcFpTX3Fsc05ROEFDYXF4?oc=5",
-"o": "WNYT.com",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-24T19:40:59+00:00",
-"seen": "2026-12-24T20:42:29+00:00",
-"status": "unverified headline"
-},
-{
-"id": "af485be153d2",
-"t": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders - Technuter",
-"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc21vaXNiVk9jRXhrNUc2VHR1RU00bnY4VTVYcmdqS0JabVB1dmRnLWoxVGt5U2VyYlEyclU1Mk9xcGpURUF3WlFPdWtJcGFOSXFEQ214WmxIcXN1MkY1U1VIQk9rUzhnSk9RT0p0WHJneFFtbjdIUk1KXzBHel9XWXdNeUtmdk1OZWtIR2ln?oc=5",
-"o": "Technuter",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-12-24T19:34:54+00:00",
-"seen": "2026-12-25T20:23:19+00:00",
-"status": "unverified headline"
-},
-{
-"id": "0b1a582d5912",
-"t": "Hochul signs law to extend data center ban, shift costs to developers - Crain's New York Business",
-"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOGZkbloteS1HblFKeVlqdjBXVDJoRGJ3TklIYVdyOWI1OTJwQzFodmZydm1uc2pRRThzcHpuSTR6UzFzc0FSVVdxQUpqQTNhRmN2MUNicWpqeEJqODVqSFRKckQyZ21ZcXZ3UWQ5NGZVejZDcUo2blEycUtzNS1zZXczc3Y1dw?oc=5",
-"o": "Crain's New York Business",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-24T19:33:00+00:00",
-"seen": "2026-12-24T20:42:29+00:00",
-"status": "unverified headline"
-},
-{
-"id": "c37367cded2f",
-"t": "Escondido Council Ends ICE Firing Range Contract - Hoodline",
-"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUFNSOXZyb3dJUXRrTGRWanFzR0RqTTZIOWRJc3FSdHUzTUNrTm9NWjN3Z2VFeC1fUnFTYUxRb1BtdmhvOTZLM0NMZUtST1MzMUd3QkxRN0R0YVRkd05aNTA3SS1PaHprczlHZXQ0V0lQVDlNa0ZVZkN3SFFiYmpJdmd3Y29oN3lBZzZMdzY3ZkVOY0I2ZFQ2czh3STF0YVBMTkQxLXhmWEtEN1JIMGpV?oc=5",
-"o": "Hoodline",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-24T19:20:54+00:00",
-"seen": "2026-12-24T20:42:29+00:00",
-"status": "unverified headline"
-},
-{
-"id": "bd531fd9ce3e",
-"t": "Did SpaceX dodge tougher pollution rules for its Texas data center? - San Antonio Express-News",
-"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb2ZzdDR0R1k4R29wSGh0U0JmaVdZaWEtRktRYnFkYzBGUjFzWGg3MnE4bXBPYlZ3UDVZTXpJUHptX0o1S2JMajBnUG00b190R0RZbE84VWtzR0MtSjVwdWZibEhJaWdDOTdwYTQzUE16TDgxUzNVRG5Wb3J3MU5FYnplV0szUnk2a0tfWFZ1M3JLYlJ4eXVEMDFFbTJUY0N2R3c?oc=5",
-"o": "San Antonio Express-News",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-12-24T19:20:52+00:00",
-"seen": "2026-12-24T20:42:29+00:00",
-"status": "unverified headline"
-},
-{
-"id": "2de10c3b9d1f",
-"t": "Palo Alto Networks Terra Security acquisition explained - OrcaRouter",
-"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRjROdkVCWnBDV0ttSnlfb0FqOHlnMGd3b1I2XzdqR2FNa0dWS2F6R0xPMEx4ajlNRnF2OEVsNmJtMzJTZHhPdFMwR1JEeWZGNUxqQnpqM2xuZ2htNXF2b3lndVpMMGd3VGlkRXZEZm9sSGpDTy1VUXplaVUtUzJFd1NVbXIyeDJtb3J1Nzc3ZXVVcHg5ekNaS1RYLVRSZjlRVjJn?oc=5",
-"o": "OrcaRouter",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-12-24T19:16:02+00:00",
-"seen": "2026-12-25T20:23:19+00:00",
 "status": "unverified headline"
 }
 ]
