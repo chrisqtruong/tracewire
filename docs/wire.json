@@ -1,8 +1,28 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-27T07:46:33+00:00",
+"updated": "2026-12-27T14:51:57+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "35981368a6eb",
+"t": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+"u": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-27T14:17:41+00:00",
+"seen": "2026-12-27T14:51:57+00:00",
+"status": "unverified headline"
+},
+{
+"id": "57738b63cdbc",
+"t": "Meeting the Moment: Building a Future Without Mass Surveillance",
+"u": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
+"o": "EFF",
+"lane": "news",
+"at": "2026-12-27T11:48:05+00:00",
+"seen": "2026-12-27T14:51:57+00:00",
+"status": "unverified headline"
+},
 {
 "id": "f290a25f6340",
 "t": "Larry Ellison's $86 Billion Net Worth Wipeout in 2026: The Complete Untold Full Story - 36Kr",
@@ -2169,28 +2189,6 @@
 "lane": "search",
 "at": "2026-12-25T23:13:11+00:00",
 "seen": "2026-12-26T00:23:06+00:00",
-"status": "unverified headline"
-},
-{
-"id": "de514ce45448",
-"t": "Govt has no data on AI-related job losses, says technology creating new jobs - Magzter",
-"u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN05nMUp0NWs0TzFlbjFKMGNwTm5XUTAyRlEwU29sMmMyS2xNSlpYOVBlendrSmR1OFloNmE3VzdmYXk4S255VDZ3SjNoT2xEbk1UcU8zaUxpa0gtb1hZWTRLZjIxYVkwT1V2VEtWczVlZW16MEI0dnlGaXF4bVczQzBzNFdFOXpPTG9BYUFwc18zc24tWnFkbXpxSU1Oek1TSFVDYy1zSTZPTW5OUFFFREhGakFHZGNtTmZSSTRUZGRxM3NXM1FYYnJLQTJlUVlq?oc=5",
-"o": "Magzter",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-12-25T22:53:56+00:00",
-"seen": "2026-12-27T07:46:33+00:00",
-"status": "unverified headline"
-},
-{
-"id": "6a7e7277581c",
-"t": "25,000 Kaiser Nurses Strike for Two Days Over AI Protections in Contract Talks - immigration-analytics.com",
-"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZGNTZE1aUEJRMHNfOGxuUV9tZUlGOHBYaTVwVXQxRFpuLVcwVmFEOWxxV2Q3UlVucGNaWUVRYW1lLTFadzQybFRJbzdhZklCMTdGa2g4b2dUcmhTaG9YQmVKTkd6VmVFdEkyNzVkVzBKRmlkSkhibUxTVUJJYkE3LUN2R1VxR19fLVl5QzZDSjA4aDl0UTM2ejB3?oc=5",
-"o": "immigration-analytics.com",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-25T22:48:28+00:00",
-"seen": "2026-12-26T18:22:02+00:00",
 "status": "unverified headline"
 }
 ]
