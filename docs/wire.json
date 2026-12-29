@@ -1,8 +1,18 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-28T21:03:55+00:00",
+"updated": "2026-12-29T03:38:35+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "c9f18b4d6afc",
+"t": "AI’s gift to workers in 2027 could be more security holes to patch",
+"u": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+"o": "TechCrunch",
+"lane": "news",
+"at": "2026-12-28T22:30:28+00:00",
+"seen": "2026-12-29T03:38:35+00:00",
+"status": "unverified headline"
+},
 {
 "id": "bf072cbbcd4f",
 "t": "FCC Announces Fast-Track Spectrum Licensing for Recurring Public Events",
@@ -516,6 +526,16 @@
 "lane": "search",
 "at": "2026-12-28T17:17:09+00:00",
 "seen": "2026-12-28T21:03:55+00:00",
+"status": "unverified headline"
+},
+{
+"id": "254497205c6f",
+"t": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+"u": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-28T17:16:45+00:00",
+"seen": "2026-12-29T03:38:35+00:00",
 "status": "unverified headline"
 },
 {
@@ -1075,6 +1095,16 @@
 "lane": "search",
 "at": "2026-12-28T14:48:02+00:00",
 "seen": "2026-12-28T21:03:55+00:00",
+"status": "unverified headline"
+},
+{
+"id": "6888ba84126b",
+"t": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+"u": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-12-28T14:35:19+00:00",
+"seen": "2026-12-29T03:38:35+00:00",
 "status": "unverified headline"
 },
 {
@@ -2160,39 +2190,6 @@
 "via": "Google News: dc-incent",
 "lane": "search",
 "at": "2026-12-28T08:23:28+00:00",
-"seen": "2026-12-28T21:03:55+00:00",
-"status": "unverified headline"
-},
-{
-"id": "b43d2a93f825",
-"t": "Can Capping Prices Replace Divestiture In A Quota-closed Market: The Board Conditionally Clears Cargill’s Acquisition Of PNS - Legal 500",
-"u": "https://news.google.com/rss/articles/CBMingJBVV95cUxQVThpZEo1bndxalpPN2VGNFZkRlEzTFZsX2hFTUd3MjkwTHE5RHYxMVJMN3VSdzVLaDI3aW5xZXFBLV82cjBlUGJiYmIyOUxtWnU0Y3FuMlB1ZVcwTU16QUoyd0tpYzBEazBqY3p4ejA1R1B3N0tKbkwxTDJVeHZRNTFyQUFZS2E2dWYtbGpwa01VN3lWaXA0RlZuOG90Si01ejNVQnhRTHVHS2dHaDNXQUptVHNsMGxNbjUzemZzaFBpTmVpMzNIaHRXUVlHbFJhcVNfaW1peElEWUduOWV1OENnd3V2X3hKaGdpZ1NYQUdjSk1Eb29HT2g4cDNZcVlQQlpaWkZraE1VbDlVNjRIWVdpa0xxTVBJbDNjQ0JB?oc=5",
-"o": "Legal 500",
-"via": "Google News: antitrust",
-"lane": "search",
-"at": "2026-12-28T08:23:05+00:00",
-"seen": "2026-12-28T10:28:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "3484e3494152",
-"t": "Google will limit Gemini’s cryptography capabilities to keep it from helping crack encryption - NEWS.am TECH",
-"u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1uaDBxYVVMZ2FKbWlXdlEzUEpvdUdsOUIxOHlXX3RCQ2MwYU9ndFNwRzVJcU1zTzBTOW1GbEQyMUhUQ25pZG5SSw?oc=5",
-"o": "NEWS.am TECH",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-12-28T08:17:23+00:00",
-"seen": "2026-12-28T10:28:23+00:00",
-"status": "unverified headline"
-},
-{
-"id": "d016fd8034d1",
-"t": "AI Startups Raise US$446 Million in Five Funding Deals in December 2026 - Analytics Insight",
-"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmVfOVVFWlpVeDhRMFpQd2hXeV9KVUJzNmRYUTBCemZoUldGcmRrZGZjWE00bEtiZzlDWEU0Nnl4eDUtN0QtWGF1MEw3UDlYazVTelZ6YlNKRzl6dHNHR0ZDdllFNU5aYnNPMnB0SU9jTk5hNmNVNGlNQXJLbWwxYWtWZmsyQzMtTm5QUi1GekxCbWM5SjNYRmQxVkpGODdKTDNxNHBOR2JVN2Nm0gG6AUFVX3lxTE5tNnhydERUdXhndElEbEtqdXdLQ3ZVYlhTanN6NllLRk9SODEwMzZFQWhEODBYV0RibWNUVldYRl9wU0ptMVFsNXFGNnpOLTZkRU1HOTJ6TElGZG9TLU11NnRkQnBCbTFac01GUnFKQmRNNGtCUXBFQktsX3pTel9mTXNJbnFocnFqUV9SN3JUT3lCcVQ5Z1d5S3lYN09TVTNqVlFpMUpITjhvNFU1REh3NndPMFhoT3Jhdw?oc=5",
-"o": "Analytics Insight",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-12-28T08:12:43+00:00",
 "seen": "2026-12-28T21:03:55+00:00",
 "status": "unverified headline"
 }
