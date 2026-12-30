@@ -1,8 +1,58 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-30T15:22:45+00:00",
+"updated": "2026-12-30T21:32:10+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "ab8c53c2acaa",
+"t": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+"u": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-30T21:02:40+00:00",
+"seen": "2026-12-30T21:32:10+00:00",
+"status": "unverified headline"
+},
+{
+"id": "7e1095bf2b41",
+"t": "A proposal for an undersea data center came to a tiny Maine city. Its residents are saying no",
+"u": "https://www.courthousenews.com/a-proposal-for-an-undersea-data-center-came-to-a-tiny-maine-city-its-residents-are-saying-no/",
+"o": "Courthouse News Service",
+"lane": "news",
+"at": "2026-12-30T19:13:35+00:00",
+"seen": "2026-12-30T21:32:10+00:00",
+"status": "unverified headline"
+},
+{
+"id": "579d154e21aa",
+"t": "Google says the Gemini hack was material. It hasn’t said why",
+"u": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-30T18:24:15+00:00",
+"seen": "2026-12-30T21:32:10+00:00",
+"status": "unverified headline"
+},
+{
+"id": "545fd68adc8b",
+"t": "Snapchat to pay $350M in second major social media settlement with U.S. states",
+"u": "https://www.politico.com/news/2026/12/30/snapchat-350m-settlement-01231166",
+"o": "Politico",
+"lane": "news",
+"at": "2026-12-30T17:30:49+00:00",
+"seen": "2026-12-30T21:32:10+00:00",
+"status": "unverified headline"
+},
+{
+"id": "cc6093735216",
+"t": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
+"u": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
+"o": "The Guardian",
+"lane": "news",
+"at": "2026-12-30T16:00:26+00:00",
+"seen": "2026-12-30T21:32:10+00:00",
+"status": "unverified headline"
+},
 {
 "id": "6ac28f446c8b",
 "t": "Spain arrests man suspected of AI-powered cyberattack on traffic authority - Reuters",
@@ -450,6 +500,16 @@
 "lane": "search",
 "at": "2026-12-30T12:04:10+00:00",
 "seen": "2026-12-30T15:22:45+00:00",
+"status": "unverified headline"
+},
+{
+"id": "7c15d247b472",
+"t": "Florida Man Pleads Guilty to Sexually Exploiting a Child Online While Working in Antarctica",
+"u": "https://www.justice.gov/opa/pr/florida-man-pleads-guilty-sexually-exploiting-child-online-while-working-antarctica",
+"o": "DOJ",
+"lane": "agency",
+"at": "2026-12-30T12:00:00+00:00",
+"seen": "2026-12-30T21:32:10+00:00",
 "status": "unverified headline"
 },
 {
@@ -1833,6 +1893,16 @@
 "status": "unverified headline"
 },
 {
+"id": "40f93eed0498",
+"t": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+"u": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-29T22:24:58+00:00",
+"seen": "2026-12-30T21:32:10+00:00",
+"status": "unverified headline"
+},
+{
 "id": "7a7c8e895c6a",
 "t": "Senate Democrats press Lutnick for details on TikTok settlement - MS NOW",
 "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSEtBT0dpMk9xZW01UnNTRllraWgyRS1lY3YzODk4NVd3WnNWWEt0NUMzMWtxZWJUT3pHQ1U5bXNnOWRYWjlLcEcxLXJaZkFVcmJBYlhqVWUwUVM4ZG5NUE9WcnRXeW1aWk4wUDAzTnhLWEd3VmU5QmE4V1BFbnBnLTIyRFB2RmJ0aVVfYTFHRktqZjZ2bnc?oc=5",
@@ -1852,6 +1922,17 @@
 "lane": "search",
 "at": "2026-12-29T22:20:14+00:00",
 "seen": "2026-12-30T15:22:45+00:00",
+"status": "unverified headline"
+},
+{
+"id": "05278eb8bc1c",
+"t": "Google says hacker stole code of two Gemini AI models in data breach - Reuters",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+"o": "Reuters",
+"via": "Google News: reuters.com/technology",
+"lane": "search",
+"at": "2026-12-29T22:13:28+00:00",
+"seen": "2026-12-30T21:32:10+00:00",
 "status": "unverified headline"
 },
 {
@@ -1907,6 +1988,16 @@
 "lane": "search",
 "at": "2026-12-29T21:55:00+00:00",
 "seen": "2026-12-30T15:22:45+00:00",
+"status": "unverified headline"
+},
+{
+"id": "dc7033dcabc9",
+"t": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+"u": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-29T21:53:43+00:00",
+"seen": "2026-12-30T21:32:10+00:00",
 "status": "unverified headline"
 },
 {
@@ -2020,6 +2111,16 @@
 "status": "unverified headline"
 },
 {
+"id": "e39d2f6c83ca",
+"t": "Google says attacker stole code of Gemini AI models in cyber breach",
+"u": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+"o": "CNBC",
+"lane": "news",
+"at": "2026-12-29T21:08:46+00:00",
+"seen": "2026-12-30T21:32:10+00:00",
+"status": "unverified headline"
+},
+{
 "id": "d09501a0ff3d",
 "t": "Leavenworth County to vote Wednesday on rezoning for Project Bluestem, a 1,000-acre data center site - KSHB 41 Kansas City",
 "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbjk2Q1JWcWJnQi1VWTNaWlR1U2R3cXR0bWp6ZGxWNVpYb3BQZnVxd1VZUUVIMm9EZGdfQ2RseXNTdURHdjJWaE1WLTZQNEtyazdTa2JXbThTX1FIWDJ5Y2VmNS03S1F2VVVIMVdVdEc2RkxjQ1FPTTQ3V2EyUFVkTmpGdmtnZ2NxUzRqaGVuQzN2M3dKZWgzeVNMTE5WUGNRb2VkT3k3eDhXV2dDS2FGdlVwRXhPOXVNTFlJbkhsRmE0eWRjSXhQWnA3YnQ4VXFSRnVYaUE3aV83dzh3NTAxTTd3bE1GTm1iS19XRG9xOW1jQQ?oc=5",
@@ -2083,116 +2184,6 @@
 "lane": "search",
 "at": "2026-12-29T20:29:38+00:00",
 "seen": "2026-12-30T15:22:45+00:00",
-"status": "unverified headline"
-},
-{
-"id": "707a93f66cc8",
-"t": "AI shutting young workers out of some tech jobs before they get their start - BizPac Review",
-"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaWk1Y1d3b3Rub1JfQVV2OE40WW04c1g2eERpbXpSWGtBZWhCamd3QkxVTS1rcll0Y3NGTlVaazItbDZERGRma291VUlIY1dVb3I1UVB4eUoyT2ZWUm5RZDlaMGZFaFZ6Mkg5ejVseDgtMHlkbldPbTRJZ29nbndJMXFDQ3ZGc0YyMzZKaGQ0LUV1MXl1dklhUEt3bEF6MlZCT1g1OXI4UjRtUTFfTEo1WFlOWHpnQ3d5RjN2WWpib09kUQ?oc=5",
-"o": "BizPac Review",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-12-29T20:12:47+00:00",
-"seen": "2026-12-30T15:22:45+00:00",
-"status": "unverified headline"
-},
-{
-"id": "637d315dd0b6",
-"t": "New York Signs “the Nation’s Strongest Safeguards” Against Data Centers. Big Tech’s Power Bill Just Got Bigger - TIKR.com",
-"u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd1hqcXZPaWl1Z2w1YWZlRGhGN1RfS0ZIM3lHMlcwTHRWUmNTcnlOSXU3SFJ5M2Q1d3dVSXMyWU1MLWJMWllEcm1Xc3JkR3g2U09FM1dlclRmdzlWUzdhbHpjVEJyX2E3d1dpRXNSdDZHRDBIZEZ1TFJCTlBBaWRSNHJjN3BKRXBiWDlJR0todzF6aUd4YXpxTE1HSnhjSGpLSUttYjR3MXhhMnpuajJENDk0ZjVRTzZaZU1VTXliMHlLRG4xbXc2ZUJmZw?oc=5",
-"o": "TIKR.com",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-12-29T20:04:23+00:00",
-"seen": "2026-12-30T00:41:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "778eeee336b2",
-"t": "In 2027, the A.I. Race Moves to Intelligent Infrastructure - Observer",
-"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16ck1iYXBMZjBmc2NxWXZncTRqRkFlX0lBV1NQTFkxdk13b1Y2aUVhRzJwdlVCUlVzcFFEaGtRU21JYUxoZE1kWWM4VVo0dlNXV2RvWnJIRlRldUpSeU1lTGRIZU05RGF3eW9WdHB4bTZUc3NicjFKdQ?oc=5",
-"o": "Observer",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-12-29T20:01:27+00:00",
-"seen": "2026-12-30T00:41:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "c951cfd202fd",
-"t": "Middletown is the latest CT city considering one-year pause on new data centers - CT Insider",
-"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSWRCY0VJTUVReUI1RVZjU3VoU3hTdHVoNDA1MDI2T21tUTdnQW1GT2N6M1ZKZk54amtKek9Oa0xtRmVzbXNuaEwtcmVobDh4U2hzVU8xVWhBRXhpeDlHTUZUd0xnMEVYR2tCeE1qM083ZGk1cDc1SXBhMENQWC0xaG1rOUpyVVZqYXUzenRB?oc=5",
-"o": "CT Insider",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-29T19:56:13+00:00",
-"seen": "2026-12-30T07:21:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "b1ad49a7ab57",
-"t": "Coast Guard launches ‘Campaign to Retain’ talented personnel - Federal News Network",
-"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOXzNNOUZvU2t5QWw5MWdiTDVISlRFLVVwNmFqbVdXZkxqUGpUOXA3MjZWM1BsMnFaX2o5STFfOER4OUtGMEVzNmhwcU44d1NnS05CczZrWjN5VzlINHVZeDM1cm9JRkZtLVhSOE9IVFg4LWs4c0ZEMEt5Y2oyeS05LU5XajUtMjEzRUdjZmdidFVGLVVHUUpRNFlJcGM0U2I2UUZfRmJaVmlsOHItbWdPYXpBWFB4Zw?oc=5",
-"o": "Federal News Network",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-29T19:46:23+00:00",
-"seen": "2026-12-30T00:41:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "bc4e529ba1c7",
-"t": "Alabama Power gets $103M tax credit for Meta solar project - Lagniappe Daily",
-"u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZzYtRFd1Ni12U2xUQml3VUhkQVhQN1NOVlA4VnlqUGxBMl8tVjgxZUwyeGRTU1lQSkQ5MEoxLV9vRTV2SGw1RTFyeGliZmp2aktoZWpQb2VFT1JFVWlfNENLMGtaVUtUOHpEU2ZqbjAzVHJnaGtYTDRmMTNpN3JzQjRWdVpiSDFZVmNZRUZibFliazNBa0IzbU01VWh4OGlqaklYWTN1ZTdGQUlwVy1QQl9scmtVeDFscnc5eVg2SksyZVM4cFNzU3ZXVGZLcTUzcUw0RjAyUQ?oc=5",
-"o": "Lagniappe Daily",
-"via": "Google News: dc-incent",
-"lane": "search",
-"at": "2026-12-29T19:43:00+00:00",
-"seen": "2026-12-30T07:21:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "25f8c9dcd28d",
-"t": "Pennsylvania families face about $21 monthly power charge after PJM auction misses mark, report says - The Business Journals",
-"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ3dZNWFtdE1GS2RpcmFnMW53SWpicjdrM2hnYTVURF9tdWV0ZURkYXM1WHZLZllkREZjalhkeEg0dTlIYnB2cENrVjRRcVBkVk5LSHpYRUJUQUhwa3hrcmdnMjEycDh6Q1lSQjVRbE9vQzFVZDdhSUgzc0c4ZjRNbUFNdGI3Sm5rbFQ5YkdwVmFYMkx4MUtYaGV5dzJnTGV6WWpxVXdNOA?oc=5",
-"o": "The Business Journals",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-12-29T19:37:00+00:00",
-"seen": "2026-12-30T00:41:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "ebcdf8b27179",
-"t": "Here are some of Jackson's proposed requirements for future data centers - The Clarion-Ledger",
-"u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZTdjRHJ1Mk15V08tUlJxdkpDVWhVd0VFU1M1OG9ycnNqTFRDaVdYN3BTdWNGX01LbVFTTjdWU1NNenBTY0JJUTZuWjI0NHJYSHl3eW44RlZRaDBEd2lub1FJQ2dwUUF0YVNlTVFpZEJBNmM4NmVzZ056c2praGl2S1AwajUxejNCZmlDTTVWU0c3Mk9OSk4tNUt3VHlGVjJNLVR4SnBGcXAxaW51enJvMGZ2a3pDdi1tTXZsUzRpcGR1Ymk1NHJ4WGRuWVkwN2R6N3hpRWpR?oc=5",
-"o": "The Clarion-Ledger",
-"via": "Google News: dc-zoning",
-"lane": "search",
-"at": "2026-12-29T19:36:00+00:00",
-"seen": "2026-12-30T07:21:26+00:00",
-"status": "unverified headline"
-},
-{
-"id": "3715c2ac104e",
-"t": "Inox Clean close to acquiring BluPine Energy for $2.2 billion from Actis - The Economic Times",
-"u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcS1NTElRd2E4LXVZNTAwbEJNbWc5Wm05ZlN1a2Y1WXY4enpUUkExWlVZVE5nNlM4eFAxb1VydEh1Ty00SU5MdWFiMGdKOVBkWFR4VlRnQlpINFNKTXlyN1NnQXV5SU9xQ2g5RHJ3ZGZVYmZ4SFNSaVlFdXpLLWlBNFRXTWtKX2tEUEtlTGNUVkdBZXozbEdCVmV1emNHdkNRd09Ib2xJWURQcVBtNFZjdjRQVk42RlRMRW9Sc0FURGNocG0yeEZNODRuOGNRT0tDdVpoWmFjU0RlVFRzYkHSAeMBQVVfeXFMTy1wYlp3U3MtRE8zRGRtVi1RMmh0M1BTQmZ6NWJCdVE1Q0JncEpQYXk5RDFzdDFRYjdsMVdZQkJ1WDZ5Zld6b0VqMVJ0bEVFV0sycEU4elRsNWxwd2V4RzVrcXk3TXh1Q0RqcFdNNnQ1YWplMmtMTm9JT0loMGJwVXAta3pfWHNkRUY3aXNVOUx3T1FMVF9od2lPYmhob0RnWGF5d1NSeDgzcGFQS3p0WEdvTWpGWnozektSeFA5YUlXZzZzM1R1Rm84ZTZzSXZXbzJGSUJfOFJjdDQtNWEwLWhQSWc?oc=5",
-"o": "The Economic Times",
-"via": "Google News: ai-deals",
-"lane": "search",
-"at": "2026-12-29T19:33:30+00:00",
-"seen": "2026-12-30T00:41:48+00:00",
-"status": "unverified headline"
-},
-{
-"id": "672b72728b1c",
-"t": "Springdale Weighs 200-Foot Data Center Setbacks After Noise Questions Surface - Hoodline",
-"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ3VVTENzanFsNnplUm44MkM2QXY4ODJLZ3g4b0NhcVZyN3dxaVlKcV9TaWIwX3o4ZGx1YVlsSi1yYVE5T3ZkYklfeHpWMWpRUmUteHFLRGd2WFVFa1dUY21xX2pDSHZfT1A3UGFzeGZSTllIOTRCTVgzcV9taTBhLU4zR0hMZVZCWW11YmU2NVY5VHc0UFFtMVVSMWNSNno1aVMxQTBqd0dUY3M?oc=5",
-"o": "Hoodline",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-12-29T19:24:12+00:00",
-"seen": "2026-12-30T00:41:48+00:00",
 "status": "unverified headline"
 }
 ]
