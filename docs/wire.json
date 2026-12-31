@@ -1,8 +1,38 @@
 {
 "name": "Tracewire",
-"updated": "2026-12-31T17:05:43+00:00",
+"updated": "2026-12-31T22:37:59+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "d66007331a3f",
+"t": "US to set 15% tariff on refined copper imports",
+"u": "https://www.datacenterdynamics.com/en/news/us-to-set-15-tariff-on-refined-copper-imports/",
+"o": "DatacenterDynamics",
+"lane": "news",
+"at": "2026-12-31T22:30:31+00:00",
+"seen": "2026-12-31T22:37:59+00:00",
+"status": "unverified headline"
+},
+{
+"id": "2041e0fd1319",
+"t": "Judge denies hold on Fox-Roku merger as antitrust litigation plays out",
+"u": "https://www.courthousenews.com/judge-denies-hold-on-fox-roku-merger-as-antitrust-litigation-plays-out/",
+"o": "Courthouse News Service",
+"lane": "news",
+"at": "2026-12-31T21:49:16+00:00",
+"seen": "2026-12-31T22:37:59+00:00",
+"status": "unverified headline"
+},
+{
+"id": "6d2fb255669b",
+"t": "Cable subscriber sues Fox over TV news market monopoly",
+"u": "https://www.courthousenews.com/cable-subscriber-sues-fox-over-tv-news-market-monopoly/",
+"o": "Courthouse News Service",
+"lane": "news",
+"at": "2026-12-31T19:48:14+00:00",
+"seen": "2026-12-31T22:37:59+00:00",
+"status": "unverified headline"
+},
 {
 "id": "437557833a92",
 "t": "FCC Authorizes a Second Set of Data Centers in Space",
@@ -2165,39 +2195,6 @@
 "via": "Google News: dc-zoning",
 "lane": "search",
 "at": "2026-12-30T20:52:25+00:00",
-"seen": "2026-12-31T17:05:43+00:00",
-"status": "unverified headline"
-},
-{
-"id": "6579674a7738",
-"t": "NRG’s planned market power is about half of NBU’s peak demand - comal.news",
-"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MbFA5ZU05Y3pWNnJBeXNjYmhYTC0yTnE3WTREOVAtR3k5WWxzUEFnMF80SGRYMlVxSUlCbkpVRWlTd0FvUFEzWEFZTFUtRm9Za0ZJd212aTBUNlA2RWdVX0hfeXdOUzEyRmVsREFEUFU?oc=5",
-"o": "comal.news",
-"via": "Google News: dc-utility",
-"lane": "search",
-"at": "2026-12-30T20:46:51+00:00",
-"seen": "2026-12-31T17:05:43+00:00",
-"status": "unverified headline"
-},
-{
-"id": "56d5294386a8",
-"t": "Meta drops appeal, Italy's €25 million election fine now stands - Pasquale Pillitteri",
-"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMkVzLUlsUUJ2dnI0QUxOU3kwREdOakpCTnNDV0NGaW5ldVhFTVJsV2VYRThFb25iRVU1djlQeG1uOFV4WXhGdGN2R3pORk5tdng0QUEyZ3JOTFNUa2s5UGVxcHZlMVNkSXAtcl9EWkc2NVpHUU5FYU1Ca3RHa0c4dE5haUlIWEhuV05BSQ?oc=5",
-"o": "Pasquale Pillitteri",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-12-30T20:46:04+00:00",
-"seen": "2026-12-31T17:05:43+00:00",
-"status": "unverified headline"
-},
-{
-"id": "b6da735a8637",
-"t": "Year-Ender 2026: Did AI really take these jobs? The companies that cut the most staff - WION",
-"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPemJpSVBhZ2tsRHU4eEJ0NHY5MDhuOWowc0hxUXo2TmFMN1ZMbC1XbTRkSU93WFNOR3pqZmFBOGN4MUxlWEl6WEZybkVDdWxxZks3Um9PYzdqbnoxUnhIQ013X2ZpUzI5TFVYVm1Ldkdld0hKd2p5ZDlMbDFKcXFQZVRMMEtSa1dWZk9GUkVDWEVEOE5ZV3lib3VwUENVWEZYSjIzY0EteUpCYWVidW8xOEY0N0RGaDRPWDgwZmRGS3FScmxMSEJOaHB3UnTSAdIBQVVfeXFMTVhKTktHRVhWMkJqRWFXdnVWR3Z1RVZDQ3lUT282ZXNOTEtKcy1JOEpRQ0lvYlQ2UUVxZjZQcDJGanVvRV9TUHltWnF1dkdUNjl3TV9iLUxUNVM4aXZoMjZNd190NGNIb3V5NXpSZjJlS2MydXY5RjI1b01hSzlRMGJuMEVkNVpibkZfUTY2MjEtWmd2Ykp6YjRlWVBoVUVjTm9IRXVCalduOXlQU0FvRWxlSFpDSGtiVk02U1Rmbkt5SW5KRjBuR2ZjWnJlelJVa1lB?oc=5",
-"o": "WION",
-"via": "Google News: labor",
-"lane": "search",
-"at": "2026-12-30T20:37:00+00:00",
 "seen": "2026-12-31T17:05:43+00:00",
 "status": "unverified headline"
 }
