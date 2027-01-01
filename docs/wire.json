@@ -1,8 +1,28 @@
 {
 "name": "Tracewire",
-"updated": "2027-01-01T11:25:50+00:00",
+"updated": "2027-01-01T18:58:08+00:00",
 "note": "Unverified headlines collected automatically from public feeds. Not checked by Tracewire. Verified items appear in the Feed.",
 "items": [
+{
+"id": "a757624a711a",
+"t": "Inside the lobbying war over the US AI laws",
+"u": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+"o": "The Guardian",
+"lane": "news",
+"at": "2027-01-01T15:00:22+00:00",
+"seen": "2027-01-01T18:58:08+00:00",
+"status": "unverified headline"
+},
+{
+"id": "47de9aa4f1d5",
+"t": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+"u": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+"o": "The Guardian",
+"lane": "news",
+"at": "2027-01-01T14:11:33+00:00",
+"seen": "2027-01-01T18:58:08+00:00",
+"status": "unverified headline"
+},
 {
 "id": "ead30c3cb464",
 "t": "A boom in AI industry and a bust in tech jobs | Los Angeles Times - newspaper - Magzter",
@@ -2173,28 +2193,6 @@
 "via": "Google News: dc-utility",
 "lane": "search",
 "at": "2026-12-31T13:07:00+00:00",
-"seen": "2026-12-31T17:05:43+00:00",
-"status": "unverified headline"
-},
-{
-"id": "b079aefc7c33",
-"t": "Sharon AI drops customers hit by US chip rule, signs $920M GPU deal - MLQ.ai",
-"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS19lYmJnWnFIZ3ZxMWJCRHJTZXpwOERGbTdWR1k2ZDU5ZXBjanhPYmFpTW5HUlliXzBuazhMZUoybjRxaExDTFZzMFVwNXVGQnFLYkVjNEJSdzMtWGZHcGZZM2E3czZqSE1yRnFoUXdPWUFPMXNsUDg2a0Uyd3R2Y1lTc25Dd3BBRERldXhCbw?oc=5",
-"o": "MLQ.ai",
-"via": "Google News: contracts",
-"lane": "search",
-"at": "2026-12-31T12:58:28+00:00",
-"seen": "2026-12-31T17:05:43+00:00",
-"status": "unverified headline"
-},
-{
-"id": "639070111271",
-"t": "Why your Oura Ring 5 flags stress when you feel fine — and how I fixed mine in 30 days - Yahoo Tech",
-"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUVlwNko4MDhxd0ZXWGNPMVVWc09ya2hXbFFLYnVsb3ItekliTFltS3ljbVAyVThnaTE2azVzN05FdkZQVWRybGtfMVY0bUJLQjVzLVZFY0pYcDdLSjIxMmlJa0M0WUd2aHNBd1pYWk0tWlFfOWk1LXNxUlFMdmNybG8wRHM?oc=5",
-"o": "Yahoo Tech",
-"via": "Google News: privacy",
-"lane": "search",
-"at": "2026-12-31T12:55:03+00:00",
 "seen": "2026-12-31T17:05:43+00:00",
 "status": "unverified headline"
 }
